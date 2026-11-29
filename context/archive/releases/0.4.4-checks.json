@@ -1,0 +1,58 @@
+{
+  "archive_sha256": "2452a5c88680c2ebbe6a9e12e452bc18ae1c0a386bd7105058d5c169fcc0732b",
+  "archive_bytes": 180456,
+  "python_tests": {
+    "passed": 67,
+    "gameplay": false
+  },
+  "rsmm_lint": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "compared_to": "0.4.3",
+  "previous_archive_sha256": "6d665ce53847c6b4adf2b990bf59e6d96a292f881f925cc0ed58f9981524c102",
+  "layers": {
+    "assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla.entity.ot.EntitySettingsResource.gen": {
+      "changed_components": [
+        "Hero Controller\\Trait Life Tap Controller"
+      ],
+      "added_components": [
+        "Skill Trait Life Tap\\Event Life Tap Instant Activation"
+      ]
+    },
+    "assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen": {
+      "changed_components": [
+        "Hero Controller\\Trait Life Tap Controller"
+      ],
+      "added_components": [
+        "Skill Trait Life Tap\\Event Life Tap Instant Activation"
+      ]
+    }
+  },
+  "life_tap": {
+    "layers": {
+      "Hero_Carmilla": {
+        "entry": "Event Life Tap Instant Activation",
+        "flags": 65537,
+        "effects": [
+          "Skill Trait Push Back Tester",
+          "Event Skill Trait Life Tap Active"
+        ],
+        "other_original_objects_unchanged": true
+      },
+      "Hero_Carmilla_Update6": {
+        "entry": "Event Life Tap Instant Activation",
+        "flags": 65537,
+        "effects": [
+          "Skill Trait Push Back Tester",
+          "Event Skill Trait Life Tap Active"
+        ],
+        "other_original_objects_unchanged": true
+      }
+    },
+    "animation_entry_bypassed": true,
+    "controller_switches_unchanged": true,
+    "gameplay_tested": false,
+    "limitation": "Controller arbitration during POWER requires in-game testing."
+  }
+}

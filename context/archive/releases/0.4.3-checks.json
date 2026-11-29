@@ -1,0 +1,59 @@
+{
+  "version": "0.4.3",
+  "archive_sha256": "9c9fe937bdd70bc0995bb616f556e816058a77686e6d28eaf0402128e8c0473f",
+  "archive_bytes": 183955,
+  "python_tests": {
+    "passed": 82,
+    "gameplay": false
+  },
+  "rsmm_lint": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "replaced_local_candidate_backup": "<local-downloads>/carmilla-rework-0.4.3-initial-6d665ce5.zip",
+  "compared_to": "unreleased local draft labeled 0.4.5",
+  "layers": {
+    "assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla.entity.ot.EntitySettingsResource.gen": {
+      "changed_components": [
+        "Skill Attack Bleed\\Skill Attack Bleed",
+        "Skill Passive Blood Reserve\\Skill Passive Blood Reserve Added 058e0a5c Modifier"
+      ],
+      "added_components": [
+        "Skill Attack Bleed\\Razor Claws Attack Speed Modifier"
+      ]
+    },
+    "assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen": {
+      "changed_components": [
+        "Ability Ultimate 1\\Ultimate 1 Ability Consume All Blood Tester"
+      ],
+      "added_components": []
+    }
+  },
+  "release_talents": {
+    "razor_claws_attack_speed_percent": 15,
+    "blood_reserve_stat": "Move Speed Ratio",
+    "impalement_form_cases": [
+      {
+        "layer": "Hero_Carmilla",
+        "winged": false,
+        "consumes_blood": true
+      },
+      {
+        "layer": "Hero_Carmilla",
+        "winged": true,
+        "consumes_blood": false
+      },
+      {
+        "layer": "Hero_Carmilla_Update6",
+        "winged": false,
+        "consumes_blood": true
+      },
+      {
+        "layer": "Hero_Carmilla_Update6",
+        "winged": true,
+        "consumes_blood": false
+      }
+    ]
+  },
+  "blood_rage_bleed_implemented": false
+}

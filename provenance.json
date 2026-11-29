@@ -1,0 +1,415 @@
+{
+  "exportedLocalDate": "2026-11-28",
+  "sourceRepository": "https://github.com/JWZY/RavenswatchModManager",
+  "sourceBranch": "codex/carmilla-rework-fixes",
+  "sourceCommit": "b7662e27859df23b576126945afc2b3b0635395e",
+  "releaseVersion": "0.4.11",
+  "releaseZipSha256": "386d67fc8df436c3446f1a12bb5f4ead72c77308e6d1645c2f8c461f5caf7b1e",
+  "copiedTrackedFiles": [
+    {
+      "sourcePath": "docs/carmilla-workbench/DESIGN.md",
+      "destinationPath": "docs/DESIGN.md",
+      "sourceSha256": "3353b786310c71e2893a3117bc107c06e300829807f27450971d9d0b6956c130"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/README.md",
+      "destinationPath": "docs/README.md",
+      "sourceSha256": "d36d429f206080717a5eaeaef25141c21501e7824929970a0266647bdf5707c7"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/RESUME.md",
+      "destinationPath": "docs/RESUME.md",
+      "sourceSha256": "1d2020d54c4e11f4c4cfeae335f6185fab13c1c283ee34616136fec99a32476e"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/app.js",
+      "destinationPath": "docs/app.js",
+      "sourceSha256": "2b562f562970e4b2a3e5747797047af367af4d66a471ebc081bcc24ce804ad78"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/atlas.js",
+      "destinationPath": "docs/atlas.js",
+      "sourceSha256": "326a824d799b2f2f6a909999efaba6da702a7130d6f409cc909091c9ff88f0f6"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/base-kits.json",
+      "destinationPath": "docs/base-kits.json",
+      "sourceSha256": "cc600518cd4488fc77aae21d6f82937db6c8b3a004a9e484d23486fee80cb494"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/build-baseline.json",
+      "destinationPath": "docs/build-baseline.json",
+      "sourceSha256": "4363ae2e5092ba3727d7462f109fa60f96362a6e7457bcd8f81ce59853da7ca7"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/build-baseline.md",
+      "destinationPath": "docs/build-baseline.md",
+      "sourceSha256": "8acf54c335a983fc6e64058c2878fe37795f37971cf867655d563820500f8932"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/builds.js",
+      "destinationPath": "docs/builds.js",
+      "sourceSha256": "04efa67c6c8acba45e2666d7c289c2cb171c235adcd0ea1177afbf8a812ebb1d"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/context.css",
+      "destinationPath": "docs/context.css",
+      "sourceSha256": "2f68fd01d380316c88e269855e9f5726573ccb1d28c6557f9bc9fc63ecb70812"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/context.js",
+      "destinationPath": "docs/context.js",
+      "sourceSha256": "a9ececdb59ac3d6b85db20ee7a7faf8e668737e78a0e441fba6a1c0441ee661a"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/context.md",
+      "destinationPath": "docs/context.md",
+      "sourceSha256": "ad9bf0297cc461445504edbc29c4cc89e83a7dc42c4ebec8755d7b8fd7ded4a3"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence.txt",
+      "destinationPath": "docs/evidence.txt",
+      "sourceSha256": "7bd9888f8fd8be121b2905c9cf8ff91d7efe5a5f363d2cfb0d26c60e65c1a60a"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/Hero_Carmilla.entity.ot.EntitySettingsResource.gen.checks.json",
+      "destinationPath": "docs/evidence/Hero_Carmilla.entity.ot.EntitySettingsResource.gen.checks.json",
+      "sourceSha256": "c6756ad067fc7dc078fd3f16643b2045aaee0074cf3b54eda5c437dcd3e6b8bd"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/Hero_Carmilla.json",
+      "destinationPath": "docs/evidence/Hero_Carmilla.json",
+      "sourceSha256": "64ac99f65f3377adef3b60c0bdb92524bafd1157bc0bf8d5fccb23a755330cfb"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen.checks.json",
+      "destinationPath": "docs/evidence/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen.checks.json",
+      "sourceSha256": "8dc4dde8fc4355dbd0e07d13e7e07a64232bdf143cf3a8bd2b1ce0bea3e6fc13"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/Hero_Carmilla_Update6.json",
+      "destinationPath": "docs/evidence/Hero_Carmilla_Update6.json",
+      "sourceSha256": "6acd62105c2098b9c45452a9f1dcbb2f8e17f852cfce677d807d85841b84a496"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/1-defense-ultimate-original.png",
+      "destinationPath": "docs/evidence/build-baseline/1-defense-ultimate-original.png",
+      "sourceSha256": "c6e8166caea82fdc5769c2cb9b5ca65958edfe00bd373ea2259f0eed25f85934"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/1-defense-ultimate-talents.png",
+      "destinationPath": "docs/evidence/build-baseline/1-defense-ultimate-talents.png",
+      "sourceSha256": "f460dde139a31fc7f252a36ac868880b6eec1beecab734ed63c15c141501d3b3"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/2-special-original.png",
+      "destinationPath": "docs/evidence/build-baseline/2-special-original.png",
+      "sourceSha256": "68e1476d49fd079d72537239bbbf7c8c85b4246acfe0151e101458a483ff454b"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/2-special-talents.png",
+      "destinationPath": "docs/evidence/build-baseline/2-special-talents.png",
+      "sourceSha256": "0823636905d4cda33ad07ea41644babbe2c4b6b3d3f7eaccb1a88a704099c28b"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/3-power-original.png",
+      "destinationPath": "docs/evidence/build-baseline/3-power-original.png",
+      "sourceSha256": "7a2b9f082e840dda80bdb65a2f10fe7d37f4507494681361d882ee0fb4a2fb74"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/3-power-talents.png",
+      "destinationPath": "docs/evidence/build-baseline/3-power-talents.png",
+      "sourceSha256": "611aa3312512844141828c6d5a5769196e85c54d4088a4cb9d835300967122b6"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/checks.json",
+      "destinationPath": "docs/evidence/build-baseline/checks.json",
+      "sourceSha256": "cad077e05bfb3398c486e2a21df9033b12aa2e37c5d2bc26d4b573feee32c9eb"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/build-baseline/official-icon-reference.json",
+      "destinationPath": "docs/evidence/build-baseline/official-icon-reference.json",
+      "sourceSha256": "8ae11693a678557bbe27d01eb4297ca50aef83a25c3d3deaec24af1b82f24f97"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/official-Aladdin-atlas.json",
+      "destinationPath": "docs/evidence/official-Aladdin-atlas.json",
+      "sourceSha256": "e9fa5d6c04e2d31c29be3ce4d97fac764385b2cd436845f6a05b98ea505d2ee3"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/official-Carmilla.json",
+      "destinationPath": "docs/evidence/official-Carmilla.json",
+      "sourceSha256": "496fb4bac017923a9ee4eb87ce2abf7fbfc4b98af5551e2532c0384078d2a26a"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/official-Scarlet-atlas.json",
+      "destinationPath": "docs/evidence/official-Scarlet-atlas.json",
+      "sourceSha256": "042cabbe62d0797f1f70e0a68606a16c32b909eb1d9cbe958cb69333518e224d"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/onslaught-0.4.11-original-visual.json",
+      "destinationPath": "docs/evidence/onslaught-0.4.11-original-visual.json",
+      "sourceSha256": "f6079082bb65487e2a0898b3ce257278cb33fe559e1b6ba874b41c00ed56405c"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/onslaught-0.4.11-visual.json",
+      "destinationPath": "docs/evidence/onslaught-0.4.11-visual.json",
+      "sourceSha256": "05cfa39d05afae156bfccbcc290504d9c4eeea6548f2446c4623b7d2f66582d5"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/release-0.4.11.json",
+      "destinationPath": "docs/evidence/release-0.4.11.json",
+      "sourceSha256": "93813bab637f60f05be00e753f496adc3cb53326ec2627721fc6180019c6e83e"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/sha256.json",
+      "destinationPath": "docs/evidence/sha256.json",
+      "sourceSha256": "a45d378e7575d6330f50a280c4528eb258f83ae28e9f7d039b7c3c3354aa1210"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/talent-comparison-checks.json",
+      "destinationPath": "docs/evidence/talent-comparison-checks.json",
+      "sourceSha256": "16c1c5a4fd7e8493d07af75038f0e595b84adbd3ca881e53c053cf546dbb680e"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/talent-comparison-desktop.png",
+      "destinationPath": "docs/evidence/talent-comparison-desktop.png",
+      "sourceSha256": "03220c63356309d5fa24e13e8d5b7327cd22eb82585cf8a869086b8086972745"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/talent-comparison-mobile-aladdin.png",
+      "destinationPath": "docs/evidence/talent-comparison-mobile-aladdin.png",
+      "sourceSha256": "80643ffa3a8d080718c2564ef3cacc550a9d34e070b3d7a298c37e8f38b23355"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/talent-comparison-mobile.png",
+      "destinationPath": "docs/evidence/talent-comparison-mobile.png",
+      "sourceSha256": "553ad3f97cbbced4cfbce63a02bc3fce4acca00f5f32ab6a3aff739312e5bf46"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/evidence/text-EN.json",
+      "destinationPath": "docs/evidence/text-EN.json",
+      "sourceSha256": "8d03aaedb93b59a82fbd2971dd4b8c5de55fa54c4977966190cdcbda07081100"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/focus.js",
+      "destinationPath": "docs/focus.js",
+      "sourceSha256": "a26959cfd1314866ee7cdf5b1ac9453acf5a63ab77d0388a6a9dd05d5fb8aeca"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/fonts/dm-sans-400.ttf",
+      "destinationPath": "docs/fonts/dm-sans-400.ttf",
+      "sourceSha256": "b0ae3e89a7d3ef2b1838bb4b1ceb0b17cc3435af061eee809d76aa623ff116e9"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/fonts/dm-sans-500.ttf",
+      "destinationPath": "docs/fonts/dm-sans-500.ttf",
+      "sourceSha256": "376427b5322148d8de1e03f263bcca4935a2d60ba71d9f94f4947ab664c711ae"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/fonts/dm-sans-600.ttf",
+      "destinationPath": "docs/fonts/dm-sans-600.ttf",
+      "sourceSha256": "b79a2ea7a38f33fd96a282fadb9ce97626bb0724a44d21075859f0e50239993a"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/fonts/dm-sans-OFL.txt",
+      "destinationPath": "docs/fonts/dm-sans-OFL.txt",
+      "sourceSha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/fonts/dm-sans.ttf",
+      "destinationPath": "docs/fonts/dm-sans.ttf",
+      "sourceSha256": "2a8e7f713ee79fbccdef3cef5c787aff47580299f7da60144961e7db2ec08211"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/fonts/newsreader-OFL.txt",
+      "destinationPath": "docs/fonts/newsreader-OFL.txt",
+      "sourceSha256": "fdfad38143ec470553cae82a1e45320bdd1b9ec70415d37bd0171051d8a4ded8"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/fonts/newsreader.ttf",
+      "destinationPath": "docs/fonts/newsreader.ttf",
+      "sourceSha256": "68c4493c7c6c9aaff48defeeb6408e7ce705efc4c33363de4d9d6f5e07775064"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Ability_Carmilla_Ultimate_1.png",
+      "destinationPath": "docs/images/carmilla-talents/Ability_Carmilla_Ultimate_1.png",
+      "sourceSha256": "daf9ea56beac6604bfb139506c8f32175f452b22b5f6d98fc88c8481e63b944d"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Ability_Carmilla_Ultimate_2.png",
+      "destinationPath": "docs/images/carmilla-talents/Ability_Carmilla_Ultimate_2.png",
+      "sourceSha256": "e1c3a1c84e20f9c904cd6448e44691eb4440476ee596815a4d540965c7ca4c72"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Attack_Bleed.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Attack_Bleed.png",
+      "sourceSha256": "ed59b95b327ba5b70304a4afd6af28a160b7c392a7f24b45f407848394f33676"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Attack_Last_Combo_Move.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Attack_Last_Combo_Move.png",
+      "sourceSha256": "67c5c6be587b140235b47d50ac4f9aa5dbd8bc65a79da178ca15f7f03b15fef6"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Defense_Aoe_Bleed.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Defense_Aoe_Bleed.png",
+      "sourceSha256": "173db71ba0c33f5f4ed259c8ece8fb9e05c9dd88514af87a9dfd25d11d5a9101"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Defense_Master.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Defense_Master.png",
+      "sourceSha256": "e4e263372d90c7c3bfd33c40b0e23999861167ad730a784b7b531b6ae0551974"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Defense_Projectile.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Defense_Projectile.png",
+      "sourceSha256": "752d19936f463736612ac1618ca6ae46192f61c0cd43dc0233a5322ad5db9cad"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Passive_Critical_Bleed.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Passive_Critical_Bleed.png",
+      "sourceSha256": "c8f9f70eed5f9b6d982deb8dc4ed9796511c91f1de13a5f6d4dc16ba5283ccb5"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Power_Bleed_Crit.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Power_Bleed_Crit.png",
+      "sourceSha256": "9ecbee3e68fc41f4d9947a1bf68e954dad91e65f77df3a1fdab94aef70a4b1f8"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Power_Maintained_Damage.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Power_Maintained_Damage.png",
+      "sourceSha256": "76a10124399eea0edfe71c670e24f422480838185b114e9693fcb0d35a3c629e"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Power_Quest.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Power_Quest.png",
+      "sourceSha256": "8ad81e40b223ad1af8944ad4ecba242c46c4e7d1281317e3ce34be9c5fec5675"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Power_Range.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Power_Range.png",
+      "sourceSha256": "28f4d4f1540a5c2c4ddc11a7d6aac065e50d9526eb3b6acedd1f1759e7e39b84"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Power_Special_Bomb.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Power_Special_Bomb.png",
+      "sourceSha256": "7a755b260ab68e84c1ed1a567bcae4997962398b9ae68d653f945f6617592737"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Special_Critical_Distance.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Special_Critical_Distance.png",
+      "sourceSha256": "187ccc76e8d4be92115e45b49fa0032f0b1ef683a50cd4b389267bab2821f2fc"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Special_Marked.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Special_Marked.png",
+      "sourceSha256": "1ac2927424715f8fb421a63a2718a61ff757ca5d0dc7522227ff5c075c92bf0e"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Special_Quest.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Special_Quest.png",
+      "sourceSha256": "bbee84aa1dd17790ca271b69b550a3a817788f0b32b1c8579433e1e392329ce1"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Trait_Heal_Buff.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Trait_Heal_Buff.png",
+      "sourceSha256": "b5bc577a4e2c3cf0fca29b2e9c8a79938be5ccb540f89998799bb3814b0d0321"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Ultimate_1_Return.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Ultimate_1_Return.png",
+      "sourceSha256": "9389af6eb8630177ca7fe0788eb4dafce3ebb1a9d036d1d8129db9331aa14bf8"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/images/carmilla-talents/Skill_Ultimate_2_Add_Zone_Attack.png",
+      "destinationPath": "docs/images/carmilla-talents/Skill_Ultimate_2_Add_Zone_Attack.png",
+      "sourceSha256": "99bc5caa23d4e1e0944887b6bc4d0ec679794639c4e272ac1e004421674139d1"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/index.html",
+      "destinationPath": "docs/index.html",
+      "sourceSha256": "3d13da1ff9430cd9be1af1bd7413d54fbf9d4e2ce4304679dcf1d9566ae596d9"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/onslaught-visual.md",
+      "destinationPath": "docs/onslaught-visual.md",
+      "sourceSha256": "c44dd5456bb99b89e6ad7a73ed4f9293ddb5ae18d48dac13004289a86e630b3d"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/package-hashes.json",
+      "destinationPath": "docs/package-hashes.json",
+      "sourceSha256": "bc0dc61d298a561aaebca30aaa5eea804f8b8d1ec76dddedfbb86125aa701333"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/recommendations.md",
+      "destinationPath": "docs/recommendations.md",
+      "sourceSha256": "887dc08d4614e3008bbf7f946488394cdccdb2b027384bbc5b5f59ef1e63f5c0"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/releases/0.4.11-checks.json",
+      "destinationPath": "docs/releases/0.4.11-checks.json",
+      "sourceSha256": "5767de791791b9186ef58737f54818941e31e5464fbc05bdb556195e0a2248b8"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/releases/0.4.11.md",
+      "destinationPath": "docs/releases/0.4.11.md",
+      "sourceSha256": "5f8ec4792fd8d2d17f6bfc8a4e12eca16391b8ce92ef72704a605a7fb34ac60f"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/releases/0.4.3-checks.json",
+      "destinationPath": "docs/releases/0.4.3-checks.json",
+      "sourceSha256": "8e73a27958d624e5b4905b38a987c5d55ba6068ba6ca54ea552580e29533acf6"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/releases/0.4.3.md",
+      "destinationPath": "docs/releases/0.4.3.md",
+      "sourceSha256": "33013fc32a8dd2fdf8e7c9bf58f7862943eceeeb4876dc152e27087677515b36"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/research.json",
+      "destinationPath": "docs/research.json",
+      "sourceSha256": "336dad282392d19e5ac560b4d3a528f04151edf6adc5beeb470e57524aaa94c9"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/review.md",
+      "destinationPath": "docs/review.md",
+      "sourceSha256": "9b484d626361ca8dbb0a73793d1bc3481e2ffb7ea88c2eee5410a963e4581b77"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/rework-context.json",
+      "destinationPath": "docs/rework-context.json",
+      "sourceSha256": "58cce0d7dc38f5d497542b9872a2044af38523c6b494a0a334524a7f8ba71ed4"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/style.css",
+      "destinationPath": "docs/style.css",
+      "sourceSha256": "6dfb6c1098e69e423f31edc460e09ddc0d9386cd14f53f811659669a1be6557d"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/talent-atlas.json",
+      "destinationPath": "docs/talent-atlas.json",
+      "sourceSha256": "f2bbde7c96eec62a841ba3352e081f2bf12262778beee94f54e74a8ea41e1493"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/talent-groups.json",
+      "destinationPath": "docs/talent-groups.json",
+      "sourceSha256": "60a4e42198e9518979226b5a7612c4ca2148ab89aedba44bd9e77913f8a0a24a"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/tiers.js",
+      "destinationPath": "docs/tiers.js",
+      "sourceSha256": "bc2c8133011b0917338eb3e072c5c3c876ec07f76a245220573c9cf6d809042a"
+    },
+    {
+      "sourcePath": "docs/carmilla-workbench/verification.md",
+      "destinationPath": "docs/verification.md",
+      "sourceSha256": "7e0633436d4f2826ebf98140d3684e4d76d089adb8bf9d5ad92bd2a6a31f4ba7"
+    }
+  ],
+  "notes": [
+    "Only the workbench and relevant context were copied; no SDK, loader, mod ZIP or cooked assets.",
+    "Public-copy documentation replaces machine-specific paths and links SDK implementation back to its pinned source repository.",
+    "Current state overrides historical records. Original source files were not modified."
+  ]
+}

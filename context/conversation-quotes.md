@@ -1,0 +1,228 @@
+# Original conversation excerpts
+
+Selected excerpts from the working conversation and the community discussion
+supplied by Javan. Captured 28 November 2026; this is not a complete transcript
+export. Wording and typos are retained. HTML entities are decoded and layout is
+normalized. Explanatory notes outside blockquotes describe what is current.
+Community message times have no supplied calendar date. No additional attribution
+is inferred.
+
+## The original working brief — Javan
+
+> so I want this to be a workking session, specifically doing another hardening pass for the list of talents where they curretnyl live, what they currently affect, and what they synergize with.
+
+> scarlet is an example of a very very well designed character, aladdin is a really really well designed character, so those are the golden examples of "traits and talents that work well across a broad spectrum of builds"
+
+> okay that's not bad, but what I wanted is for all of the talents across scarlet, aladdin, and carmilla to be on the same page, and it's just a big table that shows basically
+>
+> dash talents, there's fano f kniives, cruel strikes, leaping strike
+> power talents there's djinn fury, blood rage, devourer etc
+>
+> stuff like that, that's all I really want, just a simple table that lists stuff by section, if there's a talent that double dips, show it in both pls
+
+The current site preserves the requested simple comparison and the explicit
+later grouping overrides recorded in [decisions](decisions.md).
+
+## Early veteran-player feedback — name not supplied
+
+> so like for example blood rage (starting talent) doesnt synergize with injection... for some reason.. clear design flaw if you asked me
+
+> blood reserve is completely artificial, only impalement ultimate TRULY benefits from it.
+
+> bleed ticks only for 5 seconds I believe, +-, so flesh rip and furious tempest have almost zero synergy.. by the time you stack your tempest, bleed fades out so your flesh rip is offline and you rely on your teammates applying bleed
+
+These were early observations, not controlled findings. Blood Rage's current
+replacement reward covers orb/explosion hits including Injection and is confirmed
+correct. The no-refresh BLEED timing concern remains historical design context;
+it must not be used to claim the reworked reward fails. An unrelated resolved
+compatibility concern from the same message is intentionally not repeated, per
+the author's later instruction to remove it from ongoing context.
+
+## Rework goals — Javan
+
+> Carmilla has an absurdly strong level 10+ due to Mass Punishment + Cruel Strikes, very strong early game due to Bat Master + Blood Orb base damage, and a weaker level 6-9.
+
+> She has a more volatile talent pool compared to other heroes, with a lot of talents that are incredibly underwhelming.
+
+> At the same time she has a very strong theme with BLEED application, using BLOOD/HEALTH as resources, high mobility as a Dhampir. Meaningful limitations such as the reduced healing at night, and the lack of access to armor and shield in her base kit. These must be respected as part of her core identity.
+
+> 1. Reduce outliers - Cruel Strikes + Mass Punishment is overtuned, and yet Cruel Strikes is very underwhelming in isolation
+> 2. Ease her power curve when Cruel Strikes + Mass Punishment isn't selected together
+> 3. Make her POWER useful late game even if uninvested
+> 4. Respect the deliberate limitations in her kit
+
+The later concrete build assessment qualifies the broad midgame statement:
+DEFENSE + ULTIMATE is described as extremely safe throughout, while weaker
+alternatives need separate evaluation.
+
+## Cruel Strike × Mass Punishment — supplied community exchange
+
+Javan's question:
+
+> Before I nerf mass punishment + cruel strikes, what’s the current issue with it? Is it because the cruel strikes modifier is multiplying the mass punishment base damage?
+
+**Heredos · 3:20 PM**
+
+> Both are multiplicative with each other also hitting 4 hits normal makes less damage than cheating with this talent to reach final combo
+
+**Pam · 3:23 PM**
+
+> it's probably the highest base damage value only requiring a single talent to be enabled (cruel strikes), it also has massive 360 AoE combined with dash, it makes it a camp clearing ability that moves fast don't bring up gepetto unstable please I didn't test it, but the values I picked for the No fun allowed patch were 100 to 250 (instead of 400+ ?)
+
+**Heredos · 10:10 PM**
+
+> Base 1st hit 35 multiplayer mass multiplayer 4.2 (make mass 183 ) add Cruel Strike now it’s 500
+
+**Heredos · Follow-up**
+
+> My immediate fix make Cruel Strike add negative multiplier similar to how Flora dodge from Romeo works 40% of base to 70% of base instead of 125 to 175
+
+These are original player reports. The supplied intermediate arithmetic is not
+a reproducible formula: 35 × 4.2 is 147, not 183. Pam's separate patch numbers and
+Heredos's modifier suggestion are not values selected for this mod.
+
+## Community ideas, supplied by Javan
+
+The original message introduced these with “(I'll just throw some thoughts your way)”.
+
+> - something like "press Trait during Power to sacrifice HP to apply bleed would be really cool"
+> - Life Tap should work during power
+> - Blood Rage could trigger a Power Explosion when utilizing Trait like this
+> - the blood orb should collect Health Orbs
+> - buff Blood Reserve to give + 20 / 30 / 40 / 50% max Blood Pool and scale blood generation by the same amount, so you hit 100% Blood in the same amount of attacks
+> - Reset Trait cooldown when reaching max blood
+> - Reduce Trait cooldown by 0.2 seconds for every second of Trait uptime
+> - Boiling Blood should refresh regeneration (either when the effects runs out, or just every second of sacrificing hp)
+> - raise the base attack finisher's damage
+> - a talent that allows her to extend bleed would be really cool (but there would also be some ridiculously strong combos with Merlin and Scarlett)
+> - a talent that applies vulnerable to all bleeding enemies nearby when initiating trait (or pressing life tap)
+
+Later feedback in the same supplied context:
+
+> - razor claw - build blood over time from bleeding enemies
+> - puncture - if you're full blood give it the vadjra treatment
+> - blood reserve - the more she has the more dmg
+> - spends extra overflow blood to enhance damage
+
+These remain proposals except the existing Life Tap input-path attempt. The
+“vadjra” analogy has no defined trigger/effect. The resource rates, caps,
+attribution, cooldowns and recursion rules were not specified.
+
+## Explicit mechanical requests and corrections — Javan
+
+### Onslaught
+
+> I want to make onslaught trigger on a dash, after using special, and scale off of special damage.
+
+> I want to change the onslaught NOT copy talent effects, it should just be a flat damage that it does, it should only do a fraction of the damage of special;'s bite, not its effects.
+
+When asked for Common / Rare / Epic / Legendary fractions:
+
+> 30,40,50,60%
+
+> it should only do 15 to everything in its path across all rarities. onslaught should also NOT do the 1 second hit-stun.
+
+### Seductive Provocation
+
+> I want to make seductive provocation proc at the end of a dash
+
+When asked about its existing internal cooldown:
+
+> Keep the existing internal cooldown
+
+The moving-dash-end request has not shipped. A later boss-confirmation message
+quoted the then-pending status before correcting it:
+
+> Boss filtering changed in data; live boss status application is unconfirmed.
+>
+> - this is confirmed for seductive provocation btw - pls update on both the release page, in the context docs, and on this local site
+
+### Life Tap
+
+> right now activating life tap interrupts other skills, can you make it in the mod so life tap doesn't interrupt other skills to activate? just the life tap activation, the regular trait press should still have the existing channel / animation etc.
+>
+> the idea is you should be able to life tap during a power channel for carmilla. fix that pls
+
+Animation removal is confirmed. The separate 0.4.11 route for keeping the same
+orb active is still awaiting a live result.
+
+### Blood Rage — superseded fixed-total proposal and current confirmation
+
+> can you rework blood rage's quest reward so instead of "Repeating this action increases POWER explosion damage by +**80 / 100 / 120 / 140**%" - it's instead applying "20/25/30/35" as bleed damage, for both the orb channel and its explosion? so it's not focused on the explosion, but rather applying a status effect.
+
+The clarification was:
+
+> Total BLEED damage
+
+That fixed-total request was later superseded by the release description supplied
+from the other machine:
+
+> **(New Behavior) Blood Rage:** On quest completion, POWER’s orb hits and explosions apply **40/50/60/70%** of each hit’s damage as **BLEED over 5 seconds**.
+
+The latest confirmation:
+
+> blood rage tested and confirmed correct btw. everything looks good on that stuff. pls update everything
+
+### Blood Reserve — retired speed experiments
+
+The initial capacity replacement decision was:
+
+> Replace capacity with 10/15/20/25% attack speed
+
+A later request switched the stat:
+
+> make blood reserve give extra movement speed instead of the current attack speed bonus instead
+
+The latest decision supersedes both:
+
+> also can you REVERT blood reserve to tehe vanilla behaviour for now? I don't think I'm gonna use the movespeed increase in the end, since movement speed isn't a part of carmilla that needs more buffs. update in all documentation and notes pls.
+
+Current behavior is vanilla +20/25/30/35% maximum BLOOD, without a speed threshold.
+
+### Crimson indicator
+
+> Exact rarity scaling and final crimson indicator still need checks - this is confirmed too, I need to iterate on the specific asset / colouring for this though. can you pull up what the current impelmentation is? the issue I find with the current colouring is it's too pink, and I want it to be more crimson / dark red. do you know what the current "code" is for rendering it, and if I can see it live here without running the actual game?
+
+> colour study looks good - let's use crimson for it, that looks good. update the file values in the package, then delete the onslaught page in the site
+
+The existing trigger/rarity/indicator was confirmed; the newly approved palette
+was selected from a browser study, packaged, and still has a separate native
+appearance check. Those are different claims.
+
+### Other earlier changes
+
+> make razor claw also have a 15% faster attack speed bonus as a baseline, in addition to its existing effect
+
+This addition was later reverted in the release handoff. Razor Claws is vanilla.
+
+> **make her (ULTIMATE Ability) Impalement: no longer** consumes BLOOD WHILE in Winged Form (used to be the case, then was changed to consume blood while in winged form, so we're reverting that)
+
+Implemented with available-BLOOD damage scaling retained; dedicated live comparison
+remains open.
+
+## The three concrete builds — Javan
+
+> the first one is her strongest meta build today, and it's extremely safe and powerful and gets you through the game very easily.
+
+> the 2nd one is her special build, but usually people still go bat master as the starting talent due to the increased speed + scouting + stealing potential
+
+> 3rd one is her power build, weakest of the 3. blood rage today is super meh, and most peopel still go bat master for icnreased speed as their starting talent. also blood lash + cruel strikes + mass punishment is the better choice today, since this video was made before the current implement nerf, blood lash + cruel strikes + mass punishment are just that good of a combo that it triviailizes the last 1/3 of the game.
+
+> like if I were to rate their relative power, defense + ult is a 10, special build is a 8, power build is a 4
+
+> so this is kinda like, which traits are the ideal today. I want to keep in mind what's already strong and these are her concrete build paths.
+>
+> so know what the current state is today before we dive into further reworks
+
+“implement nerf” is preserved as supplied; the accompanying build context
+interprets this as Impalement. The three [original screenshots](images.md) and
+[matched icon lists](../docs/build-baseline.md) are retained. Ratings describe the
+author's base-game assessment, not measured mod balance.
+
+## Publication request — Javan
+
+> can you push just the site to my personal site? [https://github.com/JWZY](https://github.com/JWZY)
+>
+> like, have github pages setup and have it be available at javanwang.com/carmilla.
+>
+> this may require you to open a new repo, just call it carmilla for now. and also in that same repo upload the current context, working info, with a lot of detail and context, capture the original quotes, and images if you can as well from the convo so far, pertaining to the 0.4.11 release

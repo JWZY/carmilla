@@ -1,0 +1,56 @@
+# Context index
+
+Captured and consolidated **28 November 2026, America/Toronto**.
+
+## Reading order
+
+| File | Purpose |
+| --- | --- |
+| [0.4.11-handoff.md](0.4.11-handoff.md) | The current release contract and proof boundaries. |
+| [conversation-quotes.md](conversation-quotes.md) | Selected original words from this conversation and supplied community discussion. |
+| [decisions.md](decisions.md) | Current, reverted and superseded choices in sequence. |
+| [engineering.md](engineering.md) | Data paths, known wiring, validation, exact color parameters and reproducibility. |
+| [open-questions.md](open-questions.md) | Unresolved behavior and design questions only. |
+| [images.md](images.md) | Four original attachments and supporting visual evidence. |
+| [release-handoff-published.md](release-handoff-published.md) | A saved copy of the amended public release text. |
+| [deployment.md](deployment.md) | Hosting, local development, checks and rollback. |
+
+## Records kept with the site
+
+- [Current release and philosophy](../docs/rework-context.json): the eight current
+  behavior/reversion entries, four goals, community discussion and sixteen ideas.
+- [Current build baseline](../docs/build-baseline.md): nine talents plus one
+  ultimate in each screenshot, author ratings and preferred starter/finish.
+- [Full working context](../docs/context.md) and [resume notes](../docs/RESUME.md).
+- [Earlier proposed reworks](../docs/recommendations.md): not selected changes.
+- [Onslaught rendering](../docs/onslaught-visual.md), current/original color data
+  and [0.4.11 archive checks](../docs/releases/0.4.11-checks.json).
+- The 26 November [research inventory](../docs/research.json), comparison data,
+  decoded component snapshots and historical review, retained for traceability.
+
+## Which source wins?
+
+1. Later explicit author decisions and confirmations establish current intent
+   and reported playtest results.
+2. The revised 0.4.11 archive and matching checks establish what was packaged.
+3. Official card data establishes reference names, icons and published descriptions.
+4. Supplied community observations and the author’s build scores establish design
+   context; they are not controlled damage measurements.
+5. Earlier proposals and historical package notes explain how the work evolved.
+   They do not override a later reversion or confirmation.
+
+The current ZIP SHA-256 is
+`386d67fc8df436c3446f1a12bb5f4ead72c77308e6d1645c2f8c461f5caf7b1e`.
+The original 0.4.11 ZIP used for the revision has SHA-256
+`9ac177ea80654192afe4eee048885a78a2eac8a223dc04b7f06765297e666c7e`.
+
+## Scope of the archive
+
+This is a detailed, curated handoff, not a claimed complete transcript export.
+Original excerpts are quoted as supplied, with HTML entities decoded and layout
+normalized. Source message dates are not assigned unless known; the capture date
+above is not the date of every underlying community message or video.
+
+[archive/](archive/) preserves earlier working files, including older uncommitted
+historical notes that were present during export. They are explicitly superseded.
+The exact source checkout and file hashes are in [provenance.json](../provenance.json).

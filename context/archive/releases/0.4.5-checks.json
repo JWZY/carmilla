@@ -1,0 +1,90 @@
+{
+  "archive_sha256": "d9c81399bcf68a225859d49f6c7e20f918c319678d7c78dadbe86cfae5a3c932",
+  "archive_bytes": 181262,
+  "python_tests": {
+    "passed": 71,
+    "gameplay": false
+  },
+  "rsmm_lint": {
+    "errors": 0,
+    "warnings": 0
+  },
+  "compared_to": "0.4.4",
+  "previous_archive_sha256": "2452a5c88680c2ebbe6a9e12e452bc18ae1c0a386bd7105058d5c169fcc0732b",
+  "layers": {
+    "assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla.entity.ot.EntitySettingsResource.gen": {
+      "changed_object_ids": [
+        2031
+      ],
+      "field_changes": [
+        {
+          "field": "value_27",
+          "before": "f32 1",
+          "after": "f32 0"
+        },
+        {
+          "field": "value_31",
+          "before": "f32 30",
+          "after": "f32 15"
+        }
+      ],
+      "added_objects": 0
+    },
+    "assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen": {
+      "changed_object_ids": [],
+      "field_changes": [],
+      "added_objects": 0
+    }
+  },
+  "text_changes": {
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangDE": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangEN": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangES": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangFR": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangIT": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangJA": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangKO": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangPL": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangPT-BR": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangRAW": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangRU": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangZH-S": [
+      40
+    ],
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangZH-T": [
+      40
+    ]
+  },
+  "blood_rage_bleed": {
+    "implemented": false,
+    "requested_total_damage": [
+      20,
+      25,
+      30,
+      35
+    ],
+    "reason": "Power Orb hit records and shared BLEED behavior unavailable; current quest/reward retained."
+  }
+}

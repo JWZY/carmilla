@@ -1,0 +1,30 @@
+[
+  {
+    "id": "early-talent-inventory",
+    "originalAttachmentName": "codex-clipboard-459fb557-8949-4edb-b91c-05f58195b7ed.png",
+    "repositoryPath": "context/images/early-talent-inventory.png",
+    "sha256": "eb5f90205ea3640d1df10baab75e654666d4375373cef56788f649109fe7d696",
+    "note": "Historical talent inventory; newer grouping overrides take precedence."
+  },
+  {
+    "id": "1-defense-ultimate",
+    "originalAttachmentName": "codex-clipboard-b3dc85c5-a906-454e-bdab-53c6e32370bf.png",
+    "repositoryPath": "docs/evidence/build-baseline/1-defense-ultimate-original.png",
+    "sha256": "c6e8166caea82fdc5769c2cb9b5ca65958edfe00bd373ea2259f0eed25f85934",
+    "note": "DEFENSE + ULTIMATE; author rating 10/10."
+  },
+  {
+    "id": "2-special",
+    "originalAttachmentName": "codex-clipboard-8c33514b-2ac5-44a7-849e-df1eb53f08fd.png",
+    "repositoryPath": "docs/evidence/build-baseline/2-special-original.png",
+    "sha256": "68e1476d49fd079d72537239bbbf7c8c85b4246acfe0151e101458a483ff454b",
+    "note": "SPECIAL; author rating 8/10."
+  },
+  {
+    "id": "3-power",
+    "originalAttachmentName": "codex-clipboard-b346b8e2-6201-4a58-8fa2-44ca5f9bf73a.png",
+    "repositoryPath": "docs/evidence/build-baseline/3-power-original.png",
+    "sha256": "7a2b9f082e840dda80bdb65a2f10fe7d37f4507494681361d882ee0fb4a2fb74",
+    "note": "POWER; author rating 4/10; older pre-nerf ultimate choice."
+  }
+]

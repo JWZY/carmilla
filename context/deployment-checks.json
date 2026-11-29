@@ -1,0 +1,39 @@
+{
+  "recordedDate": "2026-11-28",
+  "timezone": "America/Toronto",
+  "repository": "https://github.com/JWZY/carmilla",
+  "target": "https://javanwang.com/carmilla/",
+  "status": "local checks passed; deployment pending",
+  "local": {
+    "path": "/carmilla/",
+    "routes": 9,
+    "comparisonTalents": 78,
+    "carmillaTalents": 26,
+    "buildSlots": 30,
+    "uniqueBuildIcons": 19,
+    "originalAttachments": 4,
+    "viewports": [
+      [
+        1440,
+        1000
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "noDocumentOverflow": true,
+    "noBrokenImages": true,
+    "fontsLoaded": true,
+    "noBrowserErrors": true,
+    "tierPlacementLinkedCopiesAndUndo": true,
+    "sourceImageDisclosure": true,
+    "javascriptSyntax": "passed",
+    "localReferenceChecker": "passed"
+  },
+  "personalHomepageBefore": {
+    "url": "https://javanwang.com/",
+    "status": 200,
+    "sha256": "46e47259c2f310779ff9e3015a409954b0b5ddadcc9e1e82ab223c748ae9b314"
+  }
+}
