@@ -1,5 +1,20 @@
 # Next rework recommendations — proposals, not shipped
 
+## 29 November: next batch under assessment
+
+Seductive Provocation stays as shipped: the author finds boss eligibility and
+midgame status/stagger useful despite awkward activation. The completed-moving-
+dash idea is parked. Blood Reserve's full-BLOOD normal-form TRAIT reset
+(20/17/14/11-second internal cooldown), Boiling Blood from Life Tap, and additive
+Mass Punishment/Cruel Strike bonuses are the selected next candidates. The author
+requested a power-curve assessment **before implementation**. Published gameplay
+remains 0.4.11; the capacity bonus has not yet changed.
+
+Read the [combined power-curve assessment](power-curve-assessment.md) for the corrected 5.2 example,
+remaining rules, mutually exclusive starters and the uninvested-POWER gap.
+Earlier statements that no next candidate was selected are historical.
+
+
 28 November 2026. These follow the approved Crimson/vanilla-Reserve revision.
 They do not select values or authorize implementation.
 
@@ -36,7 +51,12 @@ Known building blocks: existing health-use detection, regeneration application,
 and Life Tap’s payment event. The exact shared trigger and refresh behavior need
 an implementation audit before claiming this is a simple data-only change.
 
-## 2. Seductive Provocation: make positioning the activation
+## 2. Seductive Provocation: parked on 29 November
+
+**Keep the shipped behavior.** The following moving-dash proposal is retained only
+as historical reasoning; it is not a current recommendation.
+
+### Earlier idea: make positioning the activation
 
 Keep the existing stationary activation and also activate after a completed
 moving DASH, centered on Carmilla’s landing position and facing. Both routes

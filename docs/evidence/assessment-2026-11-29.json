@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-29",
+  "source": "https://buildmaker.ravenswatch.com/api/game-heroes/carmilla?lang=en",
+  "scope": "Published card reference, not engine-formula or gameplay validation.",
+  "skills": [
+    {
+      "id": "d2a267b1-7f99-44b5-a708-0693b03fb066",
+      "name": "Life Tap",
+      "tier": 0,
+      "icon": "http://dt-live-3.passtechgames.com:8080/heroes/carmilla/Skill_Trait_Life_Tap.png",
+      "descriptions": [
+        "\u2022 In <span class=\"key_words\">Winged Form</span>, activating <span class=\"key_words\">TRAIT</span> again consumes health equivalent to <span class=\"key_words\">15%</span> of max health to recover up to <span class=\"improvement\">40</span> <span class=\"degradation\">BLOOD points</span>\n\u2022 This ability cannot be used when below health cost and has a <span class=\"key_words\">10</span>-second cooldown",
+        "\u2022 In <span class=\"key_words\">Winged Form</span>, activating <span class=\"key_words\">TRAIT</span> again consumes health equivalent to <span class=\"key_words\">15%</span> of max health to recover up to <span class=\"improvement\">50</span> <span class=\"degradation\">BLOOD points</span>\n\u2022 This ability cannot be used when below health cost and has a <span class=\"key_words\">10</span>-second cooldown",
+        "\u2022 In <span class=\"key_words\">Winged Form</span>, activating <span class=\"key_words\">TRAIT</span> again consumes health equivalent to <span class=\"key_words\">15%</span> of max health to recover up to <span class=\"improvement\">60</span> <span class=\"degradation\">BLOOD points</span>\n\u2022 This ability cannot be used when below health cost and has a <span class=\"key_words\">10</span>-second cooldown",
+        "\u2022 In <span class=\"key_words\">Winged Form</span>, activating <span class=\"key_words\">TRAIT</span> again consumes health equivalent to <span class=\"key_words\">15%</span> of max health to recover up to <span class=\"improvement\">70</span> <span class=\"degradation\">BLOOD points</span>\n\u2022 This ability cannot be used when below health cost and has a <span class=\"key_words\">10</span>-second cooldown"
+      ]
+    },
+    {
+      "id": "5adf8dba-e5b2-4589-bfd8-3c754bafb645",
+      "name": "Cruel Strike ",
+      "tier": 1,
+      "icon": "http://dt-live-3.passtechgames.com:8080/heroes/carmilla/Skill_Attack_Last_Combo_Move.png",
+      "descriptions": [
+        "\u2022 After <span class=\"key_words\">DASH</span> or <span class=\"key_words\">DEFENSE</span>, the next <span class=\"key_words\">ATTACK</span> starts with a combo finishing move, dealing <span class=\"improvement\">+100%</span> damage ",
+        "\u2022 After <span class=\"key_words\">DASH</span> or <span class=\"key_words\">DEFENSE</span>, the next <span class=\"key_words\">ATTACK</span> starts with a combo finishing move, dealing <span class=\"improvement\">+125%</span> damage ",
+        "\u2022 After <span class=\"key_words\">DASH</span> or <span class=\"key_words\">DEFENSE</span>, the next <span class=\"key_words\">ATTACK</span> starts with a combo finishing move, dealing <span class=\"improvement\">+150%</span> damage ",
+        "\u2022 After <span class=\"key_words\">DASH</span> or <span class=\"key_words\">DEFENSE</span>, the next <span class=\"key_words\">ATTACK</span> starts with a combo finishing move, dealing <span class=\"improvement\">+175%</span> damage "
+      ]
+    },
+    {
+      "id": "3c94a7da-d57c-416f-945e-384279cad214",
+      "name": "Blood Reserve",
+      "tier": 1,
+      "icon": "http://dt-live-3.passtechgames.com:8080/heroes/carmilla/Skill_Passive_Blood_Reserve.png",
+      "descriptions": [
+        "\u2022 Increase maximum <span class=\"degradation\">BLOOD</span> reserve by <span class=\"improvement\">20%</span>",
+        "\u2022 Increase maximum <span class=\"degradation\">BLOOD</span> reserve by <span class=\"improvement\">25%</span>",
+        "\u2022 Increase maximum <span class=\"degradation\">BLOOD</span> reserve by <span class=\"improvement\">30%</span>",
+        "\u2022 Increase maximum <span class=\"degradation\">BLOOD</span> reserve by <span class=\"improvement\">35%</span>"
+      ]
+    },
+    {
+      "id": "12413558-e72a-4319-9e3b-2be6695a36e5",
+      "name": "Boiling Blood",
+      "tier": 1,
+      "icon": "http://dt-live-3.passtechgames.com:8080/heroes/carmilla/Skill_Passive_Life_Use_Regen.png",
+      "descriptions": [
+        "\u2022 After consuming Health for at least <span class=\"key_words\">1</span> second(s) to fuel an ability, gain <span class=\"key_words\">REGENERATION</span> <span class=\"improvement\">+3</span>",
+        "\u2022 After consuming Health for at least <span class=\"key_words\">1</span> second(s) to fuel an ability, gain <span class=\"key_words\">REGENERATION</span> <span class=\"improvement\">+4</span>",
+        "\u2022 After consuming Health for at least <span class=\"key_words\">1</span> second(s) to fuel an ability, gain <span class=\"key_words\">REGENERATION</span> <span class=\"improvement\">+5</span>",
+        "\u2022 After consuming Health for at least <span class=\"key_words\">1</span> second(s) to fuel an ability, gain <span class=\"key_words\">REGENERATION</span> <span class=\"improvement\">+6</span>"
+      ]
+    },
+    {
+      "id": "b61aa384-29bc-442a-a92e-6566573935e5",
+      "name": "Angel and Demon ",
+      "tier": 1,
+      "icon": "http://dt-live-3.passtechgames.com:8080/heroes/carmilla/Skill_Trait_Heal_Buff.png",
+      "descriptions": [
+        "\u2022 When using <span class=\"key_words\">TRAIT</span>:\n\u2022 <span class=\"key_words\">DAY</span>\u00a0: restore <span class=\"improvement\">20</span> health to all nearby heroes\n\u2022 <span class=\"key_words\">NIGHT</span>\u00a0: Grants <span class=\"key_words\">STRENGTH</span> to all nearby heroes for <span class=\"improvement\">4.0</span> seconds ",
+        "\u2022 When using <span class=\"key_words\">TRAIT</span>:\n\u2022 <span class=\"key_words\">DAY</span>\u00a0: restore <span class=\"improvement\">25</span> health to all nearby heroes\n\u2022 <span class=\"key_words\">NIGHT</span>\u00a0: Grants <span class=\"key_words\">STRENGTH</span> to all nearby heroes for <span class=\"improvement\">5.0</span> seconds ",
+        "\u2022 When using <span class=\"key_words\">TRAIT</span>:\n\u2022 <span class=\"key_words\">DAY</span>\u00a0: restore <span class=\"improvement\">30</span> health to all nearby heroes\n\u2022 <span class=\"key_words\">NIGHT</span>\u00a0: Grants <span class=\"key_words\">STRENGTH</span> to all nearby heroes for <span class=\"improvement\">6.0</span> seconds ",
+        "\u2022 When using <span class=\"key_words\">TRAIT</span>:\n\u2022 <span class=\"key_words\">DAY</span>\u00a0: restore <span class=\"improvement\">35</span> health to all nearby heroes\n\u2022 <span class=\"key_words\">NIGHT</span>\u00a0: Grants <span class=\"key_words\">STRENGTH</span> to all nearby heroes for <span class=\"improvement\">7.0</span> seconds "
+      ]
+    },
+    {
+      "id": "9fcd6781-3b42-4240-bc07-135d68f4a5a3",
+      "name": "Mass Punishment ",
+      "tier": 3,
+      "icon": "http://dt-live-3.passtechgames.com:8080/heroes/carmilla/Skill_Ultimate_2_Add_Zone_Attack.png",
+      "descriptions": [
+        "\u2022 Add a fourth <span class=\"key_words\">ATTACK</span> to <span class=\"key_words\">ULTIMATE</span> combo, dealing <span class=\"improvement\">240%</span> area damage ",
+        "\u2022 Add a fourth <span class=\"key_words\">ATTACK</span> to <span class=\"key_words\">ULTIMATE</span> combo, dealing <span class=\"improvement\">300%</span> area damage ",
+        "\u2022 Add a fourth <span class=\"key_words\">ATTACK</span> to <span class=\"key_words\">ULTIMATE</span> combo, dealing <span class=\"improvement\">360%</span> area damage ",
+        "\u2022 Add a fourth <span class=\"key_words\">ATTACK</span> to <span class=\"key_words\">ULTIMATE</span> combo, dealing <span class=\"improvement\">420%</span> area damage "
+      ]
+    }
+  ]
+}

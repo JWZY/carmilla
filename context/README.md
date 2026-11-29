@@ -1,6 +1,9 @@
 # Context index
 
-Captured and consolidated **28 November 2026, America/Toronto**.
+Captured 28 November; updated **29 November 2026, America/Toronto**.
+
+Start with the [next-batch power-curve assessment](../docs/power-curve-assessment.md)
+for the latest direction. The published release remains 0.4.11.
 
 ## Reading order
 

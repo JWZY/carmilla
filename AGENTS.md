@@ -33,3 +33,21 @@ context/0.4.11-handoff.md before answering questions or making changes.
   local and preserve their provenance/credits. Run scripts/check_site.py plus
   browser checks on desktop and mobile for page or deployment changes.
 - No new gameplay rework has been approved by the site-publication request.
+
+## Latest direction — 29 November 2026
+
+- Read docs/power-curve-assessment.md before gameplay work. The user requested
+  assessment before implementing the three selected candidates. No new gameplay
+  assets were changed; the published baseline is still 0.4.11.
+- Keep Seductive Provocation as shipped. Its midgame status/stagger and boss value
+  are useful in the author's playtests; the moving-dash-end idea is parked.
+- Candidates: full BLOOD in normal form resets TRAIT at most once every
+  20/17/14/11 seconds; Boiling Blood also responds to paid Life Tap; additive
+  Mass Punishment/Cruel Strike bonuses preserving standalone behavior.
+- Do not assume whether Blood Reserve retains capacity; the assessment assumes
+  replacement and explicitly records that unresolved implementation rule.
+- Use the author's corrected 5.2 total Mass Punishment model for illustrative
+  arithmetic: 35 × 5.2 × 2.75 = 500.5 versus 35 × (1 + 4.2 + 1.75) = 243.25.
+  Preserve the original community quote with the later correction attributed.
+- Life Tap and Blood Rage are alternative starters. Do not add their proposed
+  benefits together as a normal single-build synergy.

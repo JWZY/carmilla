@@ -1,5 +1,20 @@
 # Carmilla working context — updated 28 November 2026
 
+## 29 November: next batch under assessment
+
+Seductive Provocation stays as shipped: the author finds boss eligibility and
+midgame status/stagger useful despite awkward activation. The completed-moving-
+dash idea is parked. Blood Reserve's full-BLOOD normal-form TRAIT reset
+(20/17/14/11-second internal cooldown), Boiling Blood from Life Tap, and additive
+Mass Punishment/Cruel Strike bonuses are the selected next candidates. The author
+requested a power-curve assessment **before implementation**. Published gameplay
+remains 0.4.11; the capacity bonus has not yet changed.
+
+Read the [combined power-curve assessment](power-curve-assessment.md) for the corrected 5.2 example,
+remaining rules, mutually exclusive starters and the uninvested-POWER gap.
+Earlier statements that no next candidate was selected are historical.
+
+
 ## Current source of truth: published 0.4.11
 
 The user continued development on another machine and supplied the latest release,
@@ -115,8 +130,9 @@ and meaningful resource costs are constraints, not automatic defects to remove.
   BLEED/sustain, and finishers/movement.
 - Attributed reports from Heredos and Pam about Cruel Strike × Mass Punishment.
   Multiplication, finisher access, 360° coverage and dash mobility are distinct
-  hypotheses. Reported damage numbers are not a validated formula; 35 × 4.2 is
-  147, not the quoted 183. No nerf has been selected.
+  hypotheses. The author corrected the example on 29 November to 35 × 5.2 × 2.75 =
+  500.5 and is assessing additive bonuses (243.25 in that isolated model).
+  Actual engine wiring and whole-build impact are not established by the quote.
 - Blood Reserve capacity/generation and stored-blood damage ideas are competing
   deferred alternatives to vanilla capacity; the movement bonus was reverted. Boiling Blood's two refresh rules
   are also alternatives. “Vajra treatment” for Puncture remains undefined.

@@ -77,9 +77,15 @@ Javan's question:
 
 > My immediate fix make Cruel Strike add negative multiplier similar to how Flora dodge from Romeo works 40% of base to 70% of base instead of 125 to 175
 
-These are original player reports. The supplied intermediate arithmetic is not
-a reproducible formula: 35 × 4.2 is 147, not 183. Pam's separate patch numbers and
-Heredos's modifier suggestion are not values selected for this mod.
+These are original player reports, preserved verbatim. On 29 November, Javan
+corrected the example:
+
+> 35 x mass punishment multiplayer 5.2 (make mass 183 ) add Cruel Strike (175%) now it’s 500
+
+Using that model, 35 × 5.2 is 182 (the quoted 183 is approximate), and applying
++175% gives 500.5. Additive bonuses give 243.25. This is arithmetic under the
+author's stated assumptions, not a measured engine formula. Pam's separate patch
+numbers and Heredos's blanket modifier reduction are not selected values.
 
 ## Community ideas, supplied by Javan
 
@@ -226,3 +232,24 @@ author's base-game assessment, not measured mod balance.
 > like, have github pages setup and have it be available at javanwang.com/carmilla.
 >
 > this may require you to open a new repo, just call it carmilla for now. and also in that same repo upload the current context, working info, with a lot of detail and context, capture the original quotes, and images if you can as well from the convo so far, pertaining to the 0.4.11 release
+
+## 29 November — current direction, assessment before implementation
+
+Javan:
+
+> I want to keep seductive provocation as is for now, the fact that it works with bosses has felt like a meaningful improvement, but it's still a bit awkward to use, but it does fill the gap of applying status effects and stagger in the mid game, which works great tbh!
+
+> Full BLOOD while in normal form refreshes your trait cooldown. This effect can happen once every 20/17/14/11 seconds.
+
+> boiling blood: should trigger via life tap as well
+
+> make Mass Punishment's damage bonus additive with Cruel Strikes, instead of multiplicative
+
+> but before you impelment these 3, I'm curious how it will impact the overall power curve, since I'm nerfing her most potent level 10 build of cruel strikes and mass punishment without buffing the other utlimates.
+
+> so I'm wondering if the two tweaks I'm making there with blood reserve and boiling blood - if they actually hit the design goals, and with ALL of the tweaks combined, so these three + the stuff that's in current 0.4.11, if this actually hits and addresses the main design goals I had in mind?
+
+> or is this still missing the mark and I'm iterating away or diagnonally from my design goals?
+
+The [assessment](../docs/power-curve-assessment.md) separates design predictions
+from reported playtests. No gameplay change was made during this assessment.

@@ -1,5 +1,20 @@
 # Open questions and the next working session
 
+## 29 November: next batch under assessment
+
+Seductive Provocation stays as shipped: the author finds boss eligibility and
+midgame status/stagger useful despite awkward activation. The completed-moving-
+dash idea is parked. Blood Reserve's full-BLOOD normal-form TRAIT reset
+(20/17/14/11-second internal cooldown), Boiling Blood from Life Tap, and additive
+Mass Punishment/Cruel Strike bonuses are the selected next candidates. The author
+requested a power-curve assessment **before implementation**. Published gameplay
+remains 0.4.11; the capacity bonus has not yet changed.
+
+Read the [combined power-curve assessment](../docs/power-curve-assessment.md) for the corrected 5.2 example,
+remaining rules, mutually exclusive starters and the uninvested-POWER gap.
+Earlier statements that no next candidate was selected are historical.
+
+
 Current baseline: revised 0.4.11. These are the unresolved items, not a request
 to retest already-confirmed Blood Rage or Seductive Provocation behavior.
 

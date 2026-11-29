@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "release": {
     "version": "0.4.11",
     "title": "Carmilla Rework 0.4.11",
@@ -135,7 +135,7 @@
         "speaker": "Heredos",
         "time": "10:10 PM",
         "quote": "Base 1st hit 35 multiplayer mass multiplayer 4.2 (make mass 183 ) add Cruel Strike now it’s 500",
-        "reading": "Reports an approximately 500-damage result with the combination. The intermediate numbers are not a reproducible formula: 35 × 4.2 is 147, not 183."
+        "reading": "Author correction (29 November): “35 x mass punishment multiplayer 5.2 (make mass 183 ) add Cruel Strike (175%) now it’s 500”. Using that 5.2 total multiplier, 35 × 5.2 = 182 and +175% multiplies it by 2.75, giving 500.5. Additive bonuses would give 35 × (1 + 4.2 + 1.75) = 243.25. This is illustrative arithmetic, not a measured engine formula; the original supplied message is retained below."
       },
       {
         "speaker": "Heredos",
@@ -150,7 +150,7 @@
       "How much of the advantage comes from 360° coverage and mobility rather than damage alone?",
       "Would reducing the shared multiplier weaken Cruel Strike’s ordinary finisher too much?"
     ],
-    "boundary": "These are player reports from the conversation supplied by the author. The transcript does not establish exact formulas, controlled DPS measurements, or an approved nerf."
+    "boundary": "Original reports are preserved verbatim. The author corrected the example to a 5.2 total Mass Punishment multiplier on 29 November and proposed additive stacking with Cruel Strike. Gameplay implementation is held for the power-curve assessment; no total-build DPS measurement is implied."
   },
   "themes": [
     {
@@ -218,7 +218,7 @@
           "goals": [
             "Smooth the power curve"
           ],
-          "note": "A deferred alternative to vanilla capacity. The movement-speed experiment was reverted at the author’s request; no replacement rework is selected."
+          "note": "Historical alternative. The author’s current candidate is a normal-form, full-BLOOD TRAIT cooldown reset with a rarity-scaled internal cooldown; not yet shipped."
         },
         {
           "id": "razor-blood",
@@ -240,7 +240,7 @@
           "goals": [
             "Smooth the power curve"
           ],
-          "note": "A deferred alternative to vanilla capacity. The movement-speed experiment was reverted at the author’s request; no replacement rework is selected."
+          "note": "Historical alternative. The author’s current candidate is a normal-form, full-BLOOD TRAIT cooldown reset with a rarity-scaled internal cooldown; not yet shipped."
         },
         {
           "id": "overflow-damage",
@@ -264,13 +264,14 @@
         {
           "id": "trait-reset",
           "title": "Reset TRAIT at full BLOOD",
-          "detail": "Reaching maximum BLOOD resets the TRAIT cooldown.",
-          "status": "Proposal",
+          "detail": "Author’s 29 November variant: full BLOOD in normal form refreshes TRAIT cooldown through Blood Reserve, at most once every 20/17/14/11 seconds.",
+          "status": "Selected for assessment",
           "source": "Community ideas supplied by the author",
           "goals": [
             "Smooth the power curve",
             "Respect her limitations"
-          ]
+          ],
+          "note": "Not shipped. Capacity retention/replacement and exact reset eligibility remain to be specified."
         },
         {
           "id": "trait-uptime-cooldown",
@@ -300,7 +301,7 @@
             "Smooth the power curve",
             "Respect her limitations"
           ],
-          "note": "The two refresh rules are alternatives; neither has been selected."
+          "note": "The author selected only adding Life Tap as a trigger for assessment on 29 November. These broader refresh variants remain unselected."
         },
         {
           "id": "extend-bleed",
@@ -351,7 +352,7 @@
           "goals": [
             "Reduce the outliers"
           ],
-          "note": "No nerf is approved. Compare its standalone value as well as Mass Punishment’s payoff."
+          "note": "The author instead proposes additive stacking of Mass Punishment and Cruel Strike, assessed before implementation. Heredos’s blanket modifier reduction is not selected."
         },
         {
           "id": "puncture-full-blood",
@@ -367,7 +368,7 @@
       ]
     }
   ],
-  "sourceNote": "Community material was supplied in this chat on 28 November 2026. Original message dates and a public conversation link were not supplied. Speaker names are retained only where given. No new balance decision is implied.",
+  "sourceNote": "Original community material and build baseline were supplied on 28 November; author corrections and the next-batch assessment were added on 29 November 2026. Original community dates/link were not supplied. Shipped behavior and proposals remain separate.",
   "buildBaseline": {
     "path": "build-baseline.json",
     "page": "#builds",
@@ -381,5 +382,29 @@
     "preferredStarter": "Bat Master",
     "preferredLateGame": "Blood Lash + Cruel Strike + Mass Punishment",
     "status": "Reference baseline; no new rework chosen"
+  },
+  "proposalReview": {
+    "date": "2026-11-29",
+    "status": "Author-selected direction; assess before implementation. Published gameplay remains 0.4.11.",
+    "keep": "Seductive Provocation stays as shipped. The author reports meaningful midgame status/stagger value and boss usefulness despite awkward activation. Moving-dash-end activation is parked.",
+    "changes": [
+      {
+        "name": "Blood Reserve",
+        "proposal": "Full BLOOD in normal form refreshes TRAIT cooldown, at most once every 20/17/14/11 seconds.",
+        "open": "Capacity replacement versus retention and exact reset eligibility need a rule."
+      },
+      {
+        "name": "Boiling Blood",
+        "proposal": "Also trigger the existing regeneration effect on a successfully paid Life Tap.",
+        "open": "Preserve existing strength and ordinary health-fuel behavior; no broader refresh rewrite is selected."
+      },
+      {
+        "name": "Mass Punishment + Cruel Strike",
+        "proposal": "Stack the two damage bonuses additively while preserving standalone behavior.",
+        "open": "Trace the actual damage operation; the 5.2 example is the author’s corrected illustrative model."
+      }
+    ],
+    "assessment": "Aligned with reducing outliers and improving alternative resource loops; uninvested late-game POWER remains only indirectly addressed.",
+    "document": "power-curve-assessment.md"
   }
 }

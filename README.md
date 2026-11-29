@@ -12,6 +12,9 @@ SDK and implementation remain in
 
 ## Start here
 
+Latest: [29 November power-curve assessment](docs/power-curve-assessment.md) —
+Seductive held steady; three proposed changes assessed before implementation.
+
 1. [Current 0.4.11 handoff](context/0.4.11-handoff.md) — shipped behavior, confirmations and remaining checks.
 2. [Original conversation excerpts](context/conversation-quotes.md) — the author’s instructions, supplied community quotes and later corrections.
 3. [Build baseline](docs/build-baseline.md) — pictured talents, the author’s 10 / 8 / 4 ratings and current preferred choices.
