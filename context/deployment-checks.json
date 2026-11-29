@@ -478,5 +478,76 @@
       ]
     }
   },
-  "browserErrors": []
+  "browserErrors": [],
+  "rubricUpdate": {
+    "recordedDate": "2026-11-29",
+    "publishedSiteCommit": "72b695e5eee9498091ddc66fcb1b371b1cc2da40",
+    "url": "https://javanwang.com/carmilla/#design-rubric",
+    "status": "published and live checks passed",
+    "build": {
+      "status": "built",
+      "commit": "72b695e5eee9498091ddc66fcb1b371b1cc2da40",
+      "error": {
+        "message": null
+      }
+    },
+    "localChecks": {
+      "rubricExports": "passed",
+      "siteReferencesAndTenRoutes": "passed",
+      "javascriptSyntax": "passed",
+      "diffWhitespace": "passed"
+    },
+    "browser": {
+      "method": "native Chrome accessibility and visual inspection",
+      "localDesktop": "passed",
+      "localMobile": {
+        "viewport": [
+          390,
+          844
+        ],
+        "stackedTable": "passed",
+        "evidenceDisclosureExpandAndCollapse": "passed"
+      },
+      "publicDesktop": "rubric route, selected navigation and assessment visibly rendered",
+      "browserRankingsChanged": false
+    },
+    "http": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "fab41dac68476917a8f71165b2bb8d1b5366429f5b145bfe85de0ae41569c7a6"
+      },
+      {
+        "path": "app.js",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "7983b70b06dd03f76317d72964b26c5c599d67341f9ab6b704ba3e4875418de0"
+      },
+      {
+        "path": "rubric.css",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "7cb561f6e6cc5362c3db98e53de6f8ed3e1d09e364dfab0a6080d3f8aa2e2102"
+      },
+      {
+        "path": "design-rubric.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "c0e5ac9781831ae4d79c0d114ea1eaa7bad13976052d9864e7566c01f3fc063a"
+      },
+      {
+        "path": "design-rubric.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "ea09bba81fa610ef731cee1b5301ef2fa37f56c1d82361838fea69442691f921"
+      },
+      {
+        "path": "rubric-scorecard.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "797f0fc9cc10fb8d74db3c23d01a7677b99ce37e4bcaee0db32d7f49108449e3"
+      }
+    ]
+  }
 }
