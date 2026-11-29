@@ -75,3 +75,13 @@ Blood Reserve stays vanilla for now. Onslaught and Puncture already have major
 reworks; evaluation of their current role takes priority over another mechanic.
 The selected MP exception is documented above. Community numbers remain illustrative,
 not a validated full-build damage formula.
+
+## 29 November: reusable rubric requested
+
+The author asked for a reusable letter-grade assessment of the whole package
+assuming the proposed Blood Reserve reset, including POWER across the run,
+theme, the late spike, midgame weakness and the fewest-changes principle. The
+[rubric](../docs/design-rubric.md) separates four core outcomes from five supporting
+qualities and records an overall B design projection. No gameplay was changed.
+The reset replacing capacity is an explicit modeling assumption, not an answer
+to the still-open implementation question. A blank scorecard is downloadable.

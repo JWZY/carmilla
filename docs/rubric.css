@@ -1,0 +1,65 @@
+/* A reading table, using the workbench's existing paper and type. */
+#design-rubric h1 { max-width: 820px; }
+.rubric-verdict { border-block: 1px solid var(--ink); padding: 24px 0 14px; margin: 28px 0 12px; }
+.rubric-verdict h2 { max-width: 32ch; font-size: clamp(27px, 3vw, 36px); }
+.rubric-verdict p { max-width: 86ch; }
+.rubric-links { display: flex; flex-wrap: wrap; gap: 12px 25px; font-size: 13px; margin: 22px 0 32px; }
+.rubric-table { width: 100%; border-collapse: collapse; text-align: left; table-layout: fixed; }
+.rubric-table caption { text-align: left; font-size: 12px; color: var(--muted); padding-bottom: 12px; }
+.rubric-table th, .rubric-table td { padding: 20px 12px; border-top: 1px solid var(--line); vertical-align: top; font-size: 13px; overflow-wrap: anywhere; }
+.rubric-table thead th { font-size: 12px; padding-block: 12px; background: var(--cream); border-top-color: var(--ink); }
+.rubric-table thead th:nth-child(1) { width: 22%; }
+.rubric-table thead th:nth-child(2) { width: 8%; }
+.rubric-table thead th:nth-child(3) { width: 42%; }
+.rubric-table thead th:nth-child(4) { width: 28%; }
+.rubric-table th[scope=row] { font-size: 15px; line-height: 1.5; font-weight: 600; }
+.rubric-table .rubric-grade { font: 500 27px/1.25 Newsreader, Georgia, serif; color: var(--accent); white-space: nowrap; }
+.rubric-table p { margin: 0 0 12px; }
+.rubric-table .rubric-gap { color: var(--muted); }
+.rubric-table details { margin-top: 12px; }
+.rubric-table summary { cursor: pointer; font-size: 12px; color: var(--accent); padding: 8px 0; }
+.rubric-table details p { margin: 10px 0; }
+.rubric-table .rubric-group th { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; padding: 18px 12px 10px; color: var(--accent); border-top: 1px solid var(--ink); }
+.rubric-mobile-label { display: none; }
+.rubric-section { margin-top: 48px; }
+.rubric-section h2 { font-size: 30px; }
+.rubric-section > p { max-width: 90ch; }
+.rubric-section li { margin-block: 10px; }
+.rubric-scale { border-top: 1px solid var(--line); }
+.rubric-scale > div { display: grid; grid-template-columns: 220px 1fr; gap: 24px; padding: 15px 0; border-bottom: 1px solid var(--line); }
+.rubric-scale dt { font-weight: 600; font-size: 14px; }
+.rubric-scale dd { margin: 0; font-size: 13px; }
+.rubric-loop { display: flex; flex-wrap: wrap; list-style: decimal inside; padding: 0; gap: 8px 26px; border-block: 1px solid var(--line); margin-block: 24px; }
+.rubric-loop li { flex: 1 1 150px; font-size: 14px; padding-block: 10px; }
+.rubric-stage-scroll { overflow-x: auto; }
+.rubric-stages { width: 100%; min-width: 580px; border-collapse: collapse; text-align: left; }
+.rubric-stages th, .rubric-stages td { padding: 16px 12px; border-top: 1px solid var(--line); vertical-align: top; font-size: 13px; }
+.rubric-stages th:first-child { width: 18%; }
+.rubric-stages thead th { background: var(--cream); }
+@media (max-width: 1000px) and (min-width: 761px) {
+  .rubric-table th, .rubric-table td { padding-inline: 8px; }
+}
+@media (max-width: 760px) {
+  .rubric-table, .rubric-table tbody, .rubric-table tr, .rubric-table td, .rubric-table th { display: block; width: auto; }
+  .rubric-table caption { display: block; width: 100%; }
+  .rubric-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .rubric-table tr { padding: 24px 0; border-top: 1px solid var(--line); }
+  .rubric-table th, .rubric-table td { border: 0; padding: 0; }
+  .rubric-table th[scope=row] { font-size: 18px; }
+  .rubric-table .rubric-grade { margin-block: 12px; font-size: 24px; }
+  .rubric-table td:last-child { margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--line); }
+  .rubric-mobile-label { display: block; color: var(--muted); font: 600 12px/1.4 'DM Sans', sans-serif; margin-bottom: 8px; }
+  .rubric-grade .rubric-mobile-label { display: inline; margin-right: 8px; }
+  .rubric-table .rubric-group { padding: 14px 0; border-top-color: var(--ink); }
+  .rubric-table .rubric-group th { border: 0; padding: 0; }
+  .rubric-scale > div { grid-template-columns: 1fr; gap: 6px; }
+  .rubric-section { margin-top: 36px; }
+  .rubric-loop { display: block; }
+  .rubric-loop li { margin: 0; padding-block: 12px; }
+}
+@media print {
+  .rubric-links { display: none; }
+  .rubric-stage-scroll { overflow: visible; }
+  .rubric-stages { min-width: 0; }
+  .rubric-table tr, .rubric-stages tr { break-inside: avoid; }
+}

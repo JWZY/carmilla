@@ -48,7 +48,7 @@ class Page(HTMLParser):
 
 page = Page(SITE / 'index.html')
 page.feed(page.source.read_text())
-expected_routes = {'talent-map', 'base-kits', 'carmilla-tiers', 'builds', 'direction', 'review', 'connections', 'inventory', 'feedback'}
+expected_routes = {'design-rubric', 'talent-map', 'base-kits', 'carmilla-tiers', 'builds', 'direction', 'review', 'connections', 'inventory', 'feedback'}
 require(set(page.routes) == expected_routes, 'Unexpected page routes')
 
 json_files = list(ROOT.rglob('*.json'))
@@ -76,6 +76,12 @@ atlas = json.loads((SITE / 'talent-atlas.json').read_text())
 groups = json.loads((SITE / 'talent-groups.json').read_text())
 builds = json.loads((SITE / 'build-baseline.json').read_text())
 context = json.loads((SITE / 'rework-context.json').read_text())
+rubric = json.loads((SITE / 'design-rubric.json').read_text())
+require(len(rubric['criteria']) == 9, 'Rubric v1 must contain nine criteria')
+require(len({c['id'] for c in rubric['criteria']}) == 9, 'Duplicate rubric criterion IDs')
+require(sum(c['group'] == 'Core outcomes' for c in rubric['criteria']) == 4, 'Expected four core rubric outcomes')
+require([s['grade'] for s in rubric['scale']] == ['A', 'B', 'C', 'D', 'F'], 'Rubric grade anchors changed')
+require('not in the current ZIP' in rubric['scenario']['status'], 'Proposed Reserve must remain distinct from the package')
 require(len(research['talents']) == 26, 'Carmilla inventory must have 26 talents')
 require(len(atlas['records']) == 52, 'Comparison must have 52 Scarlet/Aladdin talents')
 require(sum(len(v) for v in groups['groups'].values()) == 78, 'Grouping coverage must contain 78 talents')

@@ -30,7 +30,7 @@ Keep all image/font/script/fetch references relative. `docs/.nojekyll` prevents
 unnecessary Jekyll processing; no install or bundle step is required.
 
 Before pushing, inspect local changes for unrelated files and run the checker
-plus a browser smoke test at desktop/mobile widths. Verify the nine hash routes,
+plus a browser smoke test at desktop/mobile widths. Verify the ten hash routes,
 comparison data, tier interaction, current-release text and source-image disclosures.
 A new origin has separate local storage; never clear a user's rankings to validate
 rendering. Use an isolated test browser.
@@ -66,3 +66,11 @@ worked at both widths, all 45 checked site assets matched local hashes, and
 HTTP/missing-trailing-slash requests resolved to the HTTPS project URL. The
 personal homepage's content hash remained unchanged. The published content
 commit and Pages build result are recorded in the check file.
+
+## Rubric page update — 29 November 2026
+
+The added `#design-rubric` route brings the workbench to ten pages. The fixed
+rubric and proposed-package snapshot live in `docs/design-rubric.json`; render
+with `python3 scripts/export_rubric.py`, then check with `--check` plus the site
+checker. The new page and expandable evidence were inspected in native Chrome
+at desktop size and a 390×844 responsive viewport. No browser rankings were changed.

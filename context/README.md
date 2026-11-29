@@ -5,6 +5,14 @@ Captured 28 November; updated **29 November 2026, America/Toronto**.
 Start with the [0.4.12 MP candidate](../docs/releases/0.4.12-candidate.md)
 for the latest implementation decision. The earlier additive assessment is historical. The published release remains 0.4.11.
 
+## Reusable design evaluation
+
+The [design rubric v1](../docs/design-rubric.md) assesses **0.4.12 plus hypothetical
+Blood Reserve** at overall B. It is a design projection, not another package
+release or a new playtest result. [Blank scorecard](../docs/rubric-scorecard.md).
+The live workbench exposes it as the Design rubric page. Keep its nine criteria
+fixed when comparing future iterations.
+
 ## Reading order
 
 | File | Purpose |

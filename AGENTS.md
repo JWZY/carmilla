@@ -50,3 +50,14 @@ context/0.4.11-handoff.md before answering questions or making changes.
   historical. These are illustrative isolated hits, not measured total DPS.
 - Life Tap and Blood Rage are alternative starters. Do not add their proposed
   benefits together as a normal single-build synergy.
+
+## Reusable rubric — 29 November 2026
+
+- The Design rubric page evaluates hypothetical 0.4.12 + Blood Reserve, not the
+  actual candidate ZIP. Capacity replacement is an assessment assumption only;
+  Boiling Blood's Life Tap addition remains excluded.
+- `docs/design-rubric.json` is the source for stable rubric v1 criteria and this
+  assessment. `python3 scripts/export_rubric.py` renders the page and Markdown;
+  use `--check` to verify they agree. Keep older assessment snapshots when regrading.
+- Grades measure goal attainment, not talent tiers, player skill, tested build
+  strength or a new numerical 10 / 8 / 4 baseline. Overall B is editorial.
