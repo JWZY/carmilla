@@ -60,3 +60,9 @@ all nine routes, linked tier placement/undo, image disclosures, fonts and local
 references. [Desktop screenshot](evidence/site-desktop.png) ·
 [Mobile screenshot](evidence/site-mobile.png). Live deployment results are recorded
 in [deployment-checks.json](deployment-checks.json).
+
+The first deployment passed on 28 November 2026 (America/Toronto): nine routes
+worked at both widths, all 45 checked site assets matched local hashes, and
+HTTP/missing-trailing-slash requests resolved to the HTTPS project URL. The
+personal homepage's content hash remained unchanged. The published content
+commit and Pages build result are recorded in the check file.

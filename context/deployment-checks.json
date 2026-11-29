@@ -3,7 +3,7 @@
   "timezone": "America/Toronto",
   "repository": "https://github.com/JWZY/carmilla",
   "target": "https://javanwang.com/carmilla/",
-  "status": "local checks passed; deployment pending",
+  "status": "published and live checks passed",
   "local": {
     "path": "/carmilla/",
     "routes": 9,
@@ -35,5 +35,448 @@
     "url": "https://javanwang.com/",
     "status": 200,
     "sha256": "46e47259c2f310779ff9e3015a409954b0b5ddadcc9e1e82ab223c748ae9b314"
-  }
+  },
+  "publishedSiteCommit": "2c5b9844ceb0d91ff03253406196b6332f776a0b",
+  "pages": {
+    "status": "built",
+    "html_url": "https://javanwang.com/carmilla/",
+    "cname": null,
+    "build_type": "legacy",
+    "source": {
+      "branch": "main",
+      "path": "/docs"
+    },
+    "https_enforced": true
+  },
+  "build": {
+    "status": "built",
+    "commit": "2c5b9844ceb0d91ff03253406196b6332f776a0b",
+    "duration": 20753,
+    "created_at": "2026-11-29T04:45:31Z",
+    "updated_at": "2026-11-29T04:45:51Z",
+    "error": {
+      "message": null
+    }
+  },
+  "http": {
+    "assets": [
+      {
+        "path": "app.js",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "atlas.js",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "base-kits.json",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "build-baseline.json",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "builds.js",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "context.css",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "context.js",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "evidence/build-baseline/1-defense-ultimate-original.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "evidence/build-baseline/1-defense-ultimate-talents.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "evidence/build-baseline/2-special-original.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "evidence/build-baseline/2-special-talents.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "evidence/build-baseline/3-power-original.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "evidence/build-baseline/3-power-talents.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "focus.js",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "fonts/dm-sans-400.ttf",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "fonts/dm-sans-500.ttf",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "fonts/dm-sans-600.ttf",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "fonts/dm-sans.ttf",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "fonts/newsreader.ttf",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Ability_Carmilla_Ultimate_1.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Ability_Carmilla_Ultimate_2.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Attack_Bleed.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Attack_Last_Combo_Move.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Defense_Aoe_Bleed.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Defense_Master.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Defense_Projectile.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Passive_Critical_Bleed.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Power_Bleed_Crit.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Power_Maintained_Damage.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Power_Quest.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Power_Range.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Power_Special_Bomb.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Special_Critical_Distance.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Special_Marked.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Special_Quest.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Trait_Heal_Buff.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Ultimate_1_Return.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "images/carmilla-talents/Skill_Ultimate_2_Add_Zone_Attack.png",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "research.json",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "rework-context.json",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "style.css",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "talent-atlas.json",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "talent-groups.json",
+        "status": 200,
+        "matchesLocal": true
+      },
+      {
+        "path": "tiers.js",
+        "status": 200,
+        "matchesLocal": true
+      }
+    ],
+    "redirects": [
+      {
+        "requested": "https://javanwang.com/carmilla",
+        "final": "https://javanwang.com/carmilla/",
+        "status": 200
+      },
+      {
+        "requested": "http://javanwang.com/carmilla/",
+        "final": "https://javanwang.com/carmilla/",
+        "status": 200
+      }
+    ],
+    "personalHomepageAfter": {
+      "status": 200,
+      "sha256": "46e47259c2f310779ff9e3015a409954b0b5ddadcc9e1e82ab223c748ae9b314"
+    },
+    "homepageUnchanged": true
+  },
+  "browser": {
+    "desktop": {
+      "brokenImages": [],
+      "contextLink": "https://github.com/JWZY/carmilla/tree/main/context",
+      "fonts": "loaded",
+      "routes": [
+        {
+          "id": "inventory",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3787,
+          "visible": true
+        },
+        {
+          "id": "base-kits",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 8346,
+          "visible": true
+        },
+        {
+          "id": "carmilla-tiers",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 1662,
+          "visible": true
+        },
+        {
+          "id": "talent-map",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 2681,
+          "visible": true
+        },
+        {
+          "id": "builds",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 5817,
+          "visible": true
+        },
+        {
+          "id": "direction",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 2637,
+          "visible": true
+        },
+        {
+          "id": "review",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3219,
+          "visible": true
+        },
+        {
+          "id": "connections",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3874,
+          "visible": true
+        },
+        {
+          "id": "feedback",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3645,
+          "visible": true
+        }
+      ],
+      "sourceDisclosure": true,
+      "sourceImageWidth": 1662,
+      "url": "https://javanwang.com/carmilla/",
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    "mobile": {
+      "brokenImages": [],
+      "contextLink": "https://github.com/JWZY/carmilla/tree/main/context",
+      "fonts": "loaded",
+      "routes": [
+        {
+          "id": "inventory",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3158,
+          "visible": true
+        },
+        {
+          "id": "base-kits",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 8346,
+          "visible": true
+        },
+        {
+          "id": "carmilla-tiers",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 1662,
+          "visible": true
+        },
+        {
+          "id": "talent-map",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 2727,
+          "visible": true
+        },
+        {
+          "id": "builds",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 5924,
+          "visible": true
+        },
+        {
+          "id": "direction",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 2637,
+          "visible": true
+        },
+        {
+          "id": "review",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3211,
+          "visible": true
+        },
+        {
+          "id": "connections",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3870,
+          "visible": true
+        },
+        {
+          "id": "feedback",
+          "loading": false,
+          "overflow": false,
+          "soleVisible": true,
+          "textLength": 3645,
+          "visible": true
+        }
+      ],
+      "sourceDisclosure": true,
+      "sourceImageWidth": 1662,
+      "url": "https://javanwang.com/carmilla/",
+      "viewport": [
+        390,
+        844
+      ]
+    }
+  },
+  "browserErrors": []
 }
