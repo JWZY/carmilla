@@ -118,3 +118,21 @@ There is no framework/build system or server API. Asset and fetch URLs are
 relative for `/carmilla/`. Fonts/icons are bundled locally. The public site has
 no account system; tier assignments are browser-local under
 `carmilla-tier-list-v1`. Origin changes separate localhost and public rankings.
+
+## Next-release candidate: MP damage exception
+
+The latest implementation is [0.4.12 candidate](../docs/releases/0.4.12-candidate.md),
+source commit `d1479b54`, branch `codex/carmilla-0.4.12` in the SDK repository.
+Use `revise_0412.py` against the **revised** 0.4.11 ZIP; default output includes
+only the selected MP exception and its tooltips. Additive stacking is superseded.
+Only Cruel Strike's owned damage-debuff condition on `Ultimate 2 Ability Damage`
+changes. It reads `Cruel Strike Bonus Outside Mass Punishment` through the native
+tester boolean accessor; the predicate is Cruel armed AND MP active-combo-zone
+event OFF. The existing MP damage selector uses the same event. Do not edit the
+combo-start selector or clone the shared damage component just for this exception.
+
+The optional `--boiling` authoring path adds an owned, one-frame gate into the
+existing regeneration proc from successful Life Tap payment, both base and Update6.
+It is separately package-tested but is not in the default MP candidate. Blood
+Reserve remains vanilla; its capacity decision and targeted cooldown reset are
+still open. No SDK, loader, save or installed game files were changed.

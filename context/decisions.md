@@ -1,18 +1,19 @@
 # Decisions and evolution
 
-## 29 November: next batch under assessment
+## 29 November: Mass Punishment candidate implemented
 
-Seductive Provocation stays as shipped: the author finds boss eligibility and
-midgame status/stagger useful despite awkward activation. The completed-moving-
-dash idea is parked. Blood Reserve's full-BLOOD normal-form TRAIT reset
-(20/17/14/11-second internal cooldown), Boiling Blood from Life Tap, and additive
-Mass Punishment/Cruel Strike bonuses are the selected next candidates. The author
-requested a power-curve assessment **before implementation**. Published gameplay
-remains 0.4.11; the capacity bonus has not yet changed.
+The author selected removal of **Cruel Strike’s damage bonus from Mass Punishment
+only**, retaining the vanilla combo-finisher shortcut and standalone Cruel Strike
+bonus. This replaces the earlier additive-stacking proposal. See the
+[0.4.12 candidate](../docs/releases/0.4.12-candidate.md) for scope, package checks and live-test cases.
+Published gameplay remains **0.4.11**; the candidate is not yet game-tested.
 
-Read the [combined power-curve assessment](../docs/power-curve-assessment.md) for the corrected 5.2 example,
-remaining rules, mutually exclusive starters and the uninvested-POWER gap.
-Earlier statements that no next candidate was selected are historical.
+Blood Reserve’s full-BLOOD normal-form TRAIT reset (20/17/14/11 seconds) remains
+pending the capacity-retention rule and precise reset wiring. Boiling Blood’s
+paid-Life-Tap trigger is prepared as a separately tested builder option; it is
+not in the focused MP candidate. Seductive Provocation stays as shipped.
+Earlier statements that nothing was selected or that additivity was selected
+are historical.
 
 
 This is an ordered account of the working conversation, not a dated changelog for
@@ -72,5 +73,5 @@ benefit to the already dominant DEFENSE + ULTIMATE route.
 
 Blood Reserve stays vanilla for now. Onslaught and Puncture already have major
 reworks; evaluation of their current role takes priority over another mechanic.
-No Cruel Strike/Mass Punishment nerf has been selected; community numbers are
-not a validated formula or permission to implement a damage multiplier.
+The selected MP exception is documented above. Community numbers remain illustrative,
+not a validated full-build damage formula.

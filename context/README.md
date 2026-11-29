@@ -2,8 +2,8 @@
 
 Captured 28 November; updated **29 November 2026, America/Toronto**.
 
-Start with the [next-batch power-curve assessment](../docs/power-curve-assessment.md)
-for the latest direction. The published release remains 0.4.11.
+Start with the [0.4.12 MP candidate](../docs/releases/0.4.12-candidate.md)
+for the latest implementation decision. The earlier additive assessment is historical. The published release remains 0.4.11.
 
 ## Reading order
 

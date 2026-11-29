@@ -253,3 +253,15 @@ Javan:
 
 The [assessment](../docs/power-curve-assessment.md) separates design predictions
 from reported playtests. No gameplay change was made during this assessment.
+
+## 29 November — selected MP implementation
+
+Author, superseding the earlier additive-stacking proposal:
+
+> okay so let's implement option 3 as part of the next release, so the damage multiplier isn't there but the shortcut interaction from vanilla is retained
+
+The behavior clause resolves the option number: remove Cruel Strike’s damage
+bonus from MP only; preserve the vanilla shortcut. It does not authorize a
+one-hit MP replacement, reduced hit count, new MP cooldown or global Cruel nerf.
+The 0.4.12 candidate implements this exception. The first additive request above
+is retained verbatim as historical context.

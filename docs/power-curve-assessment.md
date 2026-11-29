@@ -1,5 +1,16 @@
 # Power-curve assessment — 29 November 2026
 
+> **Later decision, 29 November:** The author selected removing Cruel Strike’s
+> damage bonus from MP entirely, with the vanilla shortcut retained. That fix is
+> now in the [0.4.12 candidate](releases/0.4.12-candidate.md), package-checked but
+> not game-tested. The additive assessment below is historical. In its isolated
+> example, the selected option gives **182 instead of 500.5** per hit (63.6% less),
+> not 243.25. Up to 12 MP hits remain possible in the discussed 12-attack example;
+> no shortcut, hit-count or cooldown change was selected. Broader resource-loop
+> analysis remains useful, but Blood Reserve and Boiling Blood are not included
+> in this focused candidate. This percentage is not a measured full-build nerf.
+
+
 **Assessment before implementation.** Published gameplay remains 0.4.11. The
 three changes below are the author's intended next batch, held for this design
 assessment. Seductive Provocation is explicitly being kept as it is.

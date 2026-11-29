@@ -135,7 +135,7 @@
         "speaker": "Heredos",
         "time": "10:10 PM",
         "quote": "Base 1st hit 35 multiplayer mass multiplayer 4.2 (make mass 183 ) add Cruel Strike now it’s 500",
-        "reading": "Author correction (29 November): “35 x mass punishment multiplayer 5.2 (make mass 183 ) add Cruel Strike (175%) now it’s 500”. Using that 5.2 total multiplier, 35 × 5.2 = 182 and +175% multiplies it by 2.75, giving 500.5. Additive bonuses would give 35 × (1 + 4.2 + 1.75) = 243.25. This is illustrative arithmetic, not a measured engine formula; the original supplied message is retained below."
+        "reading": "Author correction (29 November): “35 x mass punishment multiplayer 5.2 (make mass 183 ) add Cruel Strike (175%) now it’s 500”. Using that model, 35 × 5.2 × 2.75 = 500.5. The selected fix removes only Cruel Strike’s damage bonus from MP, giving 35 × 5.2 = 182 while keeping the shortcut. The earlier additive proposal (243.25) is superseded. These are illustrative numbers, not measured engine damage."
       },
       {
         "speaker": "Heredos",
@@ -150,7 +150,7 @@
       "How much of the advantage comes from 360° coverage and mobility rather than damage alone?",
       "Would reducing the shared multiplier weaken Cruel Strike’s ordinary finisher too much?"
     ],
-    "boundary": "Original reports are preserved verbatim. The author corrected the example to a 5.2 total Mass Punishment multiplier on 29 November and proposed additive stacking with Cruel Strike. Gameplay implementation is held for the power-curve assessment; no total-build DPS measurement is implied."
+    "boundary": "Original reports are preserved verbatim. The latest author decision removes Cruel Strike’s damage bonus only from Mass Punishment and retains the vanilla shortcut. This is implemented in a package-checked 0.4.12 candidate; live validation remains open and the public release stays 0.4.11."
   },
   "themes": [
     {
@@ -352,7 +352,7 @@
           "goals": [
             "Reduce the outliers"
           ],
-          "note": "The author instead proposes additive stacking of Mass Punishment and Cruel Strike, assessed before implementation. Heredos’s blanket modifier reduction is not selected."
+          "note": "Latest selection: exclude Cruel Strike’s bonus only from Mass Punishment, keeping the vanilla shortcut and standalone bonus. Additive stacking and a blanket Cruel Strike reduction are not selected."
         },
         {
           "id": "puncture-full-blood",
@@ -368,7 +368,7 @@
       ]
     }
   ],
-  "sourceNote": "Original community material and build baseline were supplied on 28 November; author corrections and the next-batch assessment were added on 29 November 2026. Original community dates/link were not supplied. Shipped behavior and proposals remain separate.",
+  "sourceNote": "Original community material and build baseline were supplied on 28 November; author corrections and the next-batch assessment were added on 29 November 2026. Original community dates/link were not supplied. Shipped behavior and proposals remain separate. The later 29 November implementation decision supersedes additive stacking; original quotes remain unchanged.",
   "buildBaseline": {
     "path": "build-baseline.json",
     "page": "#builds",
@@ -381,11 +381,11 @@
     },
     "preferredStarter": "Bat Master",
     "preferredLateGame": "Blood Lash + Cruel Strike + Mass Punishment",
-    "status": "Reference baseline; no new rework chosen"
+    "status": "Reference baseline; the separate MP interaction fix is selected for the next release."
   },
   "proposalReview": {
     "date": "2026-11-29",
-    "status": "Author-selected direction; assess before implementation. Published gameplay remains 0.4.11.",
+    "status": "Mass Punishment’s damage exception is implemented in the 0.4.12 candidate and package-checked, not yet tested in game. Published gameplay remains 0.4.11. Blood Reserve’s capacity rule is pending; Boiling Blood’s addition is prepared separately.",
     "keep": "Seductive Provocation stays as shipped. The author reports meaningful midgame status/stagger value and boss usefulness despite awkward activation. Moving-dash-end activation is parked.",
     "changes": [
       {
@@ -396,12 +396,12 @@
       {
         "name": "Boiling Blood",
         "proposal": "Also trigger the existing regeneration effect on a successfully paid Life Tap.",
-        "open": "Preserve existing strength and ordinary health-fuel behavior; no broader refresh rewrite is selected."
+        "open": "Prepared and package-checked as an optional builder change, outside the focused MP candidate. Existing strength and ordinary health-fuel behavior stay unchanged."
       },
       {
         "name": "Mass Punishment + Cruel Strike",
-        "proposal": "Stack the two damage bonuses additively while preserving standalone behavior.",
-        "open": "Trace the actual damage operation; the 5.2 example is the author’s corrected illustrative model."
+        "proposal": "Cruel Strike’s damage bonus does not apply to Mass Punishment; retain the vanilla combo-finisher shortcut and ordinary Cruel Strike bonus.",
+        "open": "Implemented in the 0.4.12 candidate. Confirm MP damage, ordinary Cruel Strike damage and unchanged shortcut behavior in game."
       }
     ],
     "assessment": "Aligned with reducing outliers and improving alternative resource loops; uninvested late-game POWER remains only indirectly addressed.",

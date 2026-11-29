@@ -1,18 +1,19 @@
 # Open questions and the next working session
 
-## 29 November: next batch under assessment
+## 29 November: Mass Punishment candidate implemented
 
-Seductive Provocation stays as shipped: the author finds boss eligibility and
-midgame status/stagger useful despite awkward activation. The completed-moving-
-dash idea is parked. Blood Reserve's full-BLOOD normal-form TRAIT reset
-(20/17/14/11-second internal cooldown), Boiling Blood from Life Tap, and additive
-Mass Punishment/Cruel Strike bonuses are the selected next candidates. The author
-requested a power-curve assessment **before implementation**. Published gameplay
-remains 0.4.11; the capacity bonus has not yet changed.
+The author selected removal of **Cruel Strike’s damage bonus from Mass Punishment
+only**, retaining the vanilla combo-finisher shortcut and standalone Cruel Strike
+bonus. This replaces the earlier additive-stacking proposal. See the
+[0.4.12 candidate](../docs/releases/0.4.12-candidate.md) for scope, package checks and live-test cases.
+Published gameplay remains **0.4.11**; the candidate is not yet game-tested.
 
-Read the [combined power-curve assessment](../docs/power-curve-assessment.md) for the corrected 5.2 example,
-remaining rules, mutually exclusive starters and the uninvested-POWER gap.
-Earlier statements that no next candidate was selected are historical.
+Blood Reserve’s full-BLOOD normal-form TRAIT reset (20/17/14/11 seconds) remains
+pending the capacity-retention rule and precise reset wiring. Boiling Blood’s
+paid-Life-Tap trigger is prepared as a separately tested builder option; it is
+not in the focused MP candidate. Seductive Provocation stays as shipped.
+Earlier statements that nothing was selected or that additivity was selected
+are historical.
 
 
 Current baseline: revised 0.4.11. These are the unresolved items, not a request
@@ -74,6 +75,6 @@ from a face visible in a screenshot.
 
 ## Not selected
 
-Blood Reserve remains vanilla. The sixteen community ideas and earlier four
-recommendations are a menu for discussion, not implementation instructions. No
-new nerf, trigger, resource return or proc rate is approved by publishing this site.
+Blood Reserve remains vanilla in the focused MP candidate. The sixteen community
+ideas and earlier four recommendations remain alternatives unless covered by a
+later explicit author decision. Publishing the site alone did not approve them.
