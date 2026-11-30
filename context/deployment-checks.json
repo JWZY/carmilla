@@ -616,5 +616,84 @@
     "gameplayPackageChanged": false,
     "candidateZipSha256": "cbc8051d9bf1be56974a3bbde7d3dd2018336ffd1a8e4ea81ac41ff54a4e6c3f",
     "readinessGuard": "Approved but unfinished; native readiness data required"
+  },
+  "onslaughtWindowUpdate": {
+    "recordedDate": "2026-11-30",
+    "publishedSiteCommit": "37573561ca6e029947a21d0cfc92b9fb11d6eb5c",
+    "url": "https://javanwang.com/carmilla/#review",
+    "status": "Published; all seven changed HTTP assets match local source",
+    "build": {
+      "status": "built",
+      "commit": "37573561ca6e029947a21d0cfc92b9fb11d6eb5c",
+      "error": {
+        "message": null
+      }
+    },
+    "localChecks": {
+      "packageTests": 43,
+      "rubricExports": "passed",
+      "siteReferencesAndTenRoutes": "passed",
+      "javascriptSyntax": "passed",
+      "diffWhitespace": "passed"
+    },
+    "browser": {
+      "localDesktop": "Six-second Onslaught row and unfinished Reserve notice visibly rendered",
+      "localMobile": {
+        "viewport": [
+          390,
+          844
+        ],
+        "releaseRowWrap": "passed"
+      },
+      "publicVisual": "Changed public files verified by HTTP; no separate live browser replay",
+      "browserRankingsChanged": false
+    },
+    "http": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "047d96903e66fdbc87ec1cb410e172cd785e2a9b12ce200933574a20347d0401"
+      },
+      {
+        "path": "context.js",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "2c5bbb2d69410ddfb88c83d560550112cc9bf4f259305641a6a0d96363c7814d"
+      },
+      {
+        "path": "rework-context.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "d6ad7719c5f4e130dfd9efe2e2a188436208d070d20f7959665bd5e71e70cd34"
+      },
+      {
+        "path": "design-rubric.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "a78be1d9d3089ee5ae6363e2cde19e515996c90a371fda07226f24878762c9a0"
+      },
+      {
+        "path": "design-rubric.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "d7d17c6a60e9890462ad27a7e616d5c48b1a3bc7fffe14d199d137a6e07a35a0"
+      },
+      {
+        "path": "releases/0.4.12-candidate.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "06f2e3b7f8e79a3e3dafbe88f5dc9963510da98afc8809e97cd266ce7dcf2109"
+      },
+      {
+        "path": "releases/0.4.12-candidate-checks.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "4eb58cb70678f0bbc3d0865b4f7f5580cb2a3f71f5ddf1bfb2c56c57cc584d61"
+      }
+    ],
+    "candidateZipSha256": "2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e",
+    "sourceCommit": "05df10bb5504d96a13795f7e3c382fcd0afcf89f",
+    "inGameTimingTested": false
   }
 }
