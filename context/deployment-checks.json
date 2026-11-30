@@ -695,5 +695,93 @@
     "candidateZipSha256": "2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e",
     "sourceCommit": "05df10bb5504d96a13795f7e3c382fcd0afcf89f",
     "inGameTimingTested": false
+  },
+  "twoPageConsolidation": {
+    "recordedDate": "2026-11-30",
+    "publishedSiteCommit": "d7f67cb9ccdc7576dcf90518f43cb0a5fc98f8ec",
+    "url": "https://javanwang.com/carmilla/",
+    "status": "Published; six public files match local source",
+    "build": {
+      "commit": "d7f67cb9ccdc7576dcf90518f43cb0a5fc98f8ec",
+      "error": {
+        "message": null
+      },
+      "status": "built"
+    },
+    "localChecks": {
+      "rubricExports": "passed",
+      "siteReferencesAndTwoRoutes": "passed",
+      "javascriptSyntax": "passed",
+      "diffWhitespace": "passed",
+      "designDetector": "One existing cream-palette warning; established visual identity retained"
+    },
+    "browser": {
+      "method": "Native Chrome accessibility and visual inspection",
+      "localDesktop": "Both pages and two-link navigation rendered",
+      "localMobile": {
+        "viewport": [
+          390,
+          844
+        ],
+        "releaseTable": "passed",
+        "buildSummary": "passed",
+        "rubricGradeLayout": "passed",
+        "rubricDisclosure": "opened and closed"
+      },
+      "legacyHash": "talent-map redirected to review",
+      "desktopRestored": true,
+      "browserRankingsChanged": false,
+      "publicVisual": "Public files verified by HTTP; no separate live browser replay"
+    },
+    "routes": [
+      "review",
+      "design-rubric"
+    ],
+    "http": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "55f9d207a31d0d97f1f5d551cf9d9e4b30c263ab5e73b5041f464daf968b4a88"
+      },
+      {
+        "path": "style.css",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "44cc87b59ec3a969ed611902034ca54725641c07c16c8544230a7772b94352a6"
+      },
+      {
+        "path": "app.js",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "10c4a9a561d9a15baf52b0f6bcfd091a1c74485c4d4f682c6f3412f767f3264b"
+      },
+      {
+        "path": "design-rubric.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "d7d17c6a60e9890462ad27a7e616d5c48b1a3bc7fffe14d199d137a6e07a35a0"
+      },
+      {
+        "path": "rubric-scorecard.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "797f0fc9cc10fb8d74db3c23d01a7677b99ce37e4bcaee0db32d7f49108449e3"
+      },
+      {
+        "path": "releases/0.4.12-candidate.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "06f2e3b7f8e79a3e3dafbe88f5dc9963510da98afc8809e97cd266ce7dcf2109"
+      }
+    ],
+    "preserved": [
+      "Original quotes and source images",
+      "Historical datasets",
+      "Rubric v1 standards and grades",
+      "Browser tier storage"
+    ],
+    "gameplayPackageChanged": false,
+    "candidateZipSha256": "2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e"
   }
 }
