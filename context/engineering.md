@@ -1,5 +1,21 @@
 # Engineering handoff
 
+## 30 November: claw finisher revision published for testing
+
+[0.4.12 prerelease](https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12) adds **25%** to normal claw finisher damage,
+BLOOD generation and stagger: **30 / 5 / 10**, formerly **24 / 4 / 8**.
+First four hits remain unchanged; full chain **54 damage / 13 BLOOD / 18 stagger**.
+Values are level-1 baselines. Blood Lash/MP and Heartbreak retain their own values.
+The native attack-card formulas follow the new ratio and BLOOD value.
+
+Version remains 0.4.12. **45 focused checks passed**, lint 0 errors / 1 inherited
+material warning. New gameplay remains untested. BR-READY-01 is still unfinished;
+Boiling Blood from paid Life Tap remains excluded. 0.4.11 is the stable baseline.
+Source: [96ed7576](https://github.com/JWZY/RavenswatchModManager/commit/96ed7576266c2beaef12420d147c27f921f44296).
+Current ZIP SHA-256: `1e46e20c5cf97c22b053b8db5255d6924122bc0cba1a830bf9ede315e62af499`.
+[Current notes](../docs/releases/0.4.12-candidate.md). Earlier dated entries below
+retain the package state and hashes from their own revision.
+
 ## Approved implementation handoff — BR-READY-01
 
 [TRAIT readiness guard: unfinished](trait-readiness-handoff.md). The existing

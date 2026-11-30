@@ -6,15 +6,15 @@
 Captured 28 November; updated **30 November 2026, America/Toronto**.
 
 Start with the [0.4.12 resource candidate](../docs/releases/0.4.12-candidate.md)
-for what is implemented and untested. The published gameplay release remains 0.4.11.
+for what is implemented and untested. 0.4.12 is published as a prerelease for testing; 0.4.11 remains the stable baseline.
 
 ## First task for the next agent
 
 **[BR-READY-01: approved but unfinished](trait-readiness-handoff.md)** — prevent
 Blood Reserve from spending its proc while transformation TRAIT is already ready.
 Requires native game data; exact code location, exporter and tests are prepared.
-The current 0.4.12 ZIP still lacks the guard. Its separate 30 November Onslaught
-revision extends the arming window from 3 to 6 seconds; see the candidate notes.
+The current 0.4.12 ZIP still lacks the guard. The latest 30 November revision also boosts the claw finisher by 25%, alongside
+the six-second Onslaught window; see the candidate notes.
 
 ## Reusable design evaluation
 

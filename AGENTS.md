@@ -51,12 +51,15 @@ context/0.4.11-handoff.md before answering questions or making changes.
   Default 0.4.12 includes Puncture 7/10/13/16 BLOOD per kill (replacing explosions),
   Blood Reserve full-BLOOD normal-form TRAIT reset every 20/17/14/11 seconds
   (replacing capacity), and the MP-only Cruel damage exception with shortcut intact.
+- Normal claw finisher has +25% damage/BLOOD/stagger: 30 / 5 / 10 at level 1,
+  full chain 54 / 13 / 18. First four hits and ultimate base values stay unchanged.
+  The finisher bonus ratio is +400% (5×), formerly +300% (4×). Live tests pending.
 - Onslaught now arms for 6 seconds, increased from 3. Damage, stagger, next-DASH
   consumption and SPECIAL rearming are unchanged. New timing is untested in game.
   Published 0.4.11 still has 3 seconds; preserve those historical references.
-- Source is 05df10bb on codex/carmilla-0.4.12 in RavenswatchModManager. The ZIP is
-  package-checked (43 focused cases), not live-tested or published as a gameplay
-  release. Published 0.4.11 remains the baseline; do not conflate the two.
+- Source is 96ed7576 on codex/carmilla-0.4.12 in RavenswatchModManager. The ZIP is
+  package-checked (45 focused cases), not live-tested. It is now published as a prerelease;
+  0.4.11 remains the stable baseline; do not conflate the two.
 - Reserve can consume its proc while TRAIT is already ready. Do not claim useful-
   reset-only gating. Update6 Life Tap has a separate unchanged ten-second timer.
 - Boiling Blood from paid Life Tap remains an optional builder flag, excluded

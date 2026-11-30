@@ -1,8 +1,8 @@
 # Carmilla design rubric v1.1
 
-0.4.12 resource candidate · Puncture + Blood Reserve + MP exception + 6s Onslaught
+0.4.12 prerelease · resources, MP exception, 6s Onslaught and +25% claw finisher
 
-Implemented and package-checked · new gameplay untested
+Published prerelease; package-checked · new gameplay untested
 
 **Overall: B.** A stronger midgame plan. Test the resource loop before adding more.
 
@@ -12,7 +12,7 @@ This is a credible place to stop adding mechanics and playtest. The projected mi
 
 ## Assessment scope
 
-- Assesses the built 0.4.12 resource candidate, SHA-256 2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e. Public gameplay release remains 0.4.11.
+- Assesses the built 0.4.12 prerelease, SHA-256 1e46e20c5cf97c22b053b8db5255d6924122bc0cba1a830bf9ede315e62af499. Stable baseline remains 0.4.11.
 - Puncture grants 7/10/13/16 BLOOD per kill, without requiring BLEED, replacing death explosions. Kill attribution, simultaneous kills and actual resource payoff still need in-game checks.
 - Blood Reserve replaces maximum-BLOOD capacity with a full-BLOOD, normal-form TRAIT reset every 20/17/14/11 seconds. Its proc can be spent while TRAIT is already ready; the older useful-reset-only assumption was not implemented. Life Tap’s separate timer is unchanged in the data.
 - Mass Punishment excludes Cruel Strike’s damage bonus while retaining its vanilla finisher shortcut. Other revised 0.4.11 behavior is inherited.
@@ -20,6 +20,7 @@ This is a credible place to stop adding mechanics and playtest. The projected mi
 - Grades are expected design outcomes, not new playtest results, satisfaction percentages or changes to the author’s base-game 10 / 8 / 4 build ratings. Rubric v1.1 removes the usability criterion at the author’s request; the remaining standards and grades are unchanged.
 - BR-READY-01 is now approved: preserve Reserve while transformation TRAIT is already ready. Implementation is unfinished pending native game data. This annotation changes no package behavior, grades or evidence confidence.
 - Onslaught now arms for six seconds after SPECIAL, up from three. Only timing and tooltip wording change. This adds positioning flexibility; live results are pending and grades remain unchanged.
+- Normal claw finisher damage, BLOOD and stagger are now 25% higher (30 / 5 / 10 at level 1). The full chain gains 12.5% damage and stagger, and 8.3% BLOOD. This improves a baseline refill action, including without kill fuel, but requires melee connection and does not by itself establish late POWER value. No grade increase is claimed before playtesting.
 
 ## Reusable grading scale
 

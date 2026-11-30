@@ -328,3 +328,15 @@ tooltips and patch notes. The next DASH still consumes the armed rush. This is
 an explicit design choice, not a measured Jinn Charge duration: its public card
 has no duration, and its native timer is unavailable here. Package checks passed;
 live expiry, rearming and indicator timing remain to verify.
+
+## 30 November — normal claw finisher revision
+
+After the normal ATTACK chain was identified as four 6-damage hits and a
+24-damage finisher with 4 BLOOD / 8 stagger, the author requested:
+
+> in this patch, can you bump all of the finisher values up by 25%? re-release the package,
+>
+> then regenerate the "changes from base game notes" I can put on the site
+
+Interpretation implemented: the normal claw finisher’s three reported values,
+30 damage / 5 BLOOD / 10 stagger. This does not raise ultimate base values.

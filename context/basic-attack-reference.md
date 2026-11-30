@@ -1,6 +1,6 @@
 # Carmilla basic ATTACK reference
 
-Checked 30 November 2026. Normal claw ATTACK (Tearing), without talents,
+Baseline checked 30 November 2026 against 0.4.11. Normal claw ATTACK (Tearing), without talents,
 items, critical hits or target mitigation. Damage is the level-1 baseline;
 these are decoded/reference values, not a new in-game measurement.
 
@@ -15,6 +15,16 @@ The finisher is +300% damage, meaning 4× a normal hit. It contributes half
 of the chain’s damage and stagger, and one third of its BLOOD.
 These are not Blood Lash or Mass Punishment values, and the earlier
 35 × 5.2 = 182 MP illustration does not describe the normal claw finisher.
+
+## Updated 0.4.12 finisher
+
+The author approved +25% to all three normal claw finisher values. The rebuilt
+package now uses **30 damage / 5 BLOOD / 10 stagger**. First four hits stay at
+**6 / 2 / 2**, so the whole chain is **54 / 13 / 18**. Its native bonus ratio
+changes from +300% to +400%: a final 4× multiplier becomes 5×.
+The current 0.4.12 archive has now been rebuilt and checked directly; these
+new values are no longer inferred solely from source continuity. Live tests
+are pending. [Package details](../docs/releases/0.4.12-candidate.md).
 
 ## Evidence and reproducibility
 
@@ -36,10 +46,9 @@ These are not Blood Lash or Mass Punishment values, and the earlier
 - `Basic Attack Stagger Selector Default`: ordinary hit 2, finisher 8.
 - The released Update6 entity has no overrides for these normal claw damage,
   BLOOD or stagger components. Its 6/12 BLOOD values belong to Blood Lash.
-- The 0.4.12 revision script does not edit these normal claw values. The current
-  candidate ZIP was no longer present at its recorded Downloads path during
-  this check, so it was not independently re-read. Source continuity is the
-  basis for applying this reference to the candidate.
+- The earlier six-second Onslaught candidate did not edit the claw values.
+  That archive was unavailable during the original reference check. The later
+  finisher revision is explicitly different and has been inspected directly.
 
 The historical [decoded base entity](../docs/evidence/Hero_Carmilla.json) retains
 these named components. The new published-archive check confirms their values

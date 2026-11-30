@@ -22,16 +22,17 @@
 <section id="review" class="page" aria-labelledby="review-title">
   <header>
     <h1 id="review-title" tabindex="-1">Current rework</h1>
-    <p class="lede"><strong>0.4.12 candidate.</strong> Packaged and checked; new gameplay still needs testing. <a href="https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.11">0.4.11 is the published release.</a></p>
+    <p class="lede"><strong>0.4.12 prerelease.</strong> Packaged and checked; new gameplay still needs testing. <a href="https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12">Download the updated package.</a> 0.4.11 remains the stable baseline.</p>
   </header>
   <aside class="notice" aria-labelledby="unfinished-title">
     <h2 id="unfinished-title">One unfinished change</h2>
-    <p><span class="rework-focus">Blood Reserve</span> still spends its proc when TRAIT is already ready. Preserving that proc is approved, but needs native game data to finish. <a href="https://github.com/JWZY/RavenswatchModManager/blob/05df10bb5504d96a13795f7e3c382fcd0afcf89f/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md">Continue the handoff</a>.</p>
+    <p><span class="rework-focus">Blood Reserve</span> still spends its proc when TRAIT is already ready. Preserving that proc is approved, but needs native game data to finish. <a href="https://github.com/JWZY/RavenswatchModManager/blob/96ed7576266c2beaef12420d147c27f921f44296/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md">Continue the handoff</a>.</p>
   </aside>
   <table class="reading-table release-table" role="table">
     <caption>Behavior in the candidate · Common / Rare / Epic / Legendary. Red names are rework-focus talents.</caption>
     <thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Talent / ability</th><th scope="col" role="columnheader">Current behavior</th><th scope="col" role="columnheader">Verification</th></tr></thead>
     <tbody role="rowgroup">
+      <tr role="row"><th scope="row" role="rowheader">Tearing finisher<small>Changed in 0.4.12</small></th><td role="cell">Normal claw finisher gains <strong>25% damage, BLOOD and stagger</strong>: <strong>30 damage / 5 BLOOD / 10 stagger</strong>, up from 24 / 4 / 8 at base level. Full chain: 54 / 13 / 18.</td><td role="cell"><strong>Package-checked; untested in game.</strong> First four hits and ultimate base values are preserved. Check both forms and ordinary Cruel Strike.</td></tr>
       <tr role="row"><th scope="row" role="rowheader"><span class="rework-focus">Puncture</span><small>Changed in 0.4.12</small></th><td role="cell">Each kill grants <strong>7/10/13/16 BLOOD</strong>. Replaces death explosions; no BLEED requirement.</td><td role="cell"><strong>Untested in game.</strong> Check kill credit, simultaneous kills and capacity caps.</td></tr>
       <tr role="row"><th scope="row" role="rowheader"><span class="rework-focus">Blood Reserve</span><small>Changed in 0.4.12</small></th><td role="cell">Full BLOOD in normal form refreshes TRAIT, once every <strong>20/17/14/11 seconds</strong>. Replaces maximum-BLOOD capacity.</td><td role="cell"><strong>Untested; guard unfinished.</strong> Check reset, form changes, timer feedback and Life Tap’s separate cooldown.</td></tr>
       <tr role="row"><th scope="row" role="rowheader">Mass Punishment<small>Changed in 0.4.12</small></th><td role="cell">Cruel Strike’s damage bonus no longer applies to MP. The <strong>vanilla finisher shortcut stays</strong>; MP’s own damage, effects and hit budget are unchanged.</td><td role="cell"><strong>Untested in game.</strong> Compare damage and repeated shortcuts with and without Cruel Strike.</td></tr>
@@ -44,8 +45,9 @@
   </table>
   <p class="small exclusions"><strong>Outside this candidate:</strong> <span class="rework-focus">Boiling Blood</span> from paid Life Tap is an optional builder flag, excluded from the ZIP. Razor Claws stays vanilla.</p>
   <div class="release-footer">
-    <p><strong>43 package checks passed.</strong> Lint: 0 errors, 1 inherited Onslaught material warning. These checks do not establish in-game results.</p>
-    <a href="releases/0.4.12-candidate.md">Package details &amp; exact checksum</a>
+    <p><strong>45 package checks passed.</strong> Lint: 0 errors, 1 inherited Onslaught material warning. These checks do not establish in-game results.</p>
+    <a href="releases/0.4.12-candidate.md">Package details &amp; exact checksum</a> ·
+    <a href="releases/0.4.12-changes-from-base-game.md" download>Changes from base game · copyable notes</a>
   </div>
   <p class="next-link">After the behavior checks: <a href="#design-rubric">judge the power curve and remaining gaps</a>.</p>
 </section>
