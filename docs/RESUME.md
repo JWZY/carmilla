@@ -1,5 +1,10 @@
 # Resume the Carmilla rework study
 
+> **30 November — BR-READY-01 approved but unfinished:** Blood Reserve should
+> preserve its proc while transformation TRAIT is already ready. The current
+> 0.4.12 ZIP still lacks this guard and is unchanged. Completion needs native
+> game-file access; see the [next-agent handoff](https://github.com/JWZY/carmilla/blob/main/context/trait-readiness-handoff.md).
+
 ## 29 November: resource candidate implemented
 
 The latest [0.4.12 candidate](releases/0.4.12-candidate.md) adds **Puncture: 7/10/13/16 BLOOD per kill**

@@ -1,5 +1,14 @@
 # Decisions and evolution
 
+## 30 November: useful-reset-only Reserve approved, implementation deferred
+
+Blood Reserve must preserve its proc when transformation TRAIT is already ready.
+The author asked to flag this as unfinished for an agent with game-file access.
+[BR-READY-01 handoff](trait-readiness-handoff.md) records the missing evidence,
+exact code location and acceptance cases. No speculative getter or timer was
+added; the existing package and rubric grades are unchanged. This is an approved
+implementation task, not another design option.
+
 ## 29 November: resource candidate implemented
 
 The latest [0.4.12 candidate](../docs/releases/0.4.12-candidate.md) adds **Puncture: 7/10/13/16 BLOOD per kill**

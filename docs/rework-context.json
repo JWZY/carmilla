@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "release": {
     "version": "0.4.11",
     "title": "Carmilla Rework 0.4.11",
@@ -271,7 +271,7 @@
             "Smooth the power curve",
             "Respect her limitations"
           ],
-          "note": "Replaces the capacity bonus. Package-checked, not game-tested. Full BLOOD in normal form can consume the proc even while TRAIT is already ready."
+          "note": "Replaces the capacity bonus. Package-checked, not game-tested. Full BLOOD in normal form can consume the proc even while TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged."
         },
         {
           "id": "trait-uptime-cooldown",
@@ -385,7 +385,7 @@
   },
   "proposalReview": {
     "date": "2026-11-29",
-    "status": "Implemented and package-checked; new gameplay untested. Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11.",
+    "status": "Implemented and package-checked; new gameplay untested. Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged.",
     "keep": "Seductive Provocation stays as shipped. The author reports meaningful midgame status/stagger value and boss usefulness despite awkward activation. Moving-dash-end activation is parked.",
     "changes": [
       {
@@ -396,7 +396,7 @@
       {
         "name": "Blood Reserve",
         "proposal": "Full BLOOD in normal form refreshes TRAIT, once every 20/17/14/11 seconds. Replaces maximum-BLOOD capacity.",
-        "open": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready."
+        "open": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged."
       },
       {
         "name": "Mass Punishment",
@@ -420,7 +420,7 @@
       {
         "name": "Blood Reserve",
         "behavior": "Full BLOOD in normal form refreshes TRAIT, once every 20/17/14/11 seconds. Replaces maximum-BLOOD capacity.",
-        "evidence": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready."
+        "evidence": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged."
       },
       {
         "name": "Mass Punishment",
@@ -429,7 +429,12 @@
       }
     ],
     "checks": "41 focused checks passed; RSMM lint: 0 errors, 1 inherited Onslaught material warning.",
-    "excluded": "Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11."
+    "excluded": "Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11.",
+    "pending": {
+      "title": "Blood Reserve readiness guard — approved, unfinished",
+      "detail": "Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged.",
+      "href": "https://github.com/JWZY/RavenswatchModManager/blob/0e777b2687017ac84e1ea4328088fd6d92db0809/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md"
+    }
   },
   "designReasoning": [
     {

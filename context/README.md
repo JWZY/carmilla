@@ -1,9 +1,16 @@
 # Context index
 
-Captured 28 November; updated **29 November 2026, America/Toronto**.
+Captured 28 November; updated **30 November 2026, America/Toronto**.
 
 Start with the [0.4.12 resource candidate](../docs/releases/0.4.12-candidate.md)
 for what is implemented and untested. The published gameplay release remains 0.4.11.
+
+## First task for the next agent
+
+**[BR-READY-01: approved but unfinished](trait-readiness-handoff.md)** — prevent
+Blood Reserve from spending its proc while transformation TRAIT is already ready.
+Requires native game data; exact code location, exporter and tests are prepared.
+The current 0.4.12 ZIP remains unchanged and still lacks the guard.
 
 ## Reusable design evaluation
 

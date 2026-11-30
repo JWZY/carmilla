@@ -5,6 +5,14 @@ not game-tested. [Scope, hash and source](../docs/releases/0.4.12-candidate.md).
 Published baseline: revised 0.4.11. Blood Rage’s quest/BLEED and Seductive
 Provocation’s boss status application are already author-confirmed.
 
+## First: approved implementation still unfinished
+
+**[BR-READY-01: preserve Reserve while TRAIT is ready](trait-readiness-handoff.md).**
+The user requested this guard and explicitly deferred completion because the
+game machine is unavailable. This requires native readiness data before coding;
+it is not merely a playtest check. Gate both the reset and Reserve cooldown start.
+The existing ZIP still spends ready-TRAIT procs; no replacement package was made.
+
 ## New gameplay to verify
 
 1. **Puncture:** Each rarity grants 7/10/13/16 BLOOD per own kill without BLEED.

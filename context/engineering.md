@@ -1,5 +1,14 @@
 # Engineering handoff
 
+## Approved implementation handoff — BR-READY-01
+
+[TRAIT readiness guard: unfinished](trait-readiness-handoff.md). The existing
+0.4.12 Reserve predicate checks full BLOOD, normal form and its own cooldown;
+it does not check transformation TRAIT readiness. Native inherited ability/UI
+getters or executable value dispatch are needed. The exporter now supports
+`--ability-ui`; the detailed handoff has code markers and acceptance cases.
+The packaged source remains `6be57642`; no gameplay changed in this handoff.
+
 ## Ownership and reproducibility
 
 This repository contains the static workbench, source snapshots and durable

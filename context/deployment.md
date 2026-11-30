@@ -74,3 +74,16 @@ rubric and proposed-package snapshot live in `docs/design-rubric.json`; render
 with `python3 scripts/export_rubric.py`, then check with `--check` plus the site
 checker. The new page and expandable evidence were inspected in native Chrome
 at desktop size and a 390×844 responsive viewport. No browser rankings were changed.
+
+
+## Reserve readiness handoff — 30 November 2026
+
+BR-READY-01 is explicitly marked approved but unfinished in the release status,
+current rubric and repository context. Gameplay, package hashes, grades and tier
+storage are unchanged. The exporter/package suite passed 61 cases; site, rubric
+export, JavaScript syntax and diff checks passed. The local desktop release-status
+notice and handoff link rendered correctly. A fresh mobile check could not be
+completed: native browser focus changed during inspection, then accessibility
+inspection timed out; browser-tab control was unavailable. Do not treat the earlier
+mobile checks as validation of this copy update. See `readinessHandoffUpdate` in
+[deployment-checks.json](deployment-checks.json) for publication evidence.

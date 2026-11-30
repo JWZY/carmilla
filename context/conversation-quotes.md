@@ -298,3 +298,20 @@ Author, follow-up:
 > so with this, can you update the site, and then update the rubric as well, after you're done with the latest package release
 
 > then also tell me the status, of like, what's implemented and untested
+
+
+## 30 November — Reserve readiness guard approved but unfinished
+
+Author:
+
+> can you make it so blood reserve's proc is only activated if the trait is not already ready?
+
+After being told that native TRAIT cooldown/readiness data was unavailable and
+asked whether the game machine could be accessed, the author replied:
+
+> not currently, can you flag that for now in the files, I can hand it off to another agent that does have access to finish it off. you can do everything else but just flag it's unfinished, make sure it's clearly annotated in the files etc
+
+Editorial status: approved behavior, unfinished implementation. The current
+0.4.12 ZIP still allows a wasted ready-TRAIT proc. The
+[handoff](trait-readiness-handoff.md) prepares the next agent without claiming a
+new gameplay change or playtest.

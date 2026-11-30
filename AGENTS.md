@@ -34,7 +34,17 @@ context/0.4.11-handoff.md before answering questions or making changes.
   browser checks on desktop and mobile for page or deployment changes.
 - No new gameplay rework has been approved by the site-publication request.
 
-## Latest direction — 29 November 2026
+## Approved but unfinished — 30 November 2026
+
+- Start with context/trait-readiness-handoff.md (BR-READY-01). Preserve Reserve’s
+  proc while transformation TRAIT is already ready. The author deferred completion
+  to an agent with game-file access; this is selected work, not an open proposal.
+- Gate both the reset and Reserve cooldown entry using verified native readiness
+  data. No getter is mapped here. Do not guess one or use R.ability.ready().
+- The handoff changes no gameplay or ZIP. Keep the existing limitation visible
+  until implemented; do not raise rubric grades or claim live confirmation.
+
+## Packaged direction — 29 November 2026
 
 - Read docs/releases/0.4.12-candidate.md for the current package, source and live checks.
   Default 0.4.12 includes Puncture 7/10/13/16 BLOOD per kill (replacing explosions),

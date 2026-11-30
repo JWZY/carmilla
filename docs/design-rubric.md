@@ -18,6 +18,7 @@ This is a credible place to stop adding mechanics and playtest. The projected mi
 - Mass Punishment excludes Cruel Strike’s damage bonus while retaining its vanilla finisher shortcut. Other revised 0.4.11 behavior is inherited.
 - Blood Rage’s BLEED reward begins after quest completion, not immediately when the starter is selected at level 1. Life Tap and Blood Rage are alternative starters; the optional Life Tap → Boiling Blood addition is excluded.
 - Grades are expected design outcomes, not new playtest results, satisfaction percentages or changes to the author’s base-game 10 / 8 / 4 build ratings. The fixed rubric v1 standards are unchanged.
+- BR-READY-01 is now approved: preserve Reserve while transformation TRAIT is already ready. Implementation is unfinished pending native game data. This annotation changes no package behavior, grades or evidence confidence.
 
 ## Reusable grading scale
 
@@ -159,7 +160,7 @@ Projection · lower confidence
 
 Puncture has a simple, BLEED-independent rule. Life Tap’s animation removal and Onslaught’s three-second DASH window/indicator reduce friction; the vanilla finisher shortcut remains. Reserve has native cooldown feedback wired into its card.
 
-**Remaining gap:** Reserve currently starts its internal cooldown even when TRAIT was already ready; the prior useful-reset-only assumption does not hold. Live reset timing/feedback, kill credit and same-orb Life Tap continuity remain unconfirmed. Seductive remains awkward by the author’s account.
+**Remaining gap:** Reserve currently starts its internal cooldown even when TRAIT was already ready; the prior useful-reset-only assumption does not hold. Live reset timing/feedback, kill credit and same-orb Life Tap continuity remain unconfirmed. Seductive remains awkward by the author’s account. The readiness guard is approved but unfinished (BR-READY-01); its benefit is not included in this grade.
 
 **Next evidence:** Verify all three new mechanics in game. For Reserve, record useful versus wasted procs, already-full cases and timer progress across form changes; confirm Life Tap’s separate cooldown remains. Test multiple simultaneous kills and own/teammate kill credit for Puncture.
 
@@ -203,11 +204,12 @@ Puncture still supplies fuel without Reserve; Reserve still works with ordinary 
 
 ## What to evaluate next
 
-1. Test Puncture and Reserve behavior first: each rarity, multiple kills, own versus teammate credit, normal/winged form, internal cooldown, already-ready TRAIT and Life Tap timer isolation.
-2. At levels 6–9, compare POWER with one generation solution: Puncture versus a SPECIAL charge/cooldown option, then add Reserve separately. Include incomplete drafts, packs and isolated bosses; count forced refill actions and health costs.
-3. With Bat Master and little POWER investment, repeat a late encounter and record whether POWER earns its cast time. Compare with completed Blood Rage setup; do not confuse dedicated-build improvement with the low-investment goal.
-4. Compare MP with and without Cruel at equal stats and verify the shortcut remains. Compare other endings for clear time, safety and satisfaction, not only isolated damage.
-5. Record package hash, starter, talents/rarities, level, day/night, difficulty, items/stats, solo/team context, encounter and observed result. Reuse these nine criteria; no new mechanics are needed to begin this evaluation.
+1. Finish approved BR-READY-01 once native TRAIT readiness data is available: prevent both the reset and Reserve cooldown from starting while TRAIT is ready. Then verify it in game before reassessing usability.
+2. Test Puncture and Reserve behavior first: each rarity, multiple kills, own versus teammate credit, normal/winged form, internal cooldown, already-ready TRAIT and Life Tap timer isolation.
+3. At levels 6–9, compare POWER with one generation solution: Puncture versus a SPECIAL charge/cooldown option, then add Reserve separately. Include incomplete drafts, packs and isolated bosses; count forced refill actions and health costs.
+4. With Bat Master and little POWER investment, repeat a late encounter and record whether POWER earns its cast time. Compare with completed Blood Rage setup; do not confuse dedicated-build improvement with the low-investment goal.
+5. Compare MP with and without Cruel at equal stats and verify the shortcut remains. Compare other endings for clear time, safety and satisfaction, not only isolated damage.
+6. Record package hash, starter, talents/rarities, level, day/night, difficulty, items/stats, solo/team context, encounter and observed result. Reuse these nine criteria; no new mechanics are needed to begin this evaluation.
 
 ## Source context
 
@@ -216,3 +218,4 @@ Puncture still supplies fuel without Reserve; Reserve still works with ordinary 
 - [Actual 0.4.12 candidate scope](releases/0.4.12-candidate.md)
 - [Earlier assessment and superseded additive proposal](power-curve-assessment.md)
 - [Earlier rubric snapshot · before the resource rework](design-rubric-before-resource-rework.md)
+- [Approved but unfinished Reserve readiness guard · BR-READY-01](https://github.com/JWZY/RavenswatchModManager/blob/0e777b2687017ac84e1ea4328088fd6d92db0809/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md)
