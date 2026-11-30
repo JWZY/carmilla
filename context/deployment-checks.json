@@ -827,5 +827,95 @@
       }
     ],
     "gameplayPackageChanged": false
+  },
+  "finisherRelease20261130": {
+    "date": "2026-11-30",
+    "commit": "f8c3bea4aca6709de886e13c73f9636932f77f6b",
+    "implementationCommit": "96ed7576266c2beaef12420d147c27f921f44296",
+    "release": "https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12",
+    "releaseStatus": "Published prerelease; 0.4.11 remains stable",
+    "candidateZipSha256": "1e46e20c5cf97c22b053b8db5255d6924122bc0cba1a830bf9ede315e62af499",
+    "localChecks": [
+      "45 focused package tests passed",
+      "Ruff passed",
+      "Package lint: 0 errors, 1 inherited Onslaught material warning",
+      "Rubric exports match",
+      "Site and reference validation pass",
+      "git diff --check passes"
+    ],
+    "browser": {
+      "desktop": "Safari local page verified: prerelease header, updated finisher row, unfinished Reserve notice and download links.",
+      "narrowLayout": "Safari browser zoom triggered the stacked narrow layout; finisher text wrapped correctly. This was not device emulation or a phone test.",
+      "desktopRestored": true,
+      "publicVisual": "Published files verified by HTTP; no separate live browser replay"
+    },
+    "githubPages": {
+      "status": "built",
+      "commit": "f8c3bea4aca6709de886e13c73f9636932f77f6b"
+    },
+    "releaseAssets": [
+      {
+        "name": "carmilla-rework-0.4.12-changes-from-base-game.md",
+        "sha256": "e358fbf3c667ad74610aabdd576ba46f34f7fe1b7f717778def7e07fb3dceedd",
+        "matchesGitHubAssetDigest": true
+      },
+      {
+        "name": "carmilla-rework-0.4.12.checks.json",
+        "sha256": "9817069d7f163e727184b0c415558533547a46019018d23a6dea93e50534e4ea",
+        "matchesGitHubAssetDigest": true
+      },
+      {
+        "name": "carmilla-rework-0.4.12.zip",
+        "sha256": "1e46e20c5cf97c22b053b8db5255d6924122bc0cba1a830bf9ede315e62af499",
+        "matchesGitHubAssetDigest": true
+      }
+    ],
+    "liveChecks": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "f4e1ee0329cc94584c3614ea01001e3b660a19b5dbbda4549d5064f49023840e"
+      },
+      {
+        "path": "design-rubric.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "09810607d857cb21ebb16e8263760443415b99997e71a91a7ddf95987b821fe7"
+      },
+      {
+        "path": "design-rubric.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "aad2c4a98ce66c10f7d0009505d98d9836b6a8766f4bfec090dea275ac0d7aa2"
+      },
+      {
+        "path": "releases/0.4.12-candidate.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "86aa83848e81261df6a053257cdd66d53d72e880f9f19b737f0ec0aff28a1358"
+      },
+      {
+        "path": "releases/0.4.12-candidate-checks.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "9817069d7f163e727184b0c415558533547a46019018d23a6dea93e50534e4ea"
+      },
+      {
+        "path": "releases/0.4.12-changes-from-base-game.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "e358fbf3c667ad74610aabdd576ba46f34f7fe1b7f717778def7e07fb3dceedd"
+      },
+      {
+        "path": "rework-context.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "028d463d55599f1b8095d13a5c0fabd0f3f889ddb98bc34c1dce6b2b074ff45d"
+      }
+    ],
+    "gameplayPackageChanged": true,
+    "gameplayTested": false,
+    "unfinished": "BR-READY-01: Reserve can spend its proc while TRAIT is already ready. Native readiness data is still required."
   }
 }
