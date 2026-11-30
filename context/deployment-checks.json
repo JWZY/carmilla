@@ -549,5 +549,72 @@
         "sha256": "797f0fc9cc10fb8d74db3c23d01a7677b99ce37e4bcaee0db32d7f49108449e3"
       }
     ]
+  },
+  "readinessHandoffUpdate": {
+    "recordedDate": "2026-11-30",
+    "publishedSiteCommit": "5499e3a90b0436f96f3c2e862196322cf7d6f113",
+    "url": "https://javanwang.com/carmilla/#review",
+    "status": "Published; changed HTTP assets match local source; mobile browser check incomplete",
+    "build": {
+      "status": "built",
+      "commit": "5499e3a90b0436f96f3c2e862196322cf7d6f113",
+      "error": {
+        "message": null
+      }
+    },
+    "localChecks": {
+      "exporterAndPackageTests": 61,
+      "rubricExports": "passed",
+      "siteReferencesAndTenRoutes": "passed",
+      "javascriptSyntax": "passed",
+      "diffWhitespace": "passed"
+    },
+    "browser": {
+      "localDesktop": "Release-status notice and handoff link visibly rendered",
+      "localMobile": "Incomplete: native browser focus changed, accessibility inspection timed out, tab control unavailable",
+      "publicVisual": "Not repeated; changed public files verified by HTTP",
+      "browserRankingsChanged": false
+    },
+    "http": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "a04764dd6e69ac56006291bd44f054bc2564462d6e291f4878aa458688bb778e"
+      },
+      {
+        "path": "context.js",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "8729b6810f58f0c64fe9b0d8861251a050247e78b99d39bdf69b3806d633dce2"
+      },
+      {
+        "path": "rework-context.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "c11d13104db7953b611e5db5b3b7fba304559d215a5f9d4c721fc299050163b4"
+      },
+      {
+        "path": "design-rubric.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "e6c15b8cb26e7dcc66e7b3205cc7fa43d64cb20f558f700923c1c7aac034b971"
+      },
+      {
+        "path": "design-rubric.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "0dcbf434328ca7ad68a245e9932131f679bfec2c081293ea6fbd3a90ba280618"
+      },
+      {
+        "path": "releases/0.4.12-candidate.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "cb1f93d1aa94750ad51ec713516f8124b2eba1baa95f22ac965934556b8860f5"
+      }
+    ],
+    "gameplayPackageChanged": false,
+    "candidateZipSha256": "cbc8051d9bf1be56974a3bbde7d3dd2018336ffd1a8e4ea81ac41ff54a4e6c3f",
+    "readinessGuard": "Approved but unfinished; native readiness data required"
   }
 }
