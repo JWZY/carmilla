@@ -1,6 +1,6 @@
 # Carmilla design rubric v1.0
 
-0.4.12 resource candidate · Puncture + Blood Reserve + MP exception
+0.4.12 resource candidate · Puncture + Blood Reserve + MP exception + 6s Onslaught
 
 Implemented and package-checked · new gameplay untested
 
@@ -12,13 +12,14 @@ This is a credible place to stop adding mechanics and playtest. The projected mi
 
 ## Assessment scope
 
-- Assesses the built 0.4.12 resource candidate, SHA-256 cbc8051d9bf1be56974a3bbde7d3dd2018336ffd1a8e4ea81ac41ff54a4e6c3f. Public gameplay release remains 0.4.11.
+- Assesses the built 0.4.12 resource candidate, SHA-256 2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e. Public gameplay release remains 0.4.11.
 - Puncture grants 7/10/13/16 BLOOD per kill, without requiring BLEED, replacing death explosions. Kill attribution, simultaneous kills and actual resource payoff still need in-game checks.
 - Blood Reserve replaces maximum-BLOOD capacity with a full-BLOOD, normal-form TRAIT reset every 20/17/14/11 seconds. Its proc can be spent while TRAIT is already ready; the older useful-reset-only assumption was not implemented. Life Tap’s separate timer is unchanged in the data.
 - Mass Punishment excludes Cruel Strike’s damage bonus while retaining its vanilla finisher shortcut. Other revised 0.4.11 behavior is inherited.
 - Blood Rage’s BLEED reward begins after quest completion, not immediately when the starter is selected at level 1. Life Tap and Blood Rage are alternative starters; the optional Life Tap → Boiling Blood addition is excluded.
 - Grades are expected design outcomes, not new playtest results, satisfaction percentages or changes to the author’s base-game 10 / 8 / 4 build ratings. The fixed rubric v1 standards are unchanged.
 - BR-READY-01 is now approved: preserve Reserve while transformation TRAIT is already ready. Implementation is unfinished pending native game data. This annotation changes no package behavior, grades or evidence confidence.
+- Onslaught now arms for six seconds after SPECIAL, up from three. Only timing and tooltip wording change. This adds positioning flexibility; live results are pending and grades remain unchanged.
 
 ## Reusable grading scale
 
@@ -158,11 +159,11 @@ Projection · lower confidence
 
 **An A:** Inputs, proc windows and cooldown feedback reliably support the intended actions without accidental interruption, wasted resets or misleading cards.
 
-Puncture has a simple, BLEED-independent rule. Life Tap’s animation removal and Onslaught’s three-second DASH window/indicator reduce friction; the vanilla finisher shortcut remains. Reserve has native cooldown feedback wired into its card.
+Puncture has a simple, BLEED-independent rule. Life Tap’s animation removal and Onslaught’s six-second DASH window/indicator reduce friction; the vanilla finisher shortcut remains. Reserve has native cooldown feedback wired into its card.
 
 **Remaining gap:** Reserve currently starts its internal cooldown even when TRAIT was already ready; the prior useful-reset-only assumption does not hold. Live reset timing/feedback, kill credit and same-orb Life Tap continuity remain unconfirmed. Seductive remains awkward by the author’s account. The readiness guard is approved but unfinished (BR-READY-01); its benefit is not included in this grade.
 
-**Next evidence:** Verify all three new mechanics in game. For Reserve, record useful versus wasted procs, already-full cases and timer progress across form changes; confirm Life Tap’s separate cooldown remains. Test multiple simultaneous kills and own/teammate kill credit for Puncture.
+**Next evidence:** Verify the new resource/MP mechanics and six-second Onslaught timing in game. For Reserve, record useful versus wasted procs, already-full cases and timer progress across form changes; confirm Life Tap’s separate cooldown remains. Test multiple simultaneous kills and own/teammate kill credit for Puncture.
 
 To reach A, verify the intended sequences and their edge cases in game, with understandable feedback.
 
@@ -218,4 +219,4 @@ Puncture still supplies fuel without Reserve; Reserve still works with ordinary 
 - [Actual 0.4.12 candidate scope](releases/0.4.12-candidate.md)
 - [Earlier assessment and superseded additive proposal](power-curve-assessment.md)
 - [Earlier rubric snapshot · before the resource rework](design-rubric-before-resource-rework.md)
-- [Approved but unfinished Reserve readiness guard · BR-READY-01](https://github.com/JWZY/RavenswatchModManager/blob/0e777b2687017ac84e1ea4328088fd6d92db0809/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md)
+- [Approved but unfinished Reserve readiness guard · BR-READY-01](https://github.com/JWZY/RavenswatchModManager/blob/05df10bb5504d96a13795f7e3c382fcd0afcf89f/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md)

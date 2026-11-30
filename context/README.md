@@ -10,7 +10,8 @@ for what is implemented and untested. The published gameplay release remains 0.4
 **[BR-READY-01: approved but unfinished](trait-readiness-handoff.md)** — prevent
 Blood Reserve from spending its proc while transformation TRAIT is already ready.
 Requires native game data; exact code location, exporter and tests are prepared.
-The current 0.4.12 ZIP remains unchanged and still lacks the guard.
+The current 0.4.12 ZIP still lacks the guard. Its separate 30 November Onslaught
+revision extends the arming window from 3 to 6 seconds; see the candidate notes.
 
 ## Reusable design evaluation
 

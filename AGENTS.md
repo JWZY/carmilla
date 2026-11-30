@@ -44,14 +44,17 @@ context/0.4.11-handoff.md before answering questions or making changes.
 - The handoff changes no gameplay or ZIP. Keep the existing limitation visible
   until implemented; do not raise rubric grades or claim live confirmation.
 
-## Packaged direction — 29 November 2026
+## Packaged direction — revised 30 November 2026
 
 - Read docs/releases/0.4.12-candidate.md for the current package, source and live checks.
   Default 0.4.12 includes Puncture 7/10/13/16 BLOOD per kill (replacing explosions),
   Blood Reserve full-BLOOD normal-form TRAIT reset every 20/17/14/11 seconds
   (replacing capacity), and the MP-only Cruel damage exception with shortcut intact.
-- Source is 6be57642 on codex/carmilla-0.4.12 in RavenswatchModManager. The ZIP is
-  package-checked (41 focused cases), not live-tested or published as a gameplay
+- Onslaught now arms for 6 seconds, increased from 3. Damage, stagger, next-DASH
+  consumption and SPECIAL rearming are unchanged. New timing is untested in game.
+  Published 0.4.11 still has 3 seconds; preserve those historical references.
+- Source is 05df10bb on codex/carmilla-0.4.12 in RavenswatchModManager. The ZIP is
+  package-checked (43 focused cases), not live-tested or published as a gameplay
   release. Published 0.4.11 remains the baseline; do not conflate the two.
 - Reserve can consume its proc while TRAIT is already ready. Do not claim useful-
   reset-only gating. Update6 Life Tap has a separate unchanged ten-second timer.

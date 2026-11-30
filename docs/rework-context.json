@@ -271,7 +271,7 @@
             "Smooth the power curve",
             "Respect her limitations"
           ],
-          "note": "Replaces the capacity bonus. Package-checked, not game-tested. Full BLOOD in normal form can consume the proc even while TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged."
+          "note": "Replaces the capacity bonus. Package-checked, not game-tested. Full BLOOD in normal form can consume the proc even while TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard."
         },
         {
           "id": "trait-uptime-cooldown",
@@ -385,7 +385,7 @@
   },
   "proposalReview": {
     "date": "2026-11-29",
-    "status": "Implemented and package-checked; new gameplay untested. Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged.",
+    "status": "Implemented and package-checked; new gameplay untested. Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard.",
     "keep": "Seductive Provocation stays as shipped. The author reports meaningful midgame status/stagger value and boss usefulness despite awkward activation. Moving-dash-end activation is parked.",
     "changes": [
       {
@@ -396,12 +396,17 @@
       {
         "name": "Blood Reserve",
         "proposal": "Full BLOOD in normal form refreshes TRAIT, once every 20/17/14/11 seconds. Replaces maximum-BLOOD capacity.",
-        "open": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged."
+        "open": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard."
       },
       {
         "name": "Mass Punishment",
         "proposal": "Cruel Strike’s damage bonus no longer applies to MP; vanilla finisher shortcut retained.",
         "open": "Condition and unchanged shortcut verified offline. Actual damage, hit budget and repeated shortcuts need live comparison."
+      },
+      {
+        "name": "Onslaught",
+        "proposal": "After SPECIAL, the next DASH within 6 seconds triggers the rush (increased from 3 seconds). Damage remains 30/40/50/60% of SPECIAL’s base bite damage, with 15 stagger and no copied bite effects or hit-stun.",
+        "open": "Only the armed-state timer and tooltip duration change; reset, consumption, damage and UI wiring are preserved. The 6-second window and indicator expiry still need in-game checks."
       }
     ],
     "assessment": "The new Puncture directly addresses POWER’s fuel bottleneck, improving the midgame argument. Fewer required support ingredients is the aim, not flat universal damage. Kill dependence, stronger builds also benefiting, and low-investment late POWER remain the main tests.",
@@ -410,7 +415,7 @@
   "candidate": {
     "version": "0.4.12",
     "status": "Implemented and package-checked; new gameplay untested",
-    "zipSha256": "cbc8051d9bf1be56974a3bbde7d3dd2018336ffd1a8e4ea81ac41ff54a4e6c3f",
+    "zipSha256": "2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e",
     "changes": [
       {
         "name": "Puncture",
@@ -420,20 +425,25 @@
       {
         "name": "Blood Reserve",
         "behavior": "Full BLOOD in normal form refreshes TRAIT, once every 20/17/14/11 seconds. Replaces maximum-BLOOD capacity.",
-        "evidence": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged."
+        "evidence": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard."
       },
       {
         "name": "Mass Punishment",
         "behavior": "Cruel Strike’s damage bonus no longer applies to MP; vanilla finisher shortcut retained.",
         "evidence": "Condition and unchanged shortcut verified offline. Actual damage, hit budget and repeated shortcuts need live comparison."
+      },
+      {
+        "name": "Onslaught",
+        "behavior": "After SPECIAL, the next DASH within 6 seconds triggers the rush (increased from 3 seconds). Damage remains 30/40/50/60% of SPECIAL’s base bite damage, with 15 stagger and no copied bite effects or hit-stun.",
+        "evidence": "Only the armed-state timer and tooltip duration change; reset, consumption, damage and UI wiring are preserved. The 6-second window and indicator expiry still need in-game checks."
       }
     ],
-    "checks": "41 focused checks passed; RSMM lint: 0 errors, 1 inherited Onslaught material warning.",
+    "checks": "43 focused checks passed; RSMM lint: 0 errors, 1 inherited Onslaught material warning.",
     "excluded": "Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11.",
     "pending": {
       "title": "Blood Reserve readiness guard — approved, unfinished",
-      "detail": "Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The current ZIP is unchanged.",
-      "href": "https://github.com/JWZY/RavenswatchModManager/blob/0e777b2687017ac84e1ea4328088fd6d92db0809/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md"
+      "detail": "Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The 6-second Onslaught revision does not implement this guard.",
+      "href": "https://github.com/JWZY/RavenswatchModManager/blob/05df10bb5504d96a13795f7e3c382fcd0afcf89f/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md"
     }
   },
   "designReasoning": [

@@ -11,7 +11,8 @@ Provocation’s boss status application are already author-confirmed.
 The user requested this guard and explicitly deferred completion because the
 game machine is unavailable. This requires native readiness data before coding;
 it is not merely a playtest check. Gate both the reset and Reserve cooldown start.
-The existing ZIP still spends ready-TRAIT procs; no replacement package was made.
+The latest ZIP still spends ready-TRAIT procs. Its separate Onslaught timing
+revision does not implement this guard.
 
 ## New gameplay to verify
 
@@ -30,6 +31,10 @@ The existing ZIP still spends ready-TRAIT procs; no replacement package was made
 3. **Mass Punishment:** Equal-stat MP with/without Cruel should share per-hit MP
    damage; ordinary Cruel retains its bonus. DASH/DEFENSE should still shortcut
    to the finisher with native hit budget, area and effects.
+
+4. **Onslaught 6-second window:** DASH between 3 and 6 seconds after SPECIAL,
+   expiry at 6 seconds, indicator expiry, one-use consumption, repeat SPECIAL
+   refresh and both forms. This extension is package-checked, not game-tested.
 
 ## Inherited open checks
 

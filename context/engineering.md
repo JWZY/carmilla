@@ -7,7 +7,8 @@
 it does not check transformation TRAIT readiness. Native inherited ability/UI
 getters or executable value dispatch are needed. The exporter now supports
 `--ability-ui`; the detailed handoff has code markers and acceptance cases.
-The packaged source remains `6be57642`; no gameplay changed in this handoff.
+The original readiness handoff changed no gameplay. The subsequent Onslaught
+revision is source `05df10bb`; Reserve’s unfinished status remains unchanged.
 
 ## Ownership and reproducibility
 
@@ -130,9 +131,15 @@ no account system; tier assignments are browser-local under
 
 ## Next-release candidate: resources + MP exception
 
-[0.4.12 candidate](../docs/releases/0.4.12-candidate.md), source **6be57642** on
+[0.4.12 candidate](../docs/releases/0.4.12-candidate.md), source **05df10bb** on
 `codex/carmilla-0.4.12`. `revise_0412.py` and `resource_rework.py` patch the pinned
 revised 0.4.11 archive. The earlier sections describe the 0.4.11 baseline.
+
+Onslaught’s `Skill Attack Special Rush Timer.duration` changes from 3 to 6.
+The armed flag, DASH consumption, SPECIAL rearming, damage and UI references are
+unchanged. Relative to the previous resource package, the only gameplay-object
+change is this timer; all 13 tooltip banks now say 6 seconds. Jinn Charge’s actual
+arming duration has not been established and was not used as a verified value.
 
 Puncture owns a self-only `ENEMY_KILLED` listener. Its event enables a routing
 state, invokes native `Event Blood Gain`, then explicitly clears routing. A new
@@ -153,7 +160,7 @@ MP’s modifier predicate remains Cruel armed AND MP’s active-combo event OFF.
 The combo-start selector, native MP damage curve, hit budget and effects remain.
 The optional `--boiling` paid-Life-Tap gate is excluded from the default package.
 
-41 focused regression cases pass, including serialized predicates, all rarity
+43 focused regression cases pass, including serialized predicates, all rarity
 curves, exact object/member allowlists, routing teardown, unchanged native gain
 subtrees, removed explosion conditions, Life Tap controller isolation, round-trip,
 entity checks, tooltip coverage, reproducibility and output/input protection.

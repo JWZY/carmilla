@@ -1,5 +1,17 @@
 # Decisions and evolution
 
+## 30 November: Onslaught window extended to six seconds
+
+The current **0.4.12 candidate** now arms Onslaught for **6 seconds**, up from 3.
+The next DASH still consumes it; damage, effects, stagger and trigger wiring are
+unchanged. In-game timing checks remain open. **43 focused package checks passed.**
+Source: [05df10bb](https://github.com/JWZY/RavenswatchModManager/commit/05df10bb5504d96a13795f7e3c382fcd0afcf89f).
+Current ZIP SHA-256: `2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e`.
+The previous resource ZIP is preserved as `carmilla-rework-0.4.12-before-onslaught-6s.zip`.
+Blood Reserve's ready-TRAIT guard remains **approved but unfinished**.
+Published gameplay remains 0.4.11; three-second references below describe earlier
+packages, not this candidate.
+
 ## 30 November: useful-reset-only Reserve approved, implementation deferred
 
 Blood Reserve must preserve its proc when transformation TRAIT is already ready.

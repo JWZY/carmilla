@@ -87,3 +87,15 @@ completed: native browser focus changed during inspection, then accessibility
 inspection timed out; browser-tab control was unavailable. Do not treat the earlier
 mobile checks as validation of this copy update. See `readinessHandoffUpdate` in
 [deployment-checks.json](deployment-checks.json) for publication evidence.
+
+
+## Six-second Onslaught revision — 30 November 2026
+
+The 0.4.12 candidate now records a six-second Onslaught window; published 0.4.11
+retains its historical three-second rule. Local release-status text was inspected
+in native Chrome at desktop size and at 390×844. The added Onslaught row wraps
+correctly in the stacked mobile table, and the unfinished Reserve notice remains
+visible. Desktop view was restored afterward. No rankings were changed.
+Package tests: 43 passed; site references, rubric exports, JavaScript syntax and
+diff checks passed. See `onslaughtWindowUpdate` in
+[deployment-checks.json](deployment-checks.json) for publication evidence.

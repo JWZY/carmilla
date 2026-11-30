@@ -6,12 +6,13 @@ asked to hand implementation to an agent with access to native game files.
 No further design decision is needed.
 
 The existing 0.4.12 candidate still lacks this guard. It can spend its
-20/17/14/11-second internal cooldown on an already-ready TRAIT. No replacement ZIP
-or gameplay change was made for this handoff. The published baseline stays 0.4.11.
+20/17/14/11-second internal cooldown on an already-ready TRAIT. The original readiness
+handoff changed no gameplay. A later approved revision extends Onslaught from
+3 to 6 seconds; preserve that change while implementing this guard. The published baseline stays 0.4.11.
 
-Start with the [detailed implementation handoff](https://github.com/JWZY/RavenswatchModManager/blob/0e777b2687017ac84e1ea4328088fd6d92db0809/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md) in
-`JWZY/RavenswatchModManager`, branch `codex/carmilla-0.4.12`, handoff commit
-`0e777b26`. The packaged gameplay source remains `6be57642`.
+Start with the [detailed implementation handoff](https://github.com/JWZY/RavenswatchModManager/blob/05df10bb5504d96a13795f7e3c382fcd0afcf89f/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md) in
+`JWZY/RavenswatchModManager`, branch `codex/carmilla-0.4.12`, current package source
+`05df10bb`.
 
 It includes:
 
@@ -28,6 +29,6 @@ cooldown starts while TRAIT is ready**. Do not substitute `R.ability.ready()`
 
 Exporter and existing package tests passed locally; no in-game test was possible.
 [Original request and deferral](conversation-quotes.md#30-november--reserve-readiness-guard-approved-but-unfinished).
-[Unchanged candidate](../docs/releases/0.4.12-candidate.md).
+[Current candidate](../docs/releases/0.4.12-candidate.md).
 The rubric remains B overall and B− for usability; an unfinished fix earns no
 higher grade.

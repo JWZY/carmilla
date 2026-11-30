@@ -45,7 +45,7 @@
 
   async function initContext() {
     try {
-      const response = await fetch('rework-context.json?v=reserve-readiness-handoff-20261130');
+      const response = await fetch('rework-context.json?v=onslaught-6s-20261130');
       if (!response.ok) throw new Error(`Context returned ${response.status}`);
       const data = await response.json();
       document.getElementById(targetIds[0]).innerHTML = direction(data);

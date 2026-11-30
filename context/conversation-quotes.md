@@ -315,3 +315,16 @@ Editorial status: approved behavior, unfinished implementation. The current
 0.4.12 ZIP still allows a wasted ready-TRAIT proc. The
 [handoff](trait-readiness-handoff.md) prepares the next agent without claiming a
 new gameplay change or playtest.
+
+
+## 30 November — six-second Onslaught window approved
+
+Author, after discussing the inherited three-second timer and Jinn Charge:
+
+> sure let's make it arm for 6 seconds in this release
+
+Implemented in the 0.4.12 candidate as a timer-only gameplay change, with matching
+tooltips and patch notes. The next DASH still consumes the armed rush. This is
+an explicit design choice, not a measured Jinn Charge duration: its public card
+has no duration, and its native timer is unavailable here. Package checks passed;
+live expiry, rearming and indicator timing remain to verify.
