@@ -783,5 +783,49 @@
     ],
     "gameplayPackageChanged": false,
     "candidateZipSha256": "2fd9fc77193c9e393a3b68e576739952a13690d871327cbcb60599184f6d511e"
+  },
+  "rubricRefinement20261130": {
+    "date": "2026-11-30",
+    "commit": "5bfc630e16a34eb68b2dd38d5eef6fccc9dc024e",
+    "changes": [
+      "Removed the author-selected usability criterion; eight criteria remain.",
+      "Added STRONGEST RECOMMENDATION at the end of Design review and its Markdown download."
+    ],
+    "localChecks": [
+      "Rubric exports match",
+      "Site and reference validation pass",
+      "git diff --check passes"
+    ],
+    "browser": {
+      "desktop": "Verified recommendation at the end of Design review and eight-row rubric.",
+      "mobile": "Not completed in this pass: concurrent Chrome window changes interrupted native controls. Existing responsive styles are unchanged."
+    },
+    "liveChecks": [
+      {
+        "path": "index.html",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "9908911b27f710b92c13cca28fae8015fa6bbb41c38f487e01893ae8b8b939b6"
+      },
+      {
+        "path": "design-rubric.json",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "d71d7479c7801be0a4a3271cfce37d1e7f07bd4dffdb30bcd9afc769fae0c190"
+      },
+      {
+        "path": "design-rubric.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "969b368b369fa166e4bbb6f7817e03af2c10260eeae83385f09cd82812e9aa14"
+      },
+      {
+        "path": "rubric-scorecard.md",
+        "status": 200,
+        "matchesLocal": true,
+        "sha256": "022839668df5a4c720256a9c076112c7234a105a6a48b1b353d4243cec613594"
+      }
+    ],
+    "gameplayPackageChanged": false
   }
 }
