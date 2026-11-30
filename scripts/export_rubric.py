@@ -17,37 +17,37 @@ def items(values, ordered=False):
 
 def render(d):
     e = escape
-    v = d['verdict']
+    briefs = {
+        'power': 'BLEED and fuel are easier to draft. Low-investment late POWER still lacks a proven job.',
+        'midgame': 'Puncture reduces refill dependency; Reserve can reduce form downtime. Weak drafts and bosses remain the test.',
+        'late': 'The MP multiplier is removed, but its fast, mobile finisher loop remains.',
+        'breadth': 'More resource and setup options. Bat Master and the leading ending still have a strong pull.',
+        'connections': 'Kills feed BLOOD; BLOOD feeds form access. POWER can set up SPECIAL, and SPECIAL can feed DASH.',
+        'theme': 'Rewards use Carmilla’s existing BLEED, health, BLOOD and transformation identity.',
+        'limits': 'Costs remain, but dense packs could overfund the strongest route while bosses still starve POWER.',
+        'usability': 'Input friction is lower. Reserve’s wasted proc and same-orb Life Tap continuity remain unresolved.',
+        'restraint': 'Targeted changes address specific bottlenecks. Test this batch before adding more mechanics.',
+    }
     rows = []
     for group in ('Core outcomes', 'Supporting qualities'):
-        rows.append(f'<tbody><tr class="rubric-group" role="row"><th colspan="4">{group}</th></tr>')
+        rows.append(f'<tbody role="rowgroup"><tr class="rubric-group" role="row"><th colspan="3">{group}</th></tr>')
         for c in d['criteria']:
             if c['group'] != group:
                 continue
             rows.append(f'''<tr role="row">
 <th scope="row" role="rowheader">{e(c['name'])}</th>
-<td class="rubric-grade" role="cell"><span class="rubric-mobile-label">Grade</span>{e(c['grade'])}</td>
-<td role="cell"><span class="rubric-mobile-label">Current assessment</span><p>{e(c['assessment'])}</p><p class="rubric-gap">{e(c['gap'])}</p><details><summary>What would move this grade?</summary><p>{e(c['progress'])}</p><p>{e(c['test'])}</p><p class="small">{e(c['confidence'])}</p></details></td>
-<td role="cell"><span class="rubric-mobile-label">An A looks like</span>{e(c['aStandard'])}</td>
+<td class="grade" role="cell">{e(c['grade'])}</td>
+<td role="cell"><p>{e(briefs[c['id']])}</p><details><summary>Standard &amp; next evidence<span class="small"> · {e(c['confidence'])}</span></summary><p><strong>An A:</strong> {e(c['aStandard'])}</p><p><strong>Test:</strong> {e(c['test'])}</p></details></td>
 </tr>''')
         rows.append('</tbody>')
-    scale = ''.join(f'<div><dt>{e(s["grade"])} · {e(s["meaning"])}</dt><dd>{e(s["rule"])}</dd></div>' for s in d['scale'])
-    reserve = d['reserve']
-    stages = ''.join(f'<tr><th scope="row">{e(s["stage"])}</th><td>{e(s["expected"])}</td><td>{e(s["watch"])}</td></tr>' for s in d['stages'])
-    sources = ' · '.join(f'<a href="{e(s["href"])}">{e(s["label"])}</a>' for s in d['sources'])
+    scale = ''.join(f'<dt>{e(s["grade"])} · {e(s["meaning"])}</dt><dd>{e(s["rule"])}</dd>' for s in d['scale'])
     return f'''{START}
-<section id="design-rubric" class="page" aria-labelledby="rubric-title" hidden>
-<header><p class="eyebrow">Design rubric v{e(d['rubricVersion'])} / {e(d['asOf'])}</p><h1 id="rubric-title">How close is the rework?</h1><p class="lede">{e(d['scenario']['name'])}. Grade the goals, then judge whether the remaining gaps matter enough to keep changing the kit.</p></header>
-<p class="context-boundary"><strong>{e(d['scenario']['status'])}.</strong> Grades assess the prepared candidate; they are projections, not playtest results or talent tiers.</p>
-<div class="rubric-verdict"><h2>Overall {e(v['grade'])} · {e(v['headline'])}</h2><p>{e(v['summary'])}</p><p>{e(v['stop'])}</p></div>
-<details class="context-disclosure"><summary>What this assessment includes</summary>{items(d['scenario']['assumptions'])}</details>
-<div class="rubric-links"><a href="design-rubric.md" download>Download the rubric & assessment</a><a href="rubric-scorecard.md" download>Blank scorecard for the next iteration</a><a href="design-rubric.json" download>Structured rubric data</a></div>
-<table class="rubric-table" role="table"><caption>Nine criteria · four core outcomes · projected grades, separate from confidence</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Design goal</th><th scope="col" role="columnheader">Grade</th><th scope="col" role="columnheader">Current assessment</th><th scope="col" role="columnheader">What an A looks like</th></tr></thead>{''.join(rows)}</table>
-<section class="rubric-section" aria-labelledby="rubric-scale-title"><h2 id="rubric-scale-title">Use the same standard next time.</h2><dl class="rubric-scale">{scale}</dl><p class="small">{e(v['basis'])}</p><details class="context-disclosure"><summary>Grading rules and the stopping standard</summary>{items(d['rules'], True)}</details></section>
-<section class="rubric-section" aria-labelledby="rubric-reserve-title"><p class="eyebrow">Blood Reserve / its place in the package</p><h2 id="rubric-reserve-title">Generation becomes access.</h2><ol class="rubric-loop">{''.join(f'<li>{e(step)}</li>' for step in reserve['loop'])}</ol><p>{e(reserve['assessment'])}</p><p>{e(reserve['condition'])}</p><p class="map-note">{e(reserve['example'])}</p><p>{e(reserve['risk'])}</p><p>{e(reserve['without'])}</p></section>
-<section class="rubric-section" aria-labelledby="rubric-stages-title"><h2 id="rubric-stages-title">The expected run curve.</h2><div class="rubric-stage-scroll" role="region" aria-label="Expected run curve comparison" tabindex="0"><table class="rubric-stages"><thead><tr><th scope="col">Stage</th><th scope="col">Expected change</th><th scope="col">Remaining concern</th></tr></thead><tbody>{stages}</tbody></table></div></section>
-<section class="rubric-section" aria-labelledby="rubric-next-title"><h2 id="rubric-next-title">What would settle the stopping decision?</h2>{items(d['nextEvidence'], True)}<p><strong>The next question is whether lightly invested POWER earns its cast time late game.</strong> That is more informative than adding another mechanic to every red talent.</p></section>
-<p class="source-line">Based on the author’s supplied goals and build observations, recorded package behavior, and explicitly stated assumptions. Grades are design analysis.<br>{sources}</p>
+<section class="rubric" aria-labelledby="assessment-title">
+<h2 id="assessment-title">Overall {e(d['verdict']['grade'])} · promising, with one core gap</h2>
+<p class="rubric-intro">Midgame support and kit connections improve on paper. Low-investment late POWER is still the least-resolved goal. These are <strong>projections for the packaged 0.4.12 candidate</strong>, not playtest results; the unfinished Reserve guard earns no credit.</p>
+<table class="reading-table rubric-table" role="table"><caption>Rubric v{e(d['rubricVersion'])} · projected grades, separate from confidence</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Design goal</th><th scope="col" role="columnheader">Grade</th><th scope="col" role="columnheader">Assessment</th></tr></thead>{''.join(rows)}</table>
+<div class="rubric-downloads"><a href="design-rubric.md" download>Full assessment &amp; reusable rubric</a><a href="rubric-scorecard.md" download>Blank playtest scorecard</a></div>
+<details class="rubric-rules"><summary>Grading rules &amp; when to call it done</summary><dl>{scale}</dl>{items(d['rules'], True)}</details>
 </section>
 {END}'''
 
@@ -103,13 +103,9 @@ def main():
     d = json.loads((SITE / 'design-rubric.json').read_text())
     index = SITE / 'index.html'
     old = index.read_text()
-    if START in old:
-        a, b = old.index(START), old.index(END) + len(END)
-        if old[b:b + 1] == '\n':
-            b += 1
-        old = old[:a] + old[b:]
-    assert '<footer>' in old
-    updated = old.replace('<footer>', render(d) + '\n<footer>', 1)
+    assert START in old and END in old, 'Missing rubric insertion markers'
+    a, b = old.index(START), old.index(END) + len(END)
+    updated = old[:a] + render(d) + old[b:]
     outputs = {index: updated, SITE / 'design-rubric.md': markdown(d),
                SITE / 'rubric-scorecard.md': scorecard(d)}
     for path, text in outputs.items():

@@ -23,7 +23,8 @@ context/0.4.11-handoff.md before answering questions or making changes.
 - User build ratings are DEFENSE + ULTIMATE 10, SPECIAL 8, POWER 4. They are
   qualitative base-game assessments and must not become measured DPS claims or
   automatic S/A/B/C/D talent ranks.
-- Preserve browser storage key carmilla-tier-list-v1 and grouping overrides:
+- The tier UI is retired. Do not clear browser storage key carmilla-tier-list-v1.
+  Preserve historical dataset grouping overrides:
   Heartbreak / Mistress of Pain / Mass Punishment ULT-only, Cruel Strike DSH-only,
   Injection SPL-only. Keep rework-focus red names.
 - The Working read, Sources/session notes and Onslaught color-study pages were
@@ -78,3 +79,16 @@ context/0.4.11-handoff.md before answering questions or making changes.
   assessment is saved in docs/design-rubric-before-resource-rework.json and .md.
 - Grades express goal attainment, separate from evidence confidence, talent tiers
   and the author’s base-game 10 / 8 / 4 build ratings. Do not claim new playtests.
+
+## Site scope — consolidated 30 November 2026
+
+- Exactly two pages: Current rework (#review) and Design review (#design-rubric).
+  Read context/site-consolidation.md before adding sections or restoring old UI.
+- Talent comparison, tiers, base kits and detailed inventory are retired. Original
+  datasets, quotes and images remain reference files, not active site pages.
+- Keep current mechanics in one table. Build paths, connections, goals and actionable
+  community insights belong in the concise design review. Do not duplicate them.
+- scripts/export_rubric.py replaces only its marked block inside Design review;
+  preserve the fixed rubric source and full Markdown/scorecard downloads.
+- No active JavaScript reads or writes localStorage. Old tier placements remain
+  available to their owner even though the board is gone.

@@ -30,10 +30,9 @@ Keep all image/font/script/fetch references relative. `docs/.nojekyll` prevents
 unnecessary Jekyll processing; no install or bundle step is required.
 
 Before pushing, inspect local changes for unrelated files and run the checker
-plus a browser smoke test at desktop/mobile widths. Verify the ten hash routes,
-comparison data, tier interaction, current-release text and source-image disclosures.
-A new origin has separate local storage; never clear a user's rankings to validate
-rendering. Use an isolated test browser.
+plus a browser smoke test at desktop/mobile widths. Verify both current routes,
+legacy redirects, release text and rubric disclosures. Never clear browser storage
+to validate rendering; the retired tier placements must remain untouched.
 
 ## Release workflow
 
@@ -99,3 +98,11 @@ visible. Desktop view was restored afterward. No rankings were changed.
 Package tests: 43 passed; site references, rubric exports, JavaScript syntax and
 diff checks passed. See `onslaughtWindowUpdate` in
 [deployment-checks.json](deployment-checks.json) for publication evidence.
+
+## Two-page site — 30 November 2026
+
+The landing page is Current rework (#review); Design review (#design-rubric) is
+the only other page. Run the rubric exporter before validation. The site is now
+statically readable and only loads app.js for navigation. Verify both pages,
+legacy hash redirects, disclosures and narrow layouts before publishing. Original
+research files and images remain available without their former UI routes.

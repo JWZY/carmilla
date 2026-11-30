@@ -1,5 +1,8 @@
 # Context index
 
+**Site now has two pages:** Current rework and Design review. See the
+[consolidation record](site-consolidation.md) for what was retired and preserved.
+
 Captured 28 November; updated **30 November 2026, America/Toronto**.
 
 Start with the [0.4.12 resource candidate](../docs/releases/0.4.12-candidate.md)

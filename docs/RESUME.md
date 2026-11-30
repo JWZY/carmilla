@@ -1,3 +1,6 @@
+> Historical workbench handoff. The UI was consolidated on 30 November 2026;
+> start with [the current site guide](README.md) and the repository context.
+
 # Resume the Carmilla rework study
 
 ## 30 November: Onslaught window extended to six seconds

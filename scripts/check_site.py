@@ -48,7 +48,7 @@ class Page(HTMLParser):
 
 page = Page(SITE / 'index.html')
 page.feed(page.source.read_text())
-expected_routes = {'design-rubric', 'talent-map', 'base-kits', 'carmilla-tiers', 'builds', 'direction', 'review', 'connections', 'inventory', 'feedback'}
+expected_routes = {'review', 'design-rubric'}
 require(set(page.routes) == expected_routes, 'Unexpected page routes')
 
 json_files = list(ROOT.rglob('*.json'))
@@ -113,7 +113,10 @@ require(sum(len(t['ideas']) for t in context['themes']) == 16, 'Expected sixteen
 require(context['release']['version'] == '0.4.11', 'Current release version changed')
 checks = json.loads((SITE / 'releases/0.4.11-checks.json').read_text())
 require(context['release']['zipSha256'] == checks['zipSha256'], 'Release checksum mismatch')
-require('carmilla-tier-list-v1' in (SITE / 'tiers.js').read_text(), 'Tier storage key changed')
+# Retiring the tier UI must not erase the user's saved browser rankings.
+require(not re.search(r'localStorage\.(?:clear|removeItem|setItem)\(', (SITE / 'app.js').read_text()), 'Active site must not mutate stored rankings')
+require(len(re.findall(r'data-page=', page.source.read_text())) == 2, 'Expected exactly two navigation links')
+require(set(re.findall(r'<script[^>]+src="([^?"]+)', page.source.read_text())) == {'app.js'}, 'Retired page scripts must not load')
 require((SITE / '.nojekyll').exists(), 'Missing .nojekyll')
 require(not (SITE / 'CNAME').exists(), 'Project must inherit the domain; do not set CNAME')
 for path in ROOT.rglob('*'):
@@ -125,4 +128,4 @@ for item in json.loads((ROOT / 'context/images/provenance.json').read_text()):
 if errors:
     print('\n'.join(errors), file=sys.stderr)
     raise SystemExit(1)
-print(f'PASS: {len(page.routes)} routes, 78 comparison talents, 26 Carmilla talents, 30 build slots / 19 icons, four original attachments, {len(json_files)} JSON files and local references.')
+print(f'PASS: {len(page.routes)} routes, 78 archived comparison talents, 26 archived Carmilla talents, 30 build slots / 19 icons, four original attachments, {len(json_files)} JSON files and local references.')

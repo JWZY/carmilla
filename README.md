@@ -12,9 +12,7 @@ SDK and implementation remain in
 
 ## Start here
 
-Latest: [29 November power-curve assessment](docs/power-curve-assessment.md) —
-Seductive held steady; three proposed changes assessed before implementation.
-
+Latest: [0.4.12 candidate](docs/releases/0.4.12-candidate.md), [unfinished Reserve guard](context/trait-readiness-handoff.md), and [site consolidation](context/site-consolidation.md).
 1. [Current 0.4.11 handoff](context/0.4.11-handoff.md) — shipped behavior, confirmations and remaining checks.
 2. [Original conversation excerpts](context/conversation-quotes.md) — the author’s instructions, supplied community quotes and later corrections.
 3. [Build baseline](docs/build-baseline.md) — pictured talents, the author’s 10 / 8 / 4 ratings and current preferred choices.
@@ -28,15 +26,13 @@ The [context index](context/README.md) explains how these records relate to one 
 
 ## Site contents
 
-- All 78 talents across Carmilla, Scarlet and Aladdin, grouped by ability.
-- Base-kit comparison for all three heroes.
-- Carmilla’s S/A/B/C/D talent matrix and red rework priorities.
-- Three concrete Carmilla build paths and matched icon strips.
-- Current mod release, design goals, community discussion and earlier proposals.
+- **Current rework:** one current-behavior table, verification status and the unfinished Reserve guard.
+- **Design review:** three build paths, the reusable rubric and the next decisions to test.
 
-Tier placements are saved in each browser’s local storage; they are not shared
-or uploaded to GitHub. Rankings previously saved on localhost do not automatically
-transfer to the public origin. The website does not modify game files.
+The former talent comparison, tier board, base-kit map and separate research pages
+are retired. Their datasets, original quotes and screenshots remain in this
+repository. Existing browser tier rankings are untouched. The website does not
+modify game files. See the [consolidation record](context/site-consolidation.md).
 
 ## Develop and publish
 
