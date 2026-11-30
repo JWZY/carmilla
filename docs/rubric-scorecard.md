@@ -1,4 +1,4 @@
-# Carmilla scorecard — rubric v1.0
+# Carmilla scorecard — rubric v1.1
 
 Use the [fixed rubric standards](design-rubric.md). Save a new copy per iteration.
 
@@ -20,7 +20,6 @@ Use the [fixed rubric standards](design-rubric.md). Save a new copy per iteratio
 | Make the kit’s actions feed one another | | | |
 | Keep Carmilla’s identity | | | |
 | Preserve meaningful costs and weaknesses | | | |
-| Make intended sequences usable and legible | | | |
 | Use the fewest changes that solve the problem | | | |
 
 - Overall judgment:

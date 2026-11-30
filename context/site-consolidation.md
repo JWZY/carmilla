@@ -35,3 +35,18 @@ lacks BR-READY-01, the approved Reserve readiness guard.
 Avoid regrowing separate pages for every working-session artifact. Add a new
 finding to the current behavior, rubric or next-decision section; put evidence
 and historical reasoning in the repository archive.
+
+## Follow-up: rubric criterion removed
+
+At the author’s request, rubric v1.1 removes “Make intended sequences usable and
+legible” from the source, site, full assessment and blank scorecard. Eight criteria
+remain. Their grades and the overall B are unchanged. The earlier nine-criterion
+assessment remains in Git history; release-status checks are still tracked.
+
+## Strongest recommendation — 30 November 2026
+
+The author requested a recommendation at the end of Design review. Its source
+is `docs/design-rubric.json.recommendation`; the exporter keeps the final page
+section and full Markdown download aligned. Prioritize low-investment late
+POWER after completing and testing this batch. This is advice, not approval of
+another gameplay mechanic. No grades changed and no new page was added.

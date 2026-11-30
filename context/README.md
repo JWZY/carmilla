@@ -18,13 +18,16 @@ revision extends the arming window from 3 to 6 seconds; see the candidate notes.
 
 ## Reusable design evaluation
 
-The [rubric v1](../docs/design-rubric.md) now assesses the actual 0.4.12 resource
+The [rubric v1.1](../docs/design-rubric.md) now assesses the actual 0.4.12 resource
 candidate at **B overall**, using the author’s latest explanation of BLEED,
 damage and fuel as separate POWER requirements. Midgame rises C+ → B and kit
 connections B+ → A−. These are projections; the new gameplay is untested.
 [Previous assessment](../docs/design-rubric-before-resource-rework.md) and
-[blank scorecard](../docs/rubric-scorecard.md). The nine criteria and grade
-standards are unchanged. Read [open questions](open-questions.md) for live tests.
+[blank scorecard](../docs/rubric-scorecard.md). At the author’s request, v1.1 removes the usability criterion. The eight remaining
+criteria, their grades and the overall B are unchanged. Read [open questions](open-questions.md) for live tests.
+
+The [basic ATTACK reference](basic-attack-reference.md) records claw damage, BLOOD,
+stagger and the five-hit chain, checked against the published archive.
 
 ## Reading order
 

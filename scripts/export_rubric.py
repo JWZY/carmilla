@@ -25,7 +25,6 @@ def render(d):
         'connections': 'Kills feed BLOOD; BLOOD feeds form access. POWER can set up SPECIAL, and SPECIAL can feed DASH.',
         'theme': 'Rewards use Carmilla’s existing BLEED, health, BLOOD and transformation identity.',
         'limits': 'Costs remain, but dense packs could overfund the strongest route while bosses still starve POWER.',
-        'usability': 'Input friction is lower. Reserve’s wasted proc and same-orb Life Tap continuity remain unresolved.',
         'restraint': 'Targeted changes address specific bottlenecks. Test this batch before adding more mechanics.',
     }
     rows = []
@@ -52,6 +51,16 @@ def render(d):
 {END}'''
 
 
+def recommendation(d):
+    r = d['recommendation']
+    return ('<!-- DESIGN RECOMMENDATION START -->\n'
+            '<section class="next-decisions" aria-labelledby="recommendation-title">\n'
+            f'<h2 id="recommendation-title">{escape(r["title"])}</h2>\n'
+            f'<p><strong>{escape(r["lead"])}</strong></p>\n'
+            + ''.join(f'<p>{escape(p)}</p>\n' for p in r['paragraphs'])
+            + '</section>\n<!-- DESIGN RECOMMENDATION END -->')
+
+
 def markdown(d):
     out = [f'# Carmilla design rubric v{d["rubricVersion"]}', '', d['scenario']['name'], '',
            d['scenario']['status'], '', f'**Overall: {d["verdict"]["grade"]}.** {d["verdict"]["headline"]}', '',
@@ -76,7 +85,11 @@ def markdown(d):
     out += [f'{i}. {s}' for i, s in enumerate(d['nextEvidence'], 1)]
     out += ['', '## Source context', '']
     out += [f'- [{s["label"]}]({s["href"]})' for s in d['sources']]
-    return '\n'.join(out) + '\n'
+    r = d['recommendation']
+    out += ['', '## ' + r['title'], '', '**' + r['lead'] + '**', '']
+    for paragraph in r['paragraphs']:
+        out += [paragraph, '']
+    return '\n'.join(out).rstrip() + '\n'
 
 
 def scorecard(d):
@@ -106,6 +119,9 @@ def main():
     assert START in old and END in old, 'Missing rubric insertion markers'
     a, b = old.index(START), old.index(END) + len(END)
     updated = old[:a] + render(d) + old[b:]
+    rec_start, rec_end = '<!-- DESIGN RECOMMENDATION START -->', '<!-- DESIGN RECOMMENDATION END -->'
+    a, b = updated.index(rec_start), updated.index(rec_end) + len(rec_end)
+    updated = updated[:a] + recommendation(d) + updated[b:]
     outputs = {index: updated, SITE / 'design-rubric.md': markdown(d),
                SITE / 'rubric-scorecard.md': scorecard(d)}
     for path, text in outputs.items():

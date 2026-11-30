@@ -74,7 +74,8 @@ context/0.4.11-handoff.md before answering questions or making changes.
 ## Reusable rubric — resource revision
 
 - docs/design-rubric.json is the source; scripts/export_rubric.py renders the page
-  and Markdown. Keep rubric v1’s nine criteria, grade anchors and standards fixed.
+  and Markdown. Rubric v1.1 has eight criteria: the author removed usability. Keep the remaining
+  criteria, grade anchors and standards fixed; do not restore that row.
 - The current projection is overall B; the previous MP + hypothetical Reserve
   assessment is saved in docs/design-rubric-before-resource-rework.json and .md.
 - Grades express goal attainment, separate from evidence confidence, talent tiers

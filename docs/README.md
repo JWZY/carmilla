@@ -5,7 +5,7 @@ Two pages for the current working session:
 - **Current rework** (`#review`): the combined 0.4.12 behavior table, evidence status,
   unfinished Reserve guard and package details. Published gameplay remains 0.4.11.
 - **Design review** (`#design-rubric`): the three base-game build paths, concise
-  nine-criterion rubric and next playtest decisions.
+  eight-criterion rubric and next playtest decisions.
 
 The talent comparison, tier board, base kits, detailed inventory, standalone build,
 direction, connections and discussion pages were retired on 30 November 2026.

@@ -14,7 +14,7 @@ rules separate findings instead of cards. No decorative animation is needed.
 Current rework has one combined behavior table and one unfinished-change notice.
 Separate published 0.4.11 from the packaged 0.4.12 candidate; separate player
 confirmation from package checks. Design review combines a compact three-build
-baseline, the existing nine grades, and three decisions for the next playtest.
+baseline, the remaining eight grades, and three decisions for the next playtest.
 Rubric standards/test details use native disclosures; full assessment and a blank
 scorecard remain downloadable. Preserve standards and grades during layout changes.
 
