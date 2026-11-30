@@ -1,19 +1,25 @@
 # Carmilla working context — updated 28 November 2026
 
-## 29 November: next batch under assessment
+## 29 November: resource candidate implemented
 
-Seductive Provocation stays as shipped: the author finds boss eligibility and
-midgame status/stagger useful despite awkward activation. The completed-moving-
-dash idea is parked. Blood Reserve's full-BLOOD normal-form TRAIT reset
-(20/17/14/11-second internal cooldown), Boiling Blood from Life Tap, and additive
-Mass Punishment/Cruel Strike bonuses are the selected next candidates. The author
-requested a power-curve assessment **before implementation**. Published gameplay
-remains 0.4.11; the capacity bonus has not yet changed.
+The latest [0.4.12 candidate](releases/0.4.12-candidate.md) adds **Puncture: 7/10/13/16 BLOOD per kill**
+and **Blood Reserve: full BLOOD in normal form refreshes TRAIT every
+20/17/14/11 seconds**, alongside the MP-only exclusion of Cruel Strike’s damage
+bonus. The vanilla finisher shortcut remains. Puncture replaces death explosions;
+Reserve replaces capacity. **Implemented and package-checked, not game-tested.**
 
-Read the [combined power-curve assessment](power-curve-assessment.md) for the corrected 5.2 example,
-remaining rules, mutually exclusive starters and the uninvested-POWER gap.
-Earlier statements that no next candidate was selected are historical.
+The ZIP is `carmilla-rework-0.4.12.zip`, SHA-256
+`cbc8051d9bf1be56974a3bbde7d3dd2018336ffd1a8e4ea81ac41ff54a4e6c3f`.
+Source commit: [6be57642](https://github.com/JWZY/RavenswatchModManager/commit/6be57642).
+All 41 focused checks passed; lint has 0 errors and 1 inherited material warning.
+Public gameplay remains **0.4.11**. Boiling Blood’s paid-Life-Tap trigger is an
+optional builder flag, excluded from this package. Seductive stays as shipped.
 
+Reserve currently spends its proc even if TRAIT is already ready. Life Tap’s
+separate cooldown timer is unchanged in the data; actual reset behavior still
+needs a live test. The [updated rubric](design-rubric.md) stays **B overall** and preserves
+the previous snapshot: stronger midgame/fuel reasoning, with low-investment late
+POWER and live resource-loop validation still outstanding.
 
 ## Current source of truth: published 0.4.11
 
@@ -22,7 +28,7 @@ design goals and a community conversation. The prior release revision applied
 the approved Crimson palette, removed its study page, restored vanilla Blood
 Reserve and recorded Blood Rage as confirmed.
 The latest follow-up records the author’s three current build paths and ratings.
-Further talent reworks remain recommendations only.
+This section records the published 0.4.11 baseline. The implemented 0.4.12 candidate is described above.
 
 Current release: [Carmilla Rework 0.4.11](https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.11),
 tag `carmilla-rework-v0.4.11`, commit `0dfc639faba4e55bc72174ca16f6033976f013af`.
@@ -164,7 +170,7 @@ interaction remains closed, and version-matching work remains deferred.
 
 Next candidates are recorded in [recommendations.md](recommendations.md): Boiling
 Blood and Seductive first, then Heartbreak and Mistress of Pain. These are
-proposals only; Blood Reserve remains vanilla.
+historical proposals; 0.4.11 Blood Reserve is vanilla, while the later 0.4.12 candidate replaces it with the reset described above.
 
 Current package SHA-256: `386d67fc8df436c3446f1a12bb5f4ead72c77308e6d1645c2f8c461f5caf7b1e`.
 The version remains 0.4.11. Blood Rage, Life Tap, Puncture, Onslaught damage and

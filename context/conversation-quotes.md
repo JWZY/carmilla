@@ -265,3 +265,36 @@ bonus from MP only; preserve the vanilla shortcut. It does not authorize a
 one-hit MP replacement, reduced hit count, new MP cooldown or global Cruel nerf.
 The 0.4.12 candidate implements this exception. The first additive request above
 is retained verbatim as historical context.
+
+## 29 November — resource rework and designer’s explanation
+
+Author, new implementation request:
+
+> change Puncture behaviour to - "Each kill grants Carmilla 7/10/13/16 BLOOD" and pls implement.
+>
+> let's implement the Blood Reserve change as well, to "Full BLOOD while in normal form refreshes your trait cooldown. This effect can happen once every 20/17/14/11 seconds"
+
+Author, explaining the intended build relationships (original wording):
+
+> I'll explain the designer's thinking around this.
+> so blood rage, in its reworked form - mostly allows the player to have easy access to bleed as enabler early on, and it works REALLY well with power, but benefits Special builds as well since you can just use a quick cast of power to apply bleed, then chain into special.
+>
+> special is safe and good and has greatr single target, but with the onslaught change special gets a bit more AOE damage as well - so it's a more rounded package now too, if the player decides to get onslaught.
+>
+> the main gap with Power, is it requires too many things, bleed, more damage, and blood generation. blood rage solves for bleed at L1 if chosen, furious tempest and Flesh Rip both give more damage, and blood generation can be solved by Puncture, or if the player wants they can get more speicla charges or special cooldown too for more blood generation but it's no longer a "requirement", beucase right now if you want to play POWER you need at least 1 special charge or special cooldown or raven's effigy, so it needs a lot more ingredients to start performing, this makes it slightly less reliant on other stuff
+>
+> also blood resreve would be really good with power or just a generally good talent for camrilla across all her builds since her winged form gives a lot of utility and speed and enables big combos etc.
+>
+> I think these tweaks would really up her overall power profile and performance in the mid game without relying on flat universal modifiers
+
+Editorial qualification outside the quote: the implemented Blood Rage reward
+begins after quest completion; its selection at level 1 does not immediately
+apply BLEED. Puncture and Reserve support the stated direction, but are newly
+implemented and untested. Their impact is a design projection, not new build
+ratings. Blood Rage and Life Tap remain mutually exclusive normal starters.
+
+Author, follow-up:
+
+> so with this, can you update the site, and then update the rubric as well, after you're done with the latest package release
+
+> then also tell me the status, of like, what's implemented and untested

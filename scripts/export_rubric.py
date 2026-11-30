@@ -38,7 +38,7 @@ def render(d):
     return f'''{START}
 <section id="design-rubric" class="page" aria-labelledby="rubric-title" hidden>
 <header><p class="eyebrow">Design rubric v{e(d['rubricVersion'])} / {e(d['asOf'])}</p><h1 id="rubric-title">How close is the rework?</h1><p class="lede">{e(d['scenario']['name'])}. Grade the goals, then judge whether the remaining gaps matter enough to keep changing the kit.</p></header>
-<p class="context-boundary"><strong>{e(d['scenario']['status'])}.</strong> This is an assessment of the proposed package, not a new release or a talent tier list.</p>
+<p class="context-boundary"><strong>{e(d['scenario']['status'])}.</strong> Grades assess the prepared candidate; they are projections, not playtest results or talent tiers.</p>
 <div class="rubric-verdict"><h2>Overall {e(v['grade'])} · {e(v['headline'])}</h2><p>{e(v['summary'])}</p><p>{e(v['stop'])}</p></div>
 <details class="context-disclosure"><summary>What this assessment includes</summary>{items(d['scenario']['assumptions'])}</details>
 <div class="rubric-links"><a href="design-rubric.md" download>Download the rubric & assessment</a><a href="rubric-scorecard.md" download>Blank scorecard for the next iteration</a><a href="design-rubric.json" download>Structured rubric data</a></div>

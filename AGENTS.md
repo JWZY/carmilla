@@ -12,7 +12,7 @@ context/0.4.11-handoff.md before answering questions or making changes.
 - Keep version 0.4.11 as the recorded baseline; do not regenerate an old candidate
   from the historical 0.4.3 instructions. Link implementation work to the original
   RavenswatchModManager repository and the pinned revision script.
-- Blood Reserve is vanilla +20/25/30/35% maximum BLOOD. No movement-speed or
+- In the published 0.4.11 baseline, Blood Reserve is vanilla +20/25/30/35% maximum BLOOD. No movement-speed or
   attack-speed bonus remains. Blood Rage’s revised BLEED reward and Seductive
   Provocation’s boss eligibility are player-confirmed. Crimson is approved and
   packaged; final in-game appearance is a separate check.
@@ -36,28 +36,32 @@ context/0.4.11-handoff.md before answering questions or making changes.
 
 ## Latest direction — 29 November 2026
 
-- The author selected removing Cruel Strike's damage bonus from Mass Punishment
-  while retaining the vanilla shortcut. This supersedes additive stacking.
-- Read docs/releases/0.4.12-candidate.md for actual candidate scope and proof.
-  Published gameplay remains 0.4.11; do not call the candidate game-tested.
-- MP combo, attack budget, hit count, effects and native damage selector remain
-  unchanged, as do ordinary Cruel Strike attacks and Seductive Provocation.
-- Boiling Blood from paid Life Tap is prepared as an optional builder addition,
-  outside the focused MP candidate. Blood Reserve's full-BLOOD normal-form reset
-  still needs its capacity-retention rule and controller-specific reset wiring.
-- Keep the author's 5.2 total MP example: 35 × 5.2 × 2.75 = 500.5 before,
-  35 × 5.2 = 182 with the selected fix. The earlier 243.25 additive result is
-  historical. These are illustrative isolated hits, not measured total DPS.
-- Life Tap and Blood Rage are alternative starters. Do not add their proposed
-  benefits together as a normal single-build synergy.
+- Read docs/releases/0.4.12-candidate.md for the current package, source and live checks.
+  Default 0.4.12 includes Puncture 7/10/13/16 BLOOD per kill (replacing explosions),
+  Blood Reserve full-BLOOD normal-form TRAIT reset every 20/17/14/11 seconds
+  (replacing capacity), and the MP-only Cruel damage exception with shortcut intact.
+- Source is 6be57642 on codex/carmilla-0.4.12 in RavenswatchModManager. The ZIP is
+  package-checked (41 focused cases), not live-tested or published as a gameplay
+  release. Published 0.4.11 remains the baseline; do not conflate the two.
+- Reserve can consume its proc while TRAIT is already ready. Do not claim useful-
+  reset-only gating. Update6 Life Tap has a separate unchanged ten-second timer.
+- Boiling Blood from paid Life Tap remains an optional builder flag, excluded
+  from the default ZIP. Seductive Provocation stays as shipped.
+- MP’s own damage, effects, hit budget, combo and shortcut remain unchanged.
+  Preserve the illustrative calculation: 35 × 5.2 × 2.75 = 500.5 before;
+  35 × 5.2 = 182 after. Neither figure is measured total DPS.
+- Blood Rage’s BLEED starts after quest completion; selecting it at level 1 is
+  not immediate access to the reward. Life Tap and Blood Rage are alternative starters.
+- Capture author reasoning in context/conversation-quotes.md. POWER has distinct
+  BLEED, damage and fuel needs. Puncture offers fuel independent of extra SPECIAL
+  charges/cooldown; Reserve offers form access across builds. Boss/pack coverage
+  and low-investment late POWER remain open. Do not add mechanics without a request.
 
-## Reusable rubric — 29 November 2026
+## Reusable rubric — resource revision
 
-- The Design rubric page evaluates hypothetical 0.4.12 + Blood Reserve, not the
-  actual candidate ZIP. Capacity replacement is an assessment assumption only;
-  Boiling Blood's Life Tap addition remains excluded.
-- `docs/design-rubric.json` is the source for stable rubric v1 criteria and this
-  assessment. `python3 scripts/export_rubric.py` renders the page and Markdown;
-  use `--check` to verify they agree. Keep older assessment snapshots when regrading.
-- Grades measure goal attainment, not talent tiers, player skill, tested build
-  strength or a new numerical 10 / 8 / 4 baseline. Overall B is editorial.
+- docs/design-rubric.json is the source; scripts/export_rubric.py renders the page
+  and Markdown. Keep rubric v1’s nine criteria, grade anchors and standards fixed.
+- The current projection is overall B; the previous MP + hypothetical Reserve
+  assessment is saved in docs/design-rubric-before-resource-rework.json and .md.
+- Grades express goal attainment, separate from evidence confidence, talent tiers
+  and the author’s base-game 10 / 8 / 4 build ratings. Do not claim new playtests.

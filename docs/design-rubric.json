@@ -2,22 +2,23 @@
   "rubricVersion": "1.0",
   "asOf": "29 November 2026",
   "scenario": {
-    "name": "0.4.12 + proposed Blood Reserve",
-    "status": "Design projection · Blood Reserve is not in the current ZIP",
+    "name": "0.4.12 resource candidate · Puncture + Blood Reserve + MP exception",
+    "status": "Implemented and package-checked · new gameplay untested",
     "assumptions": [
-      "Includes the revised 0.4.11 changes and 0.4.12’s MP-only exclusion of Cruel Strike’s damage bonus. The vanilla finisher shortcut remains.",
-      "Assumes full BLOOD in normal form refreshes the transformation TRAIT cooldown, at most once every 20/17/14/11 seconds. A proc is spent only when there is a cooldown to remove; Life Tap’s cooldown is separate.",
-      "For this assessment, the reset replaces the maximum-BLOOD bonus. This is an analysis assumption, not a settled implementation decision. Keeping capacity would preserve more fuel and Impalement scaling, but also raise the refill threshold.",
-      "Excludes the optional Life Tap → Boiling Blood addition. Normal one-starter builds cannot combine Life Tap and Blood Rage.",
-      "Grades are expected design outcomes, not new playtest results or updates to the author’s base-game 10 / 8 / 4 build ratings."
+      "Assesses the built 0.4.12 resource candidate, SHA-256 cbc8051d9bf1be56974a3bbde7d3dd2018336ffd1a8e4ea81ac41ff54a4e6c3f. Public gameplay release remains 0.4.11.",
+      "Puncture grants 7/10/13/16 BLOOD per kill, without requiring BLEED, replacing death explosions. Kill attribution, simultaneous kills and actual resource payoff still need in-game checks.",
+      "Blood Reserve replaces maximum-BLOOD capacity with a full-BLOOD, normal-form TRAIT reset every 20/17/14/11 seconds. Its proc can be spent while TRAIT is already ready; the older useful-reset-only assumption was not implemented. Life Tap’s separate timer is unchanged in the data.",
+      "Mass Punishment excludes Cruel Strike’s damage bonus while retaining its vanilla finisher shortcut. Other revised 0.4.11 behavior is inherited.",
+      "Blood Rage’s BLEED reward begins after quest completion, not immediately when the starter is selected at level 1. Life Tap and Blood Rage are alternative starters; the optional Life Tap → Boiling Blood addition is excluded.",
+      "Grades are expected design outcomes, not new playtest results, satisfaction percentages or changes to the author’s base-game 10 / 8 / 4 build ratings. The fixed rubric v1 standards are unchanged."
     ]
   },
   "verdict": {
     "grade": "B",
-    "headline": "A worthwhile stopping point. The POWER goal remains unfinished.",
-    "summary": "This package should feel more coherent, give several neglected picks a purpose, and lower the most excessive late-game interaction. It does not yet establish a dependable reason to use lightly invested POWER late game or lift every weaker midgame draft.",
-    "stop": "If you stop here, I expect you to be satisfied with it as a focused balance and synergy pass. I would not yet call the original rework goals fully achieved. The likely remaining frustration is a Bat Master run reaching late game and still finding too little reason to channel POWER.",
-    "basis": "Overall B is an editorial judgment, not a weighted average or predicted satisfaction percentage. The core outcomes take priority over polish and theme."
+    "headline": "A stronger midgame plan. Test the resource loop before adding more.",
+    "summary": "Puncture now addresses POWER’s fuel requirement directly. Alongside Blood Rage’s completed-quest BLEED, existing damage talents and broader form access, this reduces the ingredients a functional POWER build needs. SPECIAL gains optional area damage from Onslaught, while the MP exception lowers the dominant finish.",
+    "stop": "This is a credible place to stop adding mechanics and playtest. The projected midgame and build-choice scores improve, but the overall completion grade remains B: kill-driven fuel does not yet establish a dependable job for lightly invested POWER late game, and the new resource loop is untested.",
+    "basis": "Overall B remains an editorial judgment under rubric v1’s core-goal cap, not an average. Relative to the previous snapshot, midgame rises C+ → B, build choice B− → B and connections B+ → A−. POWER rises C → C+ but stays the main incomplete core outcome; usability falls B → B− because Reserve can spend an unhelpful reset."
   },
   "scale": [
     {
@@ -62,25 +63,25 @@
       "id": "power",
       "group": "Core outcomes",
       "name": "POWER is useful throughout the run",
-      "grade": "C",
+      "grade": "C+",
       "confidence": "Projection · moderate confidence",
       "aStandard": "POWER has a worthwhile role early, mid and late, including in a Bat Master run with little POWER investment. Its value can be damage, setup or utility; it need not be the best button everywhere.",
-      "assessment": "Blood Rage gives invested POWER a BLEED role. Reserve improves form access, while shared status and death payoffs can help. None establishes a starter-independent late-game job for a lightly invested orb.",
-      "gap": "The resource cost can become easier to pay without the cast becoming worth its time or exposure.",
+      "assessment": "Blood Rage supplies a BLEED enabler after quest completion: channel POWER for its own payoff, or tap POWER to set up SPECIAL. Puncture provides fuel from kills, reducing reliance on extra SPECIAL charges/cooldown or Raven’s Effigy. Furious Tempest and Flesh Rip still supply damage investment.",
+      "gap": "This improves a supported POWER build more clearly than an uninvested late-game cast. Puncture must earn kills before refueling; an isolated boss supplies little fuel. Easier resource costs alone do not make POWER worth its cast time.",
       "test": "At early game, levels 6–9 and level 10+, compare packs and bosses with zero or one POWER-support pick, then a dedicated POWER build. Record why casting POWER beats the next available action, not just its total damage.",
-      "progress": "To reach B, show a repeatable late-game use for low-investment POWER without Blood Rage, while keeping its early strength under control."
+      "progress": "To reach B, establish a repeatable low-investment late-game POWER use without Blood Rage, alongside a functional dedicated build against both packs and bosses."
     },
     {
       "id": "midgame",
       "group": "Core outcomes",
       "name": "Ease the weaker midgame paths",
-      "grade": "C+",
+      "grade": "B",
       "confidence": "Projection · lower confidence",
       "aStandard": "Typical levels 6–9 runs feel functional without the MP finish or a specific ideal talent chain, while the already-safe DEFENSE route does not receive most of the improvement.",
-      "assessment": "Seductive adds useful shared status and stagger, Onslaught adds SPECIAL → DASH damage, and Puncture can improve clearing. Reserve helps when TRAIT cooldown is the actual bottleneck. All are still draft- or encounter-dependent.",
-      "gap": "A weak draft that fills BLOOD slowly may gain almost nothing from Reserve. Death bursts give less help against an isolated boss.",
-      "test": "Compare ordinary SPECIAL and POWER drafts through levels 6–9, including missing their preferred support talent. Track clear time, health spent/lost and forced downtime. Use DEFENSE as a check on who receives the gains.",
-      "progress": "To reach B, show that weaker ordinary drafts improve before level 10, not only when several new interactions align."
+      "assessment": "The package now addresses BLEED access, damage investment and BLOOD fuel as distinct needs. Puncture offers a generation pick independent of SPECIAL investment; Reserve can turn a full bar into earlier Winged Form access. Onslaught rounds out SPECIAL’s area damage and Seductive supplies shared status/stagger.",
+      "gap": "This is a stronger route through levels 6–9, not proof that every draft improves. Low kill rates, missing Puncture, an unfinished Blood Rage quest or an already-ready TRAIT reduce the gain. The strong DEFENSE route also benefits.",
+      "test": "Compare ordinary POWER and SPECIAL drafts at levels 6–9 with and without Puncture, then with Reserve. Record the minimum support needed, kill-driven BLOOD gained, forced refill actions, health paid and clear time; separate packs from bosses.",
+      "progress": "To reach A, show smoother ordinary drafts before level 10 without merely raising the already-safe route or requiring a new mandatory Puncture + Reserve pair."
     },
     {
       "id": "late",
@@ -98,11 +99,11 @@
       "id": "breadth",
       "group": "Core outcomes",
       "name": "Improve talent and build choice",
-      "grade": "B-",
+      "grade": "B",
       "confidence": "Projection · lower confidence",
       "aStandard": "Several starters and ultimate endings are credible, and more talents are useful in ordinary drafts without becoming universal mandatory picks.",
-      "assessment": "Reserve can support several resource loops; Onslaught, Puncture and Seductive have clearer jobs. Blood Rage has a stronger mechanical identity. The MP change makes alternative finishes relatively more attractive.",
-      "gap": "Bat Master’s traversal/scouting/stealing opportunity cost remains. Heartbreak, Mistress of Pain and Boiling Blood remain near vanilla here. Standalone Cruel Strike is preserved rather than strengthened.",
+      "assessment": "Puncture offers a resource option where POWER previously leaned on SPECIAL charges, SPECIAL cooldown or Raven’s Effigy. Reserve can support any route that generates BLOOD and values transformation. Blood Rage and Onslaught give more distinct reasons to choose their paths; the MP exception makes other endings relatively more attractive.",
+      "gap": "Bat Master’s whole-run utility remains a high opportunity cost. Heartbreak, Mistress of Pain and Boiling Blood remain near vanilla. Watch whether Puncture becomes mandatory rather than an alternative.",
       "test": "Record actual offered talent choices, what was taken and what was rejected. Compare whole-run value across starters and endings, including runs without MP; do not count theoretical links as evidence of desirable picks.",
       "progress": "To reach A, show credible alternatives at starter, ordinary-talent and ultimate decisions without replacing the old mandatory package with a new one."
     },
@@ -110,11 +111,11 @@
       "id": "connections",
       "group": "Supporting qualities",
       "name": "Make the kit’s actions feed one another",
-      "grade": "B+",
+      "grade": "A-",
       "confidence": "Projection · moderate confidence",
       "aStandard": "Ordinary actions create useful opportunities for several other abilities, with clear conditions and no compulsory multi-talent chain.",
-      "assessment": "SPECIAL feeds DASH through Onslaught. Blood Rage feeds BLEED payoffs; Puncture gives BLEED a death payoff. Reserve would turn normal-form BLOOD generation into renewed access to Winged Form and its resource economy.",
-      "gap": "The loop works only when its conditions overlap. Full BLOOD is not the same as fast generation, and every extra graph connection is not automatically useful in combat.",
+      "assessment": "Kills feed BLOOD through Puncture; full BLOOD feeds form access through Reserve; form access supports the next ability sequence. Completed Blood Rage lets POWER enable BLEED payoffs for POWER or SPECIAL, and Onslaught lets SPECIAL feed a DASH rush. These are useful shared actions without flat universal damage bonuses.",
+      "gap": "These are alternative, overlapping paths, not one build that owns every ingredient. Kill attribution, actual reset value and self-sustaining loops are untested; Blood Rage and Life Tap cannot normally coexist.",
       "test": "Record what the player does differently because of each connection. Count useful Reserve resets and seconds of waiting removed, plus how often an available proc has no practical value.",
       "progress": "To reach A, establish several useful sequences across real builds rather than relying on one prescribed rotation."
     },
@@ -125,7 +126,7 @@
       "grade": "A",
       "confidence": "Design fit · high confidence",
       "aStandard": "BLEED, health/BLOOD tradeoffs, predatory mobility and transformation explain the rewards. New mechanics feel like parts of Carmilla rather than unrelated generic stats.",
-      "assessment": "The package is strongly aligned: BLOOD earns form access, BLEED creates payoffs, and SPECIAL flows into a rush. Replacing the temporary movement-speed experiment with a resource/form connection is a clearer expression of her identity.",
+      "assessment": "Kills replenishing BLOOD, stored BLOOD earning form access, POWER applying BLEED and SPECIAL flowing into a rush fit Carmilla’s predatory resource economy. No extra currency, general damage multiplier or unrelated speed reward is needed.",
       "gap": "Thematic fit does not establish balance or require every talent to use BLEED.",
       "test": "Explain each mechanic in one sentence through an existing Carmilla action or resource. Check that the rule, tooltip and observed behavior tell the same story.",
       "progress": "Maintain this grade by avoiding extra currencies or unrelated bonuses merely to patch damage gaps."
@@ -134,24 +135,24 @@
       "id": "limits",
       "group": "Supporting qualities",
       "name": "Preserve meaningful costs and weaknesses",
-      "grade": "B+",
+      "grade": "B",
       "confidence": "Projection · lower confidence",
       "aStandard": "Health/BLOOD and exposure remain meaningful, reduced night healing matters, and the kit does not acquire general armor/shields or an effortless self-funding form loop.",
-      "assessment": "The package keeps the existing night-healing limitation and lack of base armor/shields. Reserve requires full BLOOD, normal form and an internal cooldown. Replacing capacity also gives up stored fuel and some available-BLOOD scaling for Impalement.",
-      "gap": "Repeated form access can still make resource pressure much weaker in fast-refill builds and also increases access to Winged Form’s mobility and night crit benefits.",
-      "test": "Measure form uptime, resource spent, health paid and downtime by day/night and rarity. Include fast-refill SPECIAL and the already-safe DEFENSE route, not only POWER.",
+      "assessment": "Health costs, reduced night healing and the lack of base armor/shields remain. Reserve replaces capacity and requires full BLOOD, normal form and an internal cooldown. Puncture rewards kills rather than granting fuel continuously.",
+      "gap": "Kill-driven refueling plus repeated form access could make dense packs nearly self-funding, especially on the already-strong route. Conversely, an isolated boss can retain the resource bottleneck. Both extremes need testing.",
+      "test": "Measure BLOOD gained per kill, overflow, health paid, form uptime and downtime by rarity, day/night and encounter density. Include fast-refill SPECIAL and the leading DEFENSE route, not only POWER.",
       "progress": "To reach A, show that access is smoother while players still make consequential spending and exposure decisions."
     },
     {
       "id": "usability",
       "group": "Supporting qualities",
       "name": "Make intended sequences usable and legible",
-      "grade": "B",
+      "grade": "B-",
       "confidence": "Mixed evidence · lower confidence",
       "aStandard": "Inputs, proc windows and cooldown feedback reliably support the intended actions without accidental interruption, wasted resets or misleading cards.",
-      "assessment": "Life Tap’s animation removal reduces friction; Onslaught has an explicit three-second DASH window and an armed indicator. Keeping the vanilla finisher shortcut preserves a familiar sequence.",
-      "gap": "Seductive remains awkward by the author’s account. Same-orb Life Tap continuity still needs confirmation. Reserve needs clear reset feedback and must not consume its proc on an already-ready TRAIT.",
-      "test": "Check paid/refused Life Tap during the same POWER channel, Onslaught expiry/consumption, Reserve cooldown-ready and already-full cases, and readable proc feedback.",
+      "assessment": "Puncture has a simple, BLEED-independent rule. Life Tap’s animation removal and Onslaught’s three-second DASH window/indicator reduce friction; the vanilla finisher shortcut remains. Reserve has native cooldown feedback wired into its card.",
+      "gap": "Reserve currently starts its internal cooldown even when TRAIT was already ready; the prior useful-reset-only assumption does not hold. Live reset timing/feedback, kill credit and same-orb Life Tap continuity remain unconfirmed. Seductive remains awkward by the author’s account.",
+      "test": "Verify all three new mechanics in game. For Reserve, record useful versus wasted procs, already-full cases and timer progress across form changes; confirm Life Tap’s separate cooldown remains. Test multiple simultaneous kills and own/teammate kill credit for Puncture.",
       "progress": "To reach A, verify the intended sequences and their edge cases in game, with understandable feedback."
     },
     {
@@ -161,47 +162,48 @@
       "grade": "A-",
       "confidence": "Design scope · moderate confidence",
       "aStandard": "Each change addresses an identified problem with understandable rules, minimal special cases and no unnecessary replacement of functioning mechanics.",
-      "assessment": "The MP correction is narrowly scoped; the shortcut stays. Seductive is held steady after a meaningful improvement. Reserve adds one familiar resource threshold and cooldown rather than another currency or damage subsystem.",
-      "gap": "Death bursts and cooldown resets still add timing and attribution rules. A small edit is only successful if it improves its target outcome; unused simplicity is not enough.",
+      "assessment": "The MP correction removes one outlier interaction while preserving its shortcut. Puncture replaces a more complicated death-explosion system with a familiar BLOOD reward. Reserve adds a resource/form connection; Seductive stays put after a meaningful improvement.",
+      "gap": "There are still kill-attribution and cooldown edge cases to resolve. The fewest changes are successful only if they remove the actual bottlenecks; avoid adding more red-talent mechanics before observing this batch.",
       "test": "For every rule, name the problem it solves and the affected play sequence. Reconsider any rule whose added complexity does not produce observable value.",
       "progress": "Maintain this grade by evaluating the current batch before adding compensating mechanics to every remaining red talent."
     }
   ],
   "reserve": {
     "loop": [
-      "ATTACK / SPECIAL build BLOOD",
-      "Full BLOOD in normal form",
-      "Refresh TRAIT if its cooldown blocks entry",
+      "Any ability earns kills → Puncture grants BLOOD",
+      "ATTACK / SPECIAL also build BLOOD",
+      "Full BLOOD in normal form → Reserve attempts TRAIT reset",
       "Winged Form supports the next ability sequence"
     ],
-    "assessment": "Reserve is principally a form-access and kit-connection talent. It gives ordinary resource generation a second purpose and can support POWER, SPECIAL, DEFENSE and Impalement routes. It does not increase generation or directly improve POWER’s late-game damage.",
-    "condition": "A useful proc requires full BLOOD, normal form, an available internal cooldown and remaining transformation cooldown. The 20/17/14/11-second limit is a maximum proc frequency, not guaranteed form uptime.",
-    "example": "Illustration: if BLOOD becomes full with 8 seconds still left on TRAIT and Reserve is ready, it removes 8 seconds of waiting. If TRAIT is already ready when BLOOD fills, it removes none. These are example inputs, not measured timings.",
-    "risk": "Fast-refill SPECIAL may benefit more than a weak POWER draft; DEFENSE and the leading late-game package can benefit too. Judge gap-closing separately from the total amount of power added.",
-    "without": "Without Reserve, the MP fix and 0.4.11 improvements still stand. Adding Reserve most directly improves form access and resource connections; it does not justify raising the POWER grade above C on its own."
+    "assessment": "Puncture and Reserve solve different problems: generation and access. Puncture can fund POWER through kills without extra SPECIAL investment; Reserve can turn that fuel into transformation access. Both also help SPECIAL and DEFENSE, so measure which route benefits most.",
+    "condition": "Reserve checks full BLOOD, normal form and its own ready internal cooldown. It does not check whether TRAIT has remaining cooldown, so a full bar can spend the proc without saving time. The 20/17/14/11-second limit is maximum frequency, not guaranteed uptime.",
+    "example": "Illustration: full BLOOD with 8 seconds left on TRAIT can save 8 seconds. Full BLOOD with TRAIT already ready saves none and still starts Reserve’s cooldown. At Common Puncture, three credited kills grant 21 BLOOD before the normal capacity cap; these are arithmetic examples, not measured game results.",
+    "risk": "Kills can arrive too late to help a struggling channel, while strong pack clear can snowball. Reserve can also reward fast-refill SPECIAL or the already-safe DEFENSE route more than an incomplete POWER draft.",
+    "without": "Puncture still supplies fuel without Reserve; Reserve still works with ordinary ATTACK/SPECIAL generation without Puncture. Neither needs Blood Rage to function. The package should offer substitutes for missing support rather than demand that every new talent be selected."
   },
   "stages": [
     {
       "stage": "Early game",
-      "expected": "Keep the existing strong foundation. Support talents can add options as acquired.",
-      "watch": "Avoid escalating an early game already helped by Bat Master and Blood Orb."
+      "expected": "Keep the existing strong foundation. Blood Rage offers a BLEED path once its quest is completed; later talent picks add resource options.",
+      "watch": "Do not describe the BLEED reward as immediate at level 1 or let kill refueling unnecessarily escalate an already-strong opening."
     },
     {
       "stage": "Levels 6–9",
-      "expected": "More opportunities to assemble useful support and resource loops.",
-      "watch": "The improvement is conditional; slow refill and incomplete drafts can retain the slump."
+      "expected": "Puncture can replace some SPECIAL-based refill investment; Reserve can shorten waits for form. SPECIAL gains optional area damage from Onslaught.",
+      "watch": "Separate typical pack clearing from weak drafts and isolated bosses. Count required support picks and wasted Reserve procs."
     },
     {
       "stage": "Level 10+",
-      "expected": "A smaller MP peak, broader form access and a less costly Winged Form Impalement.",
-      "watch": "Late POWER can remain optional for the wrong reason: too little payoff, rather than a healthy build choice."
+      "expected": "Lower the MP multiplication peak while preserving the shortcut; retain Winged Form Impalement’s cost improvement and shared fuel/access options.",
+      "watch": "Low-investment POWER still needs a worthwhile role. Removing one multiplier does not prove the mobile MP finisher has stopped dominating."
     }
   ],
   "nextEvidence": [
-    "Run the same late-game encounter with Bat Master and minimal POWER investment. Record whether casting POWER has a worthwhile job. This is the highest-priority unresolved design goal.",
-    "Compare weaker level-6–9 drafts with and without Reserve. Record useful resets and time actually saved, alongside health cost and clear speed.",
-    "Compare MP shortcut runs and alternative endings at equal stats. Confirm that the old outlier is contained without making its finish unsatisfying.",
-    "For each run, record version/package, starter, talents and rarities, level, form/day-night, difficulty, items/stats, solo/team context, encounter, observed benefit and remaining failure. Keep the same rubric for the next iteration."
+    "Test Puncture and Reserve behavior first: each rarity, multiple kills, own versus teammate credit, normal/winged form, internal cooldown, already-ready TRAIT and Life Tap timer isolation.",
+    "At levels 6–9, compare POWER with one generation solution: Puncture versus a SPECIAL charge/cooldown option, then add Reserve separately. Include incomplete drafts, packs and isolated bosses; count forced refill actions and health costs.",
+    "With Bat Master and little POWER investment, repeat a late encounter and record whether POWER earns its cast time. Compare with completed Blood Rage setup; do not confuse dedicated-build improvement with the low-investment goal.",
+    "Compare MP with and without Cruel at equal stats and verify the shortcut remains. Compare other endings for clear time, safety and satisfaction, not only isolated damage.",
+    "Record package hash, starter, talents/rarities, level, day/night, difficulty, items/stats, solo/team context, encounter and observed result. Reuse these nine criteria; no new mechanics are needed to begin this evaluation."
   ],
   "sources": [
     {
@@ -219,6 +221,10 @@
     {
       "label": "Earlier assessment and superseded additive proposal",
       "href": "power-curve-assessment.md"
+    },
+    {
+      "label": "Earlier rubric snapshot · before the resource rework",
+      "href": "design-rubric-before-resource-rework.md"
     }
   ]
 }

@@ -1,80 +1,58 @@
 # Open questions and the next working session
 
-## 29 November: Mass Punishment candidate implemented
+Current candidate: **0.4.12 resource rework**, implemented and package-checked,
+not game-tested. [Scope, hash and source](../docs/releases/0.4.12-candidate.md).
+Published baseline: revised 0.4.11. Blood Rage’s quest/BLEED and Seductive
+Provocation’s boss status application are already author-confirmed.
 
-The author selected removal of **Cruel Strike’s damage bonus from Mass Punishment
-only**, retaining the vanilla combo-finisher shortcut and standalone Cruel Strike
-bonus. This replaces the earlier additive-stacking proposal. See the
-[0.4.12 candidate](../docs/releases/0.4.12-candidate.md) for scope, package checks and live-test cases.
-Published gameplay remains **0.4.11**; the candidate is not yet game-tested.
+## New gameplay to verify
 
-Blood Reserve’s full-BLOOD normal-form TRAIT reset (20/17/14/11 seconds) remains
-pending the capacity-retention rule and precise reset wiring. Boiling Blood’s
-paid-Life-Tap trigger is prepared as a separately tested builder option; it is
-not in the focused MP candidate. Seductive Provocation stays as shipped.
-Earlier statements that nothing was selected or that additivity was selected
-are historical.
+1. **Puncture:** Each rarity grants 7/10/13/16 BLOOD per own kill without BLEED.
+   Check single/multiple same-frame deaths, POWER orb and explosion kills,
+   BLEED and summon credit, cap/overflow, unowned behavior and teammate kills.
+   The old death explosions should be gone. Isolated bosses should not be
+   treated as a dependable fuel source.
+2. **Blood Reserve:** Full versus below-full BLOOD, normal versus Winged Form,
+   20/17/14/11-second intervals, remaining full through cooldown expiry and form
+   changes, talent/rarity changes, clear cooldown feedback. Maximum BLOOD returns
+   to base 100 before other effects. Confirm TRAIT resets and Life Tap’s separate
+   timer does not. Record useful versus wasted resets: currently the proc is spent
+   even if TRAIT was already ready. A reliable remaining-cooldown condition is not
+   mapped in the available source; do not invent one or promise it exists.
+3. **Mass Punishment:** Equal-stat MP with/without Cruel should share per-hit MP
+   damage; ordinary Cruel retains its bonus. DASH/DEFENSE should still shortcut
+   to the finisher with native hit budget, area and effects.
 
+## Inherited open checks
 
-Current baseline: revised 0.4.11. These are the unresolved items, not a request
-to retest already-confirmed Blood Rage or Seductive Provocation behavior.
+- **Life Tap during POWER:** verify fresh input pays once and preserves the same
+  orb/channel. Also test refused input and ordinary TRAIT transformation. Animation
+  removal is already confirmed; channel continuity is a separate question.
+- **Onslaught:** check Crimson against scenery and no armed indicator on ATTACK.
+  Rush, Winged Form, rarity ratios and DASH indicator were author-confirmed.
+- **Impalement:** compare blood spending and damage scaling in both forms.
+- Optional fast-level helper and multiplayer remain unvalidated. Both testing
+  config options stay off by default; short-quest progression is confirmed.
 
-## Remaining release checks
+## Design evidence to collect
 
-1. **Life Tap during POWER:** in Winged Form, spend BLOOD, wait for cooldown,
-   hold POWER, then freshly press TRAIT. Verify one health payment, BLOOD recovery,
-   and continued movement/damage from the **same orb**. Hold TRAIT past cooldown
-   to check that it does not repeat. Check ordinary activation outside POWER,
-   cooldown refusal and insufficient-health refusal. Preserve ordinary TRAIT
-   transformation behavior.
-2. **Revised palette/capacity:** inspect native Crimson readability against real
-   scenery; confirm Blood Reserve capacity is 120/125/130/135 from base 100 and
-   supplies no movement-speed modifier. These are package-checked changes with
-   no separate playtest of the revised archive.
-3. **Onslaught UI:** confirm ATTACK no longer shows an armed Onslaught indicator.
-   Existing DASH indication, trigger and rarity ratios are already confirmed.
-4. **Puncture coverage:** check each Carmilla BLEED source, rarity damage and the
-   current-rarity card. Keep the confirmed fire visual. Exact past crash cause
-   remains unknown; no inference should be presented as a proven diagnosis.
-5. **Impalement:** compare BLOOD before/after and damage in both forms. Winged Form
-   should preserve available BLOOD while retaining its scaling; normal form spends it.
-6. **Optional helper:** verify fast-level startup. Both config options default off;
-   short-quest progression/reward is already confirmed.
+Use the [rubric scorecard](../docs/rubric-scorecard.md): package hash, difficulty,
+level, starter, ultimate, talents/rarities, items/stats, day/night, solo/team and
+encounter. Compare ordinary level-6–9 POWER drafts with Puncture versus SPECIAL
+refill investment. Add Reserve separately to avoid assuming every new pick is
+required. Compare weak packs, dense packs and isolated bosses; record health
+paid, forced refills, form uptime, wasted resets, clear time and safety.
 
-Multiplayer remains unvalidated and is outside the current private-game handoff.
-For a useful regression record, capture form, rarity, config options, input
-sequence, observable result and the RSMM log from that run. Avoid conflating an
-older log with a test of 0.4.11's new Life Tap route.
+Check Bat Master + low-investment POWER late game separately from a completed
+Blood Rage build. Strong dedicated POWER does not establish starter-independent
+utility. Watch whether the leading DEFENSE route gains more than weaker paths.
+The [current B projection](../docs/design-rubric.md) is a stopping point for more
+mechanic additions, not a claim that all goals have been proven.
 
-## Before choosing the next rework
+## Alternatives and missing context
 
-- Measure Cruel Strike alone, Mass Punishment alone and their combination at
-  equal stats and elapsed time. Separate final-hit damage, multiplier effects,
-  shortcut frequency, 360-degree area and DASH mobility. The quoted arithmetic
-  is not sufficient to establish the engine formula.
-- Compare full ATTACK combos with DASH → finisher loops. A focused correction
-  should avoid making ordinary Cruel Strike weaker just to fix the combination.
-- Reassess any shared sustain/status/resource buff against the author's
-  DEFENSE + ULTIMATE 10, SPECIAL 8, POWER 4 baseline. The leading route may benefit
-  from the same buff more than the weaker route.
-- Evaluate starter opportunity cost against Bat Master's traversal/scouting/
-  stealing utility, not only single-target damage. Modded Blood Rage working
-  correctly does not by itself establish that it beats that opportunity cost.
-- Ask whether a POWER improvement helps an uninvested late-game cast, a dedicated
-  build, or both. The user's goal explicitly includes the uninvested case.
-- Keep health/BLOOD costs, night healing reduction and absence of base armor/
-  shields meaningful. Do not solve the gap with an unrestricted self-funding loop.
-
-## Missing source information
-
-The original build video URLs, titles, dates and exact patches were not supplied.
-No complete updated ten-slot SPECIAL or POWER loadout was specified; preserve the
-pictured lists and the author's stated substitutions separately. Community
-message times were supplied without calendar dates. No creator identity is inferred
-from a face visible in a screenshot.
-
-## Not selected
-
-Blood Reserve remains vanilla in the focused MP candidate. The sixteen community
-ideas and earlier four recommendations remain alternatives unless covered by a
-later explicit author decision. Publishing the site alone did not approve them.
+Boiling Blood’s paid-Life-Tap trigger is prepared as an optional builder flag,
+excluded from this ZIP. Other community ideas stay alternatives unless explicitly
+selected. No original build-video URLs, dates or exact patches were supplied;
+keep pictured builds separate from the author’s preferred substitutions. Do not
+infer identities from screenshots or present quoted damage arithmetic as measured DPS.

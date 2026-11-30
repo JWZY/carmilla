@@ -1,19 +1,27 @@
 # Decisions and evolution
 
-## 29 November: Mass Punishment candidate implemented
+## 29 November: resource candidate implemented
 
-The author selected removal of **Cruel Strike’s damage bonus from Mass Punishment
-only**, retaining the vanilla combo-finisher shortcut and standalone Cruel Strike
-bonus. This replaces the earlier additive-stacking proposal. See the
-[0.4.12 candidate](../docs/releases/0.4.12-candidate.md) for scope, package checks and live-test cases.
-Published gameplay remains **0.4.11**; the candidate is not yet game-tested.
+The latest [0.4.12 candidate](../docs/releases/0.4.12-candidate.md) adds **Puncture: 7/10/13/16 BLOOD per kill**
+and **Blood Reserve: full BLOOD in normal form refreshes TRAIT every
+20/17/14/11 seconds**, alongside the MP-only exclusion of Cruel Strike’s damage
+bonus. The vanilla finisher shortcut remains. Puncture replaces death explosions;
+Reserve replaces capacity. **Implemented and package-checked, not game-tested.**
 
-Blood Reserve’s full-BLOOD normal-form TRAIT reset (20/17/14/11 seconds) remains
-pending the capacity-retention rule and precise reset wiring. Boiling Blood’s
-paid-Life-Tap trigger is prepared as a separately tested builder option; it is
-not in the focused MP candidate. Seductive Provocation stays as shipped.
-Earlier statements that nothing was selected or that additivity was selected
-are historical.
+The ZIP is `carmilla-rework-0.4.12.zip`, SHA-256
+`cbc8051d9bf1be56974a3bbde7d3dd2018336ffd1a8e4ea81ac41ff54a4e6c3f`.
+Source commit: [6be57642](https://github.com/JWZY/RavenswatchModManager/commit/6be57642).
+All 41 focused checks passed; lint has 0 errors and 1 inherited material warning.
+Public gameplay remains **0.4.11**. Boiling Blood’s paid-Life-Tap trigger is an
+optional builder flag, excluded from this package. Seductive stays as shipped.
+
+Reserve currently spends its proc even if TRAIT is already ready. Life Tap’s
+separate cooldown timer is unchanged in the data; actual reset behavior still
+needs a live test. The [updated rubric](../docs/design-rubric.md) stays **B overall** and preserves
+the previous snapshot: stronger midgame/fuel reasoning, with low-investment late
+POWER and live resource-loop validation still outstanding.
+
+
 
 
 This is an ordered account of the working conversation, not a dated changelog for
@@ -71,8 +79,8 @@ bridge and a capped Mistress of Pain BLOOD return. They are not approved changes
 Broad status, sustain or resource buffs must be checked for disproportionate
 benefit to the already dominant DEFENSE + ULTIMATE route.
 
-Blood Reserve stays vanilla for now. Onslaught and Puncture already have major
-reworks; evaluation of their current role takes priority over another mechanic.
+The published 0.4.11 baseline kept Blood Reserve vanilla. The later resource
+candidate supersedes that choice for 0.4.12 and replaces Puncture’s death explosions.
 The selected MP exception is documented above. Community numbers remain illustrative,
 not a validated full-build damage formula.
 
@@ -85,3 +93,19 @@ theme, the late spike, midgame weakness and the fewest-changes principle. The
 qualities and records an overall B design projection. No gameplay was changed.
 The reset replacing capacity is an explicit modeling assumption, not an answer
 to the still-open implementation question. A blank scorecard is downloadable.
+
+## 29 November: resource implementation and author rationale
+
+The author explicitly selected Puncture BLOOD per kill and the full-BLOOD
+normal-form Reserve reset, then explained the design as fewer required POWER
+ingredients: completed Blood Rage supplies BLEED; Furious Tempest/Flesh Rip
+supply damage; Puncture offers fuel instead of compulsory SPECIAL investment.
+Reserve supports form access across builds; Onslaught rounds out SPECIAL’s area
+coverage. [Original wording](conversation-quotes.md) is preserved separately.
+
+Both are in the new default 0.4.12 candidate, with Reserve replacing capacity.
+The MP-only candidate and previous rubric snapshot remain preserved. The new
+rubric keeps its standards, raises midgame to B and connections to A−, and holds
+overall B because low-investment late POWER remains C+ and gameplay is untested.
+Reserve can waste its proc on ready TRAIT; the earlier contrary assumption was
+not implemented. Do not present that as an explicit author preference.

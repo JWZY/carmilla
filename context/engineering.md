@@ -119,20 +119,35 @@ relative for `/carmilla/`. Fonts/icons are bundled locally. The public site has
 no account system; tier assignments are browser-local under
 `carmilla-tier-list-v1`. Origin changes separate localhost and public rankings.
 
-## Next-release candidate: MP damage exception
+## Next-release candidate: resources + MP exception
 
-The latest implementation is [0.4.12 candidate](../docs/releases/0.4.12-candidate.md),
-source commit `d1479b54`, branch `codex/carmilla-0.4.12` in the SDK repository.
-Use `revise_0412.py` against the **revised** 0.4.11 ZIP; default output includes
-only the selected MP exception and its tooltips. Additive stacking is superseded.
-Only Cruel Strike's owned damage-debuff condition on `Ultimate 2 Ability Damage`
-changes. It reads `Cruel Strike Bonus Outside Mass Punishment` through the native
-tester boolean accessor; the predicate is Cruel armed AND MP active-combo-zone
-event OFF. The existing MP damage selector uses the same event. Do not edit the
-combo-start selector or clone the shared damage component just for this exception.
+[0.4.12 candidate](../docs/releases/0.4.12-candidate.md), source **6be57642** on
+`codex/carmilla-0.4.12`. `revise_0412.py` and `resource_rework.py` patch the pinned
+revised 0.4.11 archive. The earlier sections describe the 0.4.11 baseline.
 
-The optional `--boiling` authoring path adds an owned, one-frame gate into the
-existing regeneration proc from successful Life Tap payment, both base and Update6.
-It is separately package-tested but is not in the default MP candidate. Blood
-Reserve remains vanilla; its capacity decision and targeted cooldown reset are
-still open. No SDK, loader, save or installed game files were changed.
+Puncture owns a self-only `ENEMY_KILLED` listener. Its event enables a routing
+state, invokes native `Event Blood Gain`, then explicitly clears routing. A new
+first selector branch supplies 7/10/13/16; native storage, cap and UI remain.
+Four hero and two orb damage debuffs no longer apply the death-explosion marker.
+Their BLEED entries remain unchanged. The old generic Ignite damage override
+is detached. No nearby-death reward or BLEED filter was added.
+
+Reserve’s controller owns a new full-BLOOD/normal-form tester instead of the old
+capacity state. It starts a persistent 20/17/14/11-second cooldown and sends
+`CLEAR_TRAIT_CD` to self with true payload. UI references the cooldown duration
+and timer elapsed accessor. The timer continues through form changes and cleans
+up on ownership loss. Update6 Life Tap’s slot cooldown is disabled and its own
+ten-second timer remains unchanged. No remaining-TRAIT-cooldown predicate is
+available here: already-ready TRAIT can consume Reserve’s proc.
+
+MP’s modifier predicate remains Cruel armed AND MP’s active-combo event OFF.
+The combo-start selector, native MP damage curve, hit budget and effects remain.
+The optional `--boiling` paid-Life-Tap gate is excluded from the default package.
+
+41 focused regression cases pass, including serialized predicates, all rarity
+curves, exact object/member allowlists, routing teardown, unchanged native gain
+subtrees, removed explosion conditions, Life Tap controller isolation, round-trip,
+entity checks, tooltip coverage, reproducibility and output/input protection.
+Lint: 0 errors, 1 inherited private-material warning. No SDK/loader/save/game
+installation changes. Tests do not execute engine event scheduling or prove
+kill attribution. Those belong in the [live checklist](open-questions.md).

@@ -2,16 +2,18 @@
 
 Captured 28 November; updated **29 November 2026, America/Toronto**.
 
-Start with the [0.4.12 MP candidate](../docs/releases/0.4.12-candidate.md)
-for the latest implementation decision. The earlier additive assessment is historical. The published release remains 0.4.11.
+Start with the [0.4.12 resource candidate](../docs/releases/0.4.12-candidate.md)
+for what is implemented and untested. The published gameplay release remains 0.4.11.
 
 ## Reusable design evaluation
 
-The [design rubric v1](../docs/design-rubric.md) assesses **0.4.12 plus hypothetical
-Blood Reserve** at overall B. It is a design projection, not another package
-release or a new playtest result. [Blank scorecard](../docs/rubric-scorecard.md).
-The live workbench exposes it as the Design rubric page. Keep its nine criteria
-fixed when comparing future iterations.
+The [rubric v1](../docs/design-rubric.md) now assesses the actual 0.4.12 resource
+candidate at **B overall**, using the author’s latest explanation of BLEED,
+damage and fuel as separate POWER requirements. Midgame rises C+ → B and kit
+connections B+ → A−. These are projections; the new gameplay is untested.
+[Previous assessment](../docs/design-rubric-before-resource-rework.md) and
+[blank scorecard](../docs/rubric-scorecard.md). The nine criteria and grade
+standards are unchanged. Read [open questions](open-questions.md) for live tests.
 
 ## Reading order
 
@@ -50,7 +52,7 @@ fixed when comparing future iterations.
 5. Earlier proposals and historical package notes explain how the work evolved.
    They do not override a later reversion or confirmation.
 
-The current ZIP SHA-256 is
+The published 0.4.11 ZIP SHA-256 is
 `386d67fc8df436c3446f1a12bb5f4ead72c77308e6d1645c2f8c461f5caf7b1e`.
 The original 0.4.11 ZIP used for the revision has SHA-256
 `9ac177ea80654192afe4eee048885a78a2eac8a223dc04b7f06765297e666c7e`.

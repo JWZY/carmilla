@@ -1,0 +1,90 @@
+{
+  "version": "0.4.12",
+  "sourceSha256": "386d67fc8df436c3446f1a12bb5f4ead72c77308e6d1645c2f8c461f5caf7b1e",
+  "zipSha256": "705008f1901c3ba26efb23ac6f3a61c1c27aaae5f66424fd68caef046754e957",
+  "lint": {
+    "errors": 0,
+    "warnings": 1
+  },
+  "changedMembers": [
+    "carmilla-rework/PATCH-NOTES.md",
+    "carmilla-rework/assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla.entity.ot.EntitySettingsResource.gen",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangDE",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangEN",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangES",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangFR",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangIT",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangJA",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangKO",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangPL",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangPT-BR",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangRAW",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangRU",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangZH-S",
+    "carmilla-rework/assets/Text/Hero_Carmilla_Common~GAM.xls.LocalText.gen.LangZH-T",
+    "carmilla-rework/manifest.toml",
+    "carmilla-rework/validation.json"
+  ],
+  "unchangedMembers": [
+    "carmilla-rework/assets/EntitySettings/GameUis/Common_Ui/Life_Bar_Hero_Carmilla.entity.ot.EntitySettingsResource.gen",
+    "carmilla-rework/assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla_Power_Orb.entity.ot.EntitySettingsResource.gen",
+    "carmilla-rework/assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen",
+    "carmilla-rework/assets/FX/Materials/UIFX_Carmilla_Onslaught_Glow.mat.ot.Material.gen",
+    "carmilla-rework/config_schema.toml",
+    "carmilla-rework/init.lua"
+  ],
+  "checks": {
+    "version": "0.4.12",
+    "razor_claws_matches_base": true,
+    "restored_language_banks": 13,
+    "live_playtest": false,
+    "blood_rage_quest_card_fields": 4,
+    "puncture_active_rarity": true,
+    "onslaught_hud_graph_checked": true,
+    "standalone_test_helper_required": false,
+    "static_blood_rage_target": true,
+    "puncture_stock_death_fx": true,
+    "onslaught_private_material": true,
+    "life_tap_input_graph_checked": true,
+    "revision": "2026-11-29-mp-cruel-exclusion",
+    "source_zip_sha256": "386d67fc8df436c3446f1a12bb5f4ead72c77308e6d1645c2f8c461f5caf7b1e",
+    "blood_rage_player_confirmed": true,
+    "blood_rage_confirmation_date": "2026-11-28",
+    "blood_reserve_native_graph_restored": true,
+    "blood_reserve_capacity_percent": [
+      20,
+      25,
+      30,
+      35
+    ],
+    "blood_reserve_speed_branch_disabled": true,
+    "onslaught_palette": {
+      "base": "#B00924",
+      "highlight": "#E32636",
+      "low": "#650719"
+    },
+    "onslaught_material_and_icon_recolored": true,
+    "revision_live_playtest": false,
+    "blood_rage_gameplay_unchanged": true,
+    "mass_punishment_cruel_damage_excluded": true,
+    "mass_punishment_vanilla_shortcut_unchanged": true,
+    "cruel_strike_standalone_bonus_unchanged": true,
+    "boiling_blood_paid_life_tap_added": false,
+    "blood_reserve_unchanged_from_0411": true,
+    "seductive_provocation_unchanged": true,
+    "changed_existing_objects": {
+      "carmilla-rework/assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla.entity.ot.EntitySettingsResource.gen": [
+        1378
+      ],
+      "carmilla-rework/assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen": []
+    },
+    "entity_check": {
+      "carmilla-rework/assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla.entity.ot.EntitySettingsResource.gen": [],
+      "carmilla-rework/assets/EntitySettings/Heroes/Hero_Carmilla/Hero_Carmilla_Update6.entity.ot.EntitySettingsResource.gen": []
+    },
+    "changed_tooltip_entries": [
+      38,
+      78
+    ]
+  }
+}
