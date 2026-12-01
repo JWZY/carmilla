@@ -997,6 +997,45 @@
     },
     "browser": "Fresh visual check deferred: user actively changed Chrome during preview attempt. Previous desktop/mobile validation remains historical; no new visual pass claimed.",
     "scope": "Boiling regeneration replenishment only; Life Tap trigger removed and BLEED deferred. Separate Life Tap POWER repair retained.",
-    "modRelease": "Local candidate only; public prerelease unchanged"
+    "modRelease": "Local candidate only; public prerelease unchanged",
+    "publication": {
+      "commit": "351fabe53b26cd1fd7421cdd0746ae2a45b2cbbd",
+      "pagesStatus": "built",
+      "url": "https://javanwang.com/carmilla/",
+      "assets": [
+        {
+          "path": "index.html",
+          "sha256": "e04348d630f7b9ba06935e1f97ad4d8bee5dd79d4acb24e9b8c4981888089832"
+        },
+        {
+          "path": "design-rubric.json",
+          "sha256": "baf799cf0b3a7d971819605d9d6dfec221243afa3b15d01ae42aec8299484bef"
+        },
+        {
+          "path": "design-rubric.md",
+          "sha256": "3ee9fd8d892a8172cc34007d180852d5b028e497d5b1b2c3af31bf5b8ecbb72a"
+        },
+        {
+          "path": "rework-context.json",
+          "sha256": "056ba91be46b531cd7695a6f1ff70508eb476af4f2b6c2e122396f790d78458b"
+        },
+        {
+          "path": "releases/0.4.12-candidate.md",
+          "sha256": "6e06928a720a1c19b53fc26051ce6141213bdd9390f348c9a07a99ff52090568"
+        },
+        {
+          "path": "releases/0.4.12-candidate-checks.json",
+          "sha256": "d44eebf904f745aad48adf30e1ce89fec1d13c8904816eed3c102d15640b4018"
+        },
+        {
+          "path": "releases/0.4.12-in-game-descriptions.md",
+          "sha256": "2d67c31c1473a5e1a09e6e9b2effe0554461e71b742e45e48f2296ba6ebd2de8"
+        },
+        {
+          "path": "releases/0.4.12-changes-from-base-game.md",
+          "sha256": "a081da844dc9b51074b04dc5a5472b383ca5e99e57b4dc4d1daa91bc1a7fbcc1"
+        }
+      ]
+    }
   }
 }
