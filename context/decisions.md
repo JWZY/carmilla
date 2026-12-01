@@ -1,4 +1,4 @@
-> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling regeneration replenishment and a new Life Tap POWER guard are implemented but untested. Boiling’s 20% BLEED remains unfinished. Puncture and Reserve still need live tests. Older dated entries below are history.
+> **Latest direction, 1 December:** See [current-0.4.12.md](current-0.4.12.md). Boiling changes only regeneration replenishment: no Life Tap trigger, and BLEED is deferred outside this release. Reserve is +20/30/40/50% capacity and generation; the TRAIT reset is retired. Life Tap POWER, Puncture, Reserve and regeneration need live tests. Older dated entries below are history.
 
 # Decisions and evolution
 
@@ -157,3 +157,10 @@ health sacrifice. Paid Life Tap now triggers Boiling by default. The 20% BLEED
 effect remains unfinished pending hit exclusions and coverage; it is not in
 the tooltip. No playtest or rubric grade change is claimed. The candidate is
 local only; older candidates and the public prerelease are preserved.
+
+## 1 December — Boiling Blood limited to regeneration refresh
+
+The author removed the Life Tap trigger as out of scope and deferred the BLEED
+secondary effect. The builder no longer contains the trigger or optional flag.
+The new local 0.4.12 candidate keeps expiry replenishment and the separate
+Life Tap POWER guard. No rubric grades or playtest confirmations change.

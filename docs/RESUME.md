@@ -1,4 +1,4 @@
-> **Historical working notes.** For the latest native-hook candidate and unfinished BLEED work, see [current 0.4.12 status](releases/0.4.12-candidate.md).
+> **Historical working notes.** For the latest candidate and current scope, see [current 0.4.12 status](releases/0.4.12-candidate.md).
 
 > Historical workbench handoff. The UI was consolidated on 30 November 2026;
 > start with [the current site guide](README.md) and the repository context.

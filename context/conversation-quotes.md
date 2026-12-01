@@ -367,3 +367,12 @@ The author supplied Ravenswatch-mb for read-only investigation. It is a partial
 corpus; original game files and saves were not modified. Current findings and
 remaining work are recorded in current-0.4.12.md and the implementation
 NATIVE_HOOK_EVIDENCE.md handoff.
+
+## 1 December — Boiling Blood scope correction
+
+> Don't make life tap trigger boiling blood- that's out of scope. can you remove the boiing blood bleed portion for now?
+
+Current interpretation: retain regeneration replenishment during continued
+health sacrifice. Remove the paid-Life-Tap hook entirely, and defer the BLEED
+secondary effect. That effect was never packaged; it is now removed from active
+release requirements and recommendations. Earlier quotes remain historical.

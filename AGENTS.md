@@ -35,7 +35,7 @@ context/0.4.11-handoff.md before answering questions or making changes.
   browser checks on desktop and mobile for page or deployment changes.
 - No new gameplay rework has been approved by the site-publication request.
 
-## Latest direction — 30 November 2026
+## Latest direction — 1 December 2026
 
 - Start with context/current-0.4.12.md and docs/releases/0.4.12-candidate.md.
 - Blood Reserve: native capacity restored, +20/30/40/50% maximum BLOOD and matching
@@ -47,12 +47,11 @@ context/0.4.11-handoff.md before answering questions or making changes.
 - Puncture's earlier zero-BLOOD failure has an integer-selector/event-routing repair
   needing a live retest. Life Tap now has a POWER-specific interruption guard
   based on Kintaro; it needs live validation. Other actions remain open.
-- Boiling: refresh regen and apply 20% total direct-hit BLEED over five seconds
-  while ANY active REGENERATION is present and the talent is owned. Approved,
-  regeneration replenishment after expiry and paid-Life-Tap trigger are implemented,
-  untested. The 20% BLEED effect is unfinished: native status is mapped, but
-  self/status/prop exclusions and complete hit coverage still need verification.
-- The new native-hooks candidate is local only. The public prerelease is the earlier
+- Boiling now changes only regeneration replenishment after expiry during
+  continued qualifying health sacrifice. Life Tap must NOT trigger Boiling Blood;
+  the hook and optional builder flag are removed. Its 20% BLEED proposal is
+  deferred, not unfinished release work. Do not resume it without a new request.
+- The new regeneration-only candidate is local only. The public prerelease is the earlier
   finisher build. Do not confuse package checks with playtests or either archive.
 - Keep source quotes and historical package hashes; later decisions win.
 

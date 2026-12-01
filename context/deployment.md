@@ -133,3 +133,13 @@ rubric exports pass; grades remain unchanged. Browser storage was not changed.
 Pages built successfully from `6e41391`; all seven checked live documents,
 including the page, rubric, candidate notes, checks and tooltips, match local
 bytes exactly. Hashes are saved in deployment-checks.json.
+
+## 1 December — Boiling scope correction
+
+Removed Life Tap → Boiling Blood and deferred Boiling BLEED. Current page,
+rubric recommendations, descriptions and handoffs now retain regeneration
+replenishment only. Version stays 0.4.12; the new test ZIP is local only.
+
+Static site and rubric checks pass. A new visual check was deferred because
+the user was actively changing Chrome during the preview attempt; no new
+desktop/mobile check is claimed. The layout is unchanged.

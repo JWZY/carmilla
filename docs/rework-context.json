@@ -1,5 +1,5 @@
 {
-  "asOf": "30 November 2026 · native-hook repairs",
+  "asOf": "1 December 2026 · Boiling regeneration refresh only",
   "release": {
     "version": "0.4.11",
     "title": "Carmilla Rework 0.4.11",
@@ -294,14 +294,14 @@
         {
           "id": "boiling-refresh",
           "title": "Refresh Boiling Blood’s regeneration",
-          "detail": "Regeneration replenishes after expiry during continued qualifying health sacrifice; paid Life Tap also triggers it. Implemented, untested. The 20% total direct-hit BLEED over five seconds during ANY active REGENERATION remains unfinished.",
-          "status": "Partial implementation · live tests pending",
+          "detail": "Replenishes REGENERATION after expiry during continued qualifying health sacrifice. Life Tap does not trigger it. Implemented, untested; the BLEED secondary effect is deferred and outside this release.",
+          "status": "Implemented · live tests pending",
           "source": "Community ideas supplied by the author",
           "goals": [
             "Smooth the power curve",
             "Respect her limitations"
           ],
-          "note": "Any active REGENERATION was explicitly selected. Its native state is mapped; the BLEED hook still needs verified self/status/prop exclusions and complete direct-hit coverage."
+          "note": "1 December scope correction: no Life Tap trigger. The BLEED secondary effect is deferred; keep its earlier research as history only."
         },
         {
           "id": "extend-bleed",
@@ -385,8 +385,8 @@
     "status": "Reference baseline; the separate MP interaction fix is selected for the next release."
   },
   "proposalReview": {
-    "date": "2026-11-30",
-    "status": "Local 0.4.12 candidate; package-checked; new gameplay untested. Published prerelease is the earlier finisher build. Regeneration replenishes after expiry during continued qualifying health sacrifice; paid Life Tap also triggers it. Implemented, untested. The 20% total direct-hit BLEED over five seconds during ANY active REGENERATION remains unfinished. Added a Kintaro-style POWER interruption guard for Life Tap; live retest required. Normal transformation and other action inputs are preserved. Other active abilities remain outside this repair.",
+    "date": "2026-12-01",
+    "status": "Local 0.4.12 candidate; package-checked; new gameplay untested. Published prerelease is the earlier finisher build. Replenishes REGENERATION after expiry during continued qualifying health sacrifice. Life Tap does not trigger it. Implemented, untested; the BLEED secondary effect is deferred and outside this release.",
     "keep": "Seductive Provocation stays as shipped. The author reports meaningful midgame status/stagger value and boss usefulness despite awkward activation. Moving-dash-end activation is parked.",
     "changes": [
       {
@@ -416,7 +416,7 @@
   "candidate": {
     "version": "0.4.12",
     "status": "Local 0.4.12 candidate; package-checked; new gameplay untested. Published prerelease is the earlier finisher build.",
-    "zipSha256": "093ef6a8d169853ae6447f05760a260c1a0050aabc99a382df7042e88eb5b389",
+    "zipSha256": "a542c2f6f06f6425f7ceaaf7a5e3c10ba381f91dd32f279e9b87296addb5253a",
     "changes": [
       {
         "name": "Tearing finisher",
@@ -455,21 +455,21 @@
       },
       {
         "name": "Boiling Blood",
-        "behavior": "Regeneration replenishes after expiry during continued qualifying health sacrifice; paid Life Tap also triggers it. Implemented, untested. The 20% total direct-hit BLEED over five seconds during ANY active REGENERATION remains unfinished.",
-        "evidence": "Native Character_Common regeneration state found. Expiry replenishment and paid trigger are package-checked, not playtested."
+        "behavior": "Replenishes REGENERATION after expiry during continued qualifying health sacrifice. Life Tap does not trigger it. Implemented, untested; the BLEED secondary effect is deferred and outside this release.",
+        "evidence": "Native regeneration state and expiry replenishment checked offline. Life Tap payment events restored to the pinned source; live testing pending."
       }
     ],
-    "checks": "43 focused tests passed; lint 0 errors / 1 inherited warning.",
-    "excluded": "Boiling Blood’s 20% BLEED secondary effect is unfinished; native hit exclusions and full ability coverage remain to verify.",
+    "checks": "22 focused tests passed; lint 0 errors / 1 inherited warning.",
+    "excluded": "Life Tap → Boiling Blood is removed as out of scope. Boiling’s BLEED proposal is deferred, not outstanding release work.",
     "pending": {
-      "title": "Boiling BLEED unfinished; new repairs need live tests",
-      "detail": "Regeneration replenishes after expiry during continued qualifying health sacrifice; paid Life Tap also triggers it. Implemented, untested. The 20% total direct-hit BLEED over five seconds during ANY active REGENERATION remains unfinished. Added a Kintaro-style POWER interruption guard for Life Tap; live retest required. Normal transformation and other action inputs are preserved. Other active abilities remain outside this repair.",
-      "href": "https://github.com/JWZY/RavenswatchModManager/blob/codex/carmilla-0.4.12/tools/carmilla_rework/BOILING_BLOOD_HANDOFF.md"
+      "title": "New repairs need live tests",
+      "detail": "Validate the Life Tap POWER guard, Boiling regeneration replenishment, Puncture kill gains and Reserve capacity/generation. Boiling BLEED is not part of this release.",
+      "href": "releases/0.4.12-candidate.md"
     },
     "url": "https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12",
     "publication": "Local only; public release URL below refers to the earlier finisher build.",
     "sourceBranch": "codex/carmilla-0.4.12",
-    "sourceCommit": "41f07c7fbc44fea3970e6302b6a7228cffdebe34"
+    "sourceCommit": "fa159ecad98b0bd1c1d2c33f0f93bfbe430ac39e"
   },
   "designReasoning": [
     {

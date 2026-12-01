@@ -984,5 +984,19 @@
         }
       ]
     }
+  },
+  "boilingScopeRevision20261201": {
+    "implementationCommit": "fa159ecad98b0bd1c1d2c33f0f93bfbe430ac39e",
+    "candidateZipSha256": "a542c2f6f06f6425f7ceaaf7a5e3c10ba381f91dd32f279e9b87296addb5253a",
+    "validation": {
+      "focusedTests": 22,
+      "siteChecker": "passed",
+      "rubricExport": "passed",
+      "descriptionTemplates": 26,
+      "rubricGrades": "unchanged; overall B"
+    },
+    "browser": "Fresh visual check deferred: user actively changed Chrome during preview attempt. Previous desktop/mobile validation remains historical; no new visual pass claimed.",
+    "scope": "Boiling regeneration replenishment only; Life Tap trigger removed and BLEED deferred. Separate Life Tap POWER repair retained.",
+    "modRelease": "Local candidate only; public prerelease unchanged"
   }
 }

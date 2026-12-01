@@ -1,4 +1,4 @@
-> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling regeneration replenishment and a new Life Tap POWER guard are implemented but untested. Boiling’s 20% BLEED remains unfinished. Puncture and Reserve still need live tests. Older dated entries below are history.
+> **Latest direction, 1 December:** See [current-0.4.12.md](current-0.4.12.md). Boiling changes only regeneration replenishment: no Life Tap trigger, and BLEED is deferred outside this release. Reserve is +20/30/40/50% capacity and generation; the TRAIT reset is retired. Life Tap POWER, Puncture, Reserve and regeneration need live tests. Older dated entries below are history.
 
 # Engineering handoff
 
