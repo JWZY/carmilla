@@ -106,3 +106,14 @@ the only other page. Run the rubric exporter before validation. The site is now
 statically readable and only loads app.js for navigation. Verify both pages,
 legacy hash redirects, disclosures and narrow layouts before publishing. Original
 research files and images remain available without their former UI routes.
+
+## 30 November — capacity/generation update
+
+The site now reflects the local 0.4.12 candidate from implementation commit
+`0dc284fe`, including vanilla Cruel Strike text, Reserve capacity/generation,
+and explicit Boiling/Life Tap blockers. The publicly downloadable mod remains
+the older finisher build; this site update does not replace that release asset.
+
+Static link/data checks and rubric export checks passed. Desktop/mobile visual
+checks were attempted but could not run: browser access is unavailable to this
+chat. No screenshot or visual-validation claim is made for this content update.

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-30",
+  "asOf": "30 November 2026 · capacity/generation revision",
   "release": {
     "version": "0.4.11",
     "title": "Carmilla Rework 0.4.11",
@@ -265,13 +265,13 @@
           "id": "trait-reset",
           "title": "Reset TRAIT at full BLOOD",
           "detail": "Author’s 29 November variant: full BLOOD in normal form refreshes TRAIT cooldown through Blood Reserve, at most once every 20/17/14/11 seconds.",
-          "status": "Implemented in 0.4.12 candidate",
+          "status": "Superseded",
           "source": "Community ideas supplied by the author",
           "goals": [
             "Smooth the power curve",
             "Respect her limitations"
           ],
-          "note": "Replaces the capacity bonus. Package-checked, not game-tested. Full BLOOD in normal form can consume the proc even while TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard."
+          "note": "Replaced on 30 November by +20/30/40/50% maximum BLOOD and matching generation. BR-READY-01 is retired; do not implement the reset."
         },
         {
           "id": "trait-uptime-cooldown",
@@ -294,14 +294,14 @@
         {
           "id": "boiling-refresh",
           "title": "Refresh Boiling Blood’s regeneration",
-          "detail": "Refresh regeneration when the effect ends, or once per second while sacrificing health.",
-          "status": "Proposal · two variants",
+          "detail": "Approved, not implemented: refresh regeneration; while any source of REGENERATION is active and Boiling Blood is owned, direct ability hits apply 20% total hit damage as BLEED over five seconds.",
+          "status": "Approved · implementation unfinished",
           "source": "Community ideas supplied by the author",
           "goals": [
             "Smooth the power curve",
             "Respect her limitations"
           ],
-          "note": "The author selected only adding Life Tap as a trigger for assessment on 29 November. These broader refresh variants remain unselected."
+          "note": "Any active REGENERATION was explicitly selected. Missing native refresh/status evidence and spawned ability data; no new behavior packaged."
         },
         {
           "id": "extend-bleed",
@@ -336,12 +336,13 @@
           "id": "base-finisher",
           "title": "Raise the base ATTACK finisher",
           "detail": "Increase the base combo finisher’s damage.",
-          "status": "Proposal",
+          "status": "Implemented · general author feedback positive",
           "source": "Community ideas supplied by the author",
           "goals": [
             "Smooth the power curve",
             "Reduce the outliers"
-          ]
+          ],
+          "note": "Normal claw finisher +25% damage, BLOOD and stagger; 30 / 5 / 10. General feedback is not exhaustive edge-case validation."
         },
         {
           "id": "cruel-multiplier",
@@ -384,19 +385,19 @@
     "status": "Reference baseline; the separate MP interaction fix is selected for the next release."
   },
   "proposalReview": {
-    "date": "2026-11-29",
-    "status": "Implemented and package-checked; new gameplay untested. Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. Published gameplay release remains 0.4.11. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard.",
+    "date": "2026-11-30",
+    "status": "Local 0.4.12 candidate; package-checked; new gameplay untested. Published prerelease is the earlier finisher build. Approved, not implemented: refresh regeneration; while any source of REGENERATION is active and Boiling Blood is owned, direct ability hits apply 20% total hit damage as BLEED over five seconds.",
     "keep": "Seductive Provocation stays as shipped. The author reports meaningful midgame status/stagger value and boss usefulness despite awkward activation. Moving-dash-end activation is parked.",
     "changes": [
       {
         "name": "Puncture",
         "proposal": "Each kill grants Carmilla 7/10/13/16 BLOOD. Replaces BLEED death explosions; no BLEED requirement.",
-        "open": "All rarities and native gain wiring checked offline. Kill credit, simultaneous kills, caps and old-explosion removal need live checks."
+        "open": "Previous build granted zero BLOOD at every rarity in the author’s test. Integer-selector/event-routing repair is included; live retest pending."
       },
       {
         "name": "Blood Reserve",
-        "proposal": "Full BLOOD in normal form refreshes TRAIT, once every 20/17/14/11 seconds. Replaces maximum-BLOOD capacity.",
-        "open": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard."
+        "proposal": "Maximum BLOOD and BLOOD generation increased by 20/30/40/50%. Native capacity behavior is retained; the TRAIT-reset rework is removed.",
+        "open": "Fractional gains, native clamp and reset paths checked offline. Live validation pending. BR-READY-01 is superseded."
       },
       {
         "name": "Mass Punishment",
@@ -414,8 +415,8 @@
   },
   "candidate": {
     "version": "0.4.12",
-    "status": "Published prerelease; package-checked; new gameplay untested",
-    "zipSha256": "1e46e20c5cf97c22b053b8db5255d6924122bc0cba1a830bf9ede315e62af499",
+    "status": "Local 0.4.12 candidate; package-checked; new gameplay untested. Published prerelease is the earlier finisher build.",
+    "zipSha256": "7757bb57d9d3de16616de0d2743134bf7668c8070eb85d07d4b49925fa78525f",
     "changes": [
       {
         "name": "Tearing finisher",
@@ -425,12 +426,12 @@
       {
         "name": "Puncture",
         "behavior": "Each kill grants Carmilla 7/10/13/16 BLOOD. Replaces BLEED death explosions; no BLEED requirement.",
-        "evidence": "All rarities and native gain wiring checked offline. Kill credit, simultaneous kills, caps and old-explosion removal need live checks."
+        "evidence": "Previous build granted zero BLOOD at every rarity in the author’s test. Integer-selector/event-routing repair is included; live retest pending."
       },
       {
         "name": "Blood Reserve",
-        "behavior": "Full BLOOD in normal form refreshes TRAIT, once every 20/17/14/11 seconds. Replaces maximum-BLOOD capacity.",
-        "evidence": "Threshold, form gate, timer and Life Tap timer isolation checked in data. Live reset/feedback untested. Can spend its proc when TRAIT is already ready. Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The Onslaught timing revision does not implement this guard."
+        "behavior": "Maximum BLOOD and BLOOD generation increased by 20/30/40/50%. Native capacity behavior is retained; the TRAIT-reset rework is removed.",
+        "evidence": "Fractional gains, native clamp and reset paths checked offline. Live validation pending. BR-READY-01 is superseded."
       },
       {
         "name": "Mass Punishment",
@@ -441,16 +442,23 @@
         "name": "Onslaught",
         "behavior": "After SPECIAL, the next DASH within 6 seconds triggers the rush (increased from 3 seconds). Damage remains 30/40/50/60% of SPECIAL’s base bite damage, with 15 stagger and no copied bite effects or hit-stun.",
         "evidence": "Only the armed-state timer and tooltip duration change; reset, consumption, damage and UI wiring are preserved. The 6-second window and indicator expiry still need in-game checks."
+      },
+      {
+        "name": "Cruel Strike description",
+        "behavior": "Vanilla wording restored; MP-only damage exclusion remains.",
+        "evidence": "Original source strings preserved across all 13 languages."
       }
     ],
-    "checks": "45 focused checks passed; RSMM lint: 0 errors, 1 inherited Onslaught material warning.",
-    "excluded": "Boiling Blood → paid Life Tap remains an optional builder flag, excluded from this ZIP. Seductive Provocation is unchanged. 0.4.11 remains the stable baseline; 0.4.12 is a published prerelease.",
+    "checks": "39 focused checks passed; lint 0 errors / 1 inherited warning.",
+    "excluded": "Approved, not implemented: refresh regeneration; while any source of REGENERATION is active and Boiling Blood is owned, direct ability hits apply 20% total hit damage as BLEED over five seconds.",
     "pending": {
-      "title": "Blood Reserve readiness guard — approved, unfinished",
-      "detail": "Approved follow-up BR-READY-01: preserve the proc while TRAIT is ready. Unfinished; awaiting native readiness data. The finisher revision does not implement this guard.",
-      "href": "https://github.com/JWZY/RavenswatchModManager/blob/96ed7576266c2beaef12420d147c27f921f44296/tools/carmilla_rework/TRAIT_READINESS_HANDOFF.md"
+      "title": "Boiling Blood and Life Tap remain unfinished",
+      "detail": "Approved, not implemented: refresh regeneration; while any source of REGENERATION is active and Boiling Blood is owned, direct ability hits apply 20% total hit damage as BLEED over five seconds. Life Tap still interrupts POWER.",
+      "href": "https://github.com/JWZY/RavenswatchModManager/blob/codex/carmilla-0.4.12/tools/carmilla_rework/BOILING_BLOOD_HANDOFF.md"
     },
-    "url": "https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12"
+    "url": "https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12",
+    "publication": "Local only; public release URL below refers to the earlier finisher build.",
+    "sourceCommit": "0dc284fe"
   },
   "designReasoning": [
     {
@@ -466,8 +474,8 @@
       "detail": "Puncture supplies BLOOD from kills. Extra SPECIAL charges, SPECIAL cooldown or Raven’s Effigy remain alternatives instead of being the only practical refill plan for POWER."
     },
     {
-      "name": "Form access across builds",
-      "detail": "Reserve rewards full BLOOD with TRAIT access. POWER, SPECIAL and DEFENSE can all benefit from Winged Form’s utility, speed and combo opportunities; it does not raise generation itself."
+      "name": "More fuel across builds",
+      "detail": "Reserve scales pool size and every native BLOOD gain together, retaining refill pace while giving longer spending capacity. It no longer resets TRAIT. It also buffs already-strong paths and Impalement’s BLOOD-scaled damage; test those alongside POWER."
     }
   ]
 }

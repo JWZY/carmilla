@@ -1,3 +1,5 @@
+> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling’s any-regeneration BLEED/refresh is approved but unfinished. Puncture repair needs retesting; Life Tap still interrupts POWER. Older dated entries below are history.
+
 # Context index
 
 **Site now has two pages:** Current rework and Design review. See the
@@ -10,11 +12,11 @@ for what is implemented and untested. 0.4.12 is published as a prerelease for te
 
 ## First task for the next agent
 
-**[BR-READY-01: approved but unfinished](trait-readiness-handoff.md)** — prevent
-Blood Reserve from spending its proc while transformation TRAIT is already ready.
-Requires native game data; exact code location, exporter and tests are prepared.
-The current 0.4.12 ZIP still lacks the guard. The latest 30 November revision also boosts the claw finisher by 25%, alongside
-the six-second Onslaught window; see the candidate notes.
+Read [current-0.4.12.md](current-0.4.12.md). Retest Puncture and Reserve's new
+capacity/generation behavior; finish the Boiling Blood and Life Tap handoffs
+with native game data. **Do not implement BR-READY-01:** its TRAIT-reset design
+was explicitly replaced. The capacity candidate is local; the older finisher
+build remains the public prerelease.
 
 ## Reusable design evaluation
 

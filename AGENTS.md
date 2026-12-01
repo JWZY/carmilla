@@ -35,44 +35,23 @@ context/0.4.11-handoff.md before answering questions or making changes.
   browser checks on desktop and mobile for page or deployment changes.
 - No new gameplay rework has been approved by the site-publication request.
 
-## Approved but unfinished — 30 November 2026
+## Latest direction — 30 November 2026
 
-- Start with context/trait-readiness-handoff.md (BR-READY-01). Preserve Reserve’s
-  proc while transformation TRAIT is already ready. The author deferred completion
-  to an agent with game-file access; this is selected work, not an open proposal.
-- Gate both the reset and Reserve cooldown entry using verified native readiness
-  data. No getter is mapped here. Do not guess one or use R.ability.ready().
-- The handoff changes no gameplay or ZIP. Keep the existing limitation visible
-  until implemented; do not raise rubric grades or claim live confirmation.
-
-## Packaged direction — revised 30 November 2026
-
-- Read docs/releases/0.4.12-candidate.md for the current package, source and live checks.
-  Default 0.4.12 includes Puncture 7/10/13/16 BLOOD per kill (replacing explosions),
-  Blood Reserve full-BLOOD normal-form TRAIT reset every 20/17/14/11 seconds
-  (replacing capacity), and the MP-only Cruel damage exception with shortcut intact.
-- Normal claw finisher has +25% damage/BLOOD/stagger: 30 / 5 / 10 at level 1,
-  full chain 54 / 13 / 18. First four hits and ultimate base values stay unchanged.
-  The finisher bonus ratio is +400% (5×), formerly +300% (4×). Live tests pending.
-- Onslaught now arms for 6 seconds, increased from 3. Damage, stagger, next-DASH
-  consumption and SPECIAL rearming are unchanged. New timing is untested in game.
-  Published 0.4.11 still has 3 seconds; preserve those historical references.
-- Source is 96ed7576 on codex/carmilla-0.4.12 in RavenswatchModManager. The ZIP is
-  package-checked (45 focused cases), not live-tested. It is now published as a prerelease;
-  0.4.11 remains the stable baseline; do not conflate the two.
-- Reserve can consume its proc while TRAIT is already ready. Do not claim useful-
-  reset-only gating. Update6 Life Tap has a separate unchanged ten-second timer.
-- Boiling Blood from paid Life Tap remains an optional builder flag, excluded
-  from the default ZIP. Seductive Provocation stays as shipped.
-- MP’s own damage, effects, hit budget, combo and shortcut remain unchanged.
-  Preserve the illustrative calculation: 35 × 5.2 × 2.75 = 500.5 before;
-  35 × 5.2 = 182 after. Neither figure is measured total DPS.
-- Blood Rage’s BLEED starts after quest completion; selecting it at level 1 is
-  not immediate access to the reward. Life Tap and Blood Rage are alternative starters.
-- Capture author reasoning in context/conversation-quotes.md. POWER has distinct
-  BLEED, damage and fuel needs. Puncture offers fuel independent of extra SPECIAL
-  charges/cooldown; Reserve offers form access across builds. Boss/pack coverage
-  and low-investment late POWER remain open. Do not add mechanics without a request.
+- Start with context/current-0.4.12.md and docs/releases/0.4.12-candidate.md.
+- Blood Reserve: native capacity restored, +20/30/40/50% maximum BLOOD and matching
+  generation. Fractions carry between gains and reset at cap/consume-all/ownership.
+  The full-BLOOD TRAIT reset and BR-READY-01 are superseded; do not implement them.
+- Cruel Strike and Mass Punishment descriptions are vanilla. MP still excludes
+  Cruel's bonus and retains its shortcut. Onslaught arms six seconds; normal
+  claw finisher is 30 damage / 5 BLOOD / 10 stagger. Version remains 0.4.12.
+- Puncture's earlier zero-BLOOD failure has an integer-selector/event-routing repair
+  needing a live retest. Life Tap POWER interruption is confirmed and unfixed.
+- Boiling: refresh regen and apply 20% total direct-hit BLEED over five seconds
+  while ANY active REGENERATION is present and the talent is owned. Approved,
+  NOT implemented; needs native status/refresh and spawned damage evidence.
+- The new capacity candidate is local only. The public prerelease is the earlier
+  finisher build. Do not confuse package checks with playtests or either archive.
+- Keep source quotes and historical package hashes; later decisions win.
 
 ## Reusable rubric — resource revision
 

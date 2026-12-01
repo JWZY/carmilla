@@ -340,3 +340,20 @@ After the normal ATTACK chain was identified as four 6-damage hits and a
 
 Interpretation implemented: the normal claw finisher’s three reported values,
 30 damage / 5 BLOOD / 10 stagger. This does not raise ultimate base values.
+
+## 30 November — latest author direction (captured verbatim)
+
+> Change the cruel strikes description to its vanilla form, aka remove the 2nd part where it says "The damage bonus does not apply to Mass Punishment."
+
+> revert blood reserve's functionality to its vanilla form, and instead make it buff Blood Reserve to give + 20 / 30 / 40 / 50% max Blood Pool and scale blood generation by the same amount, so you hit 100% Blood in the same amount of attacks. so you have more fuel at all times with this.
+
+> also make Boiling Blood should refresh regeneration, and give it a secondary effect, while regen is active, abilities inflict bleed (that's 20% of the hit's damage)
+
+Clarification on eligible regeneration sources:
+
+> Any active REGENERATION
+
+Implementation annotation: Reserve and the description are in a new local candidate.
+Boiling remains unfinished. Its agreed interpretation is 20% total direct-hit
+damage over the existing five-second BLEED duration. Original quotes above do
+not imply live implementation or confirmation.

@@ -19,10 +19,10 @@ def render(d):
     e = escape
     briefs = {
         'power': 'BLEED and fuel are easier to draft. Low-investment late POWER still lacks a proven job.',
-        'midgame': 'Puncture reduces refill dependency; Reserve can reduce form downtime. Weak drafts and bosses remain the test.',
+        'midgame': 'Puncture reduces refill dependency; Reserve supplies more fuel at the same refill pace. Weak drafts and bosses remain the test.',
         'late': 'The MP multiplier is removed, but its fast, mobile finisher loop remains.',
         'breadth': 'More resource and setup options. Bat Master and the leading ending still have a strong pull.',
-        'connections': 'Kills feed BLOOD; BLOOD feeds form access. POWER can set up SPECIAL, and SPECIAL can feed DASH.',
+        'connections': 'Kills and regular refills feed a larger BLOOD pool. POWER can set up SPECIAL, and SPECIAL can feed DASH.',
         'theme': 'Rewards use Carmilla’s existing BLEED, health, BLOOD and transformation identity.',
         'limits': 'Costs remain, but dense packs could overfund the strongest route while bosses still starve POWER.',
         'restraint': 'Targeted changes address specific bottlenecks. Test this batch before adding more mechanics.',
@@ -43,7 +43,7 @@ def render(d):
     return f'''{START}
 <section class="rubric" aria-labelledby="assessment-title">
 <h2 id="assessment-title">Overall {e(d['verdict']['grade'])} · promising, with one core gap</h2>
-<p class="rubric-intro">Midgame support and kit connections improve on paper. Low-investment late POWER is still the least-resolved goal. These are <strong>projections for the packaged 0.4.12 candidate</strong>, not playtest results; the unfinished Reserve guard earns no credit.</p>
+<p class="rubric-intro">Midgame support and kit connections improve on paper. Low-investment late POWER is still the least-resolved goal. These are <strong>projections for the packaged 0.4.12 candidate</strong>, not validated outcomes; Puncture needs a retest and the unfinished Boiling effects earn no credit.</p>
 <table class="reading-table rubric-table" role="table"><caption>Rubric v{e(d['rubricVersion'])} · projected grades, separate from confidence</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Design goal</th><th scope="col" role="columnheader">Grade</th><th scope="col" role="columnheader">Assessment</th></tr></thead>{''.join(rows)}</table>
 <div class="rubric-downloads"><a href="design-rubric.md" download>Full assessment &amp; reusable rubric</a><a href="rubric-scorecard.md" download>Blank playtest scorecard</a></div>
 <details class="rubric-rules"><summary>Grading rules &amp; when to call it done</summary><dl>{scale}</dl>{items(d['rules'], True)}</details>

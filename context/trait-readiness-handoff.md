@@ -1,3 +1,5 @@
+> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling’s any-regeneration BLEED/refresh is approved but unfinished. Puncture repair needs retesting; Life Tap still interrupts POWER. Older dated entries below are history.
+
 # BR-READY-01 — approved, unfinished
 
 Recorded 30 November 2026. **Blood Reserve must preserve its proc while
