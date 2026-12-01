@@ -1,3 +1,5 @@
+> **Historical working notes.** For the latest native-hook candidate and unfinished BLEED work, see [current 0.4.12 status](releases/0.4.12-candidate.md).
+
 # Carmilla working context — updated 28 November 2026
 
 ## 30 November: Onslaught window extended to six seconds

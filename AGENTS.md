@@ -45,11 +45,14 @@ context/0.4.11-handoff.md before answering questions or making changes.
   Cruel's bonus and retains its shortcut. Onslaught arms six seconds; normal
   claw finisher is 30 damage / 5 BLOOD / 10 stagger. Version remains 0.4.12.
 - Puncture's earlier zero-BLOOD failure has an integer-selector/event-routing repair
-  needing a live retest. Life Tap POWER interruption is confirmed and unfixed.
+  needing a live retest. Life Tap now has a POWER-specific interruption guard
+  based on Kintaro; it needs live validation. Other actions remain open.
 - Boiling: refresh regen and apply 20% total direct-hit BLEED over five seconds
   while ANY active REGENERATION is present and the talent is owned. Approved,
-  NOT implemented; needs native status/refresh and spawned damage evidence.
-- The new capacity candidate is local only. The public prerelease is the earlier
+  regeneration replenishment after expiry and paid-Life-Tap trigger are implemented,
+  untested. The 20% BLEED effect is unfinished: native status is mapped, but
+  self/status/prop exclusions and complete hit coverage still need verification.
+- The new native-hooks candidate is local only. The public prerelease is the earlier
   finisher build. Do not confuse package checks with playtests or either archive.
 - Keep source quotes and historical package hashes; later decisions win.
 

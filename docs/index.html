@@ -22,11 +22,11 @@
 <section id="review" class="page" aria-labelledby="review-title">
   <header>
     <h1 id="review-title" tabindex="-1">Current rework</h1>
-    <p class="lede"><strong>0.4.12 local candidate.</strong> Capacity and generation revision checked offline; live testing remains. <a href="https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12">Earlier published prerelease.</a> 0.4.11 remains the stable baseline.</p>
+    <p class="lede"><strong>0.4.12 local candidate.</strong> Native-hook repairs checked offline; live testing remains. <a href="https://github.com/JWZY/RavenswatchModManager/releases/tag/carmilla-rework-v0.4.12">Earlier published prerelease.</a> 0.4.11 remains the stable baseline.</p>
   </header>
   <aside class="notice" aria-labelledby="unfinished-title">
     <h2 id="unfinished-title">Known unfinished work</h2>
-    <p><strong>Life Tap still interrupts POWER.</strong> Boiling Blood’s regeneration refresh and 20% BLEED during any active REGENERATION are approved but not implemented. <a href="https://github.com/JWZY/RavenswatchModManager/blob/codex/carmilla-0.4.12/tools/carmilla_rework/BOILING_BLOOD_HANDOFF.md">Implementation handoff</a>. Blood Reserve’s former reset and readiness guard are retired.</p>
+    <p><strong>Boiling Blood’s 20% BLEED is unfinished.</strong> Its regeneration replenishment and paid-Life-Tap trigger are now implemented. Life Tap has a new POWER interruption guard; both changes need live tests. <a href="https://github.com/JWZY/RavenswatchModManager/blob/codex/carmilla-0.4.12/tools/carmilla_rework/BOILING_BLOOD_HANDOFF.md">Implementation handoff</a>. Blood Reserve’s former reset and readiness guard are retired.</p>
   </aside>
   <table class="reading-table release-table" role="table">
     <caption>Behavior in the candidate · Common / Rare / Epic / Legendary. Red names are rework-focus talents.</caption>
@@ -35,17 +35,18 @@
       <tr role="row"><th scope="row" role="rowheader">Tearing finisher<small>Changed in 0.4.12</small></th><td role="cell">Normal claw finisher gains <strong>25% damage, BLOOD and stagger</strong>: <strong>30 damage / 5 BLOOD / 10 stagger</strong>, up from 24 / 4 / 8 at base level. Full chain: 54 / 13 / 18.</td><td role="cell"><strong>Author’s general feedback positive.</strong> No exhaustive per-case log. First four hits and ultimate base values are preserved. Check both forms and ordinary Cruel Strike.</td></tr>
       <tr role="row"><th scope="row" role="rowheader"><span class="rework-focus">Puncture</span><small>Changed in 0.4.12</small></th><td role="cell">Each kill grants <strong>7/10/13/16 BLOOD</strong>. Replaces death explosions; no BLEED requirement.</td><td role="cell"><strong>Repair needs a retest.</strong> The previous build granted zero BLOOD. Integer gain selection and event routing are corrected.</td></tr>
       <tr role="row"><th scope="row" role="rowheader"><span class="rework-focus">Blood Reserve</span><small>Changed in 0.4.12</small></th><td role="cell">Maximum BLOOD and BLOOD generation increased by <strong>20/30/40/50%</strong>. Larger pool, same refill pace; no TRAIT reset.</td><td role="cell"><strong>New candidate; live testing pending.</strong> Fractions carry between gains; cap, consume-all and ownership reset that carry.</td></tr>
+      <tr role="row"><th scope="row" role="rowheader"><span class="rework-focus">Boiling Blood</span><small>Partial implementation in 0.4.12</small></th><td role="cell">Replenishes <strong>REGENERATION after expiry</strong> during continued health sacrifice. Paid <strong>Life Tap</strong> also triggers regeneration. Native rarity values are retained.</td><td role="cell"><strong>Implemented; untested.</strong> Check continued sacrifice and overlapping regeneration sources. The 20% BLEED secondary effect is unfinished.</td></tr>
       <tr role="row"><th scope="row" role="rowheader">Mass Punishment<small>Changed in 0.4.12</small></th><td role="cell">Cruel Strike’s damage bonus no longer applies to MP. The <strong>vanilla finisher shortcut stays</strong>; MP’s own damage, effects and hit budget are unchanged. Cruel Strike and MP use vanilla card wording.</td><td role="cell"><strong>Untested in game.</strong> Compare damage and repeated shortcuts with and without Cruel Strike.</td></tr>
       <tr role="row"><th scope="row" role="rowheader"><span class="rework-focus">Onslaught</span><small>Window changed in 0.4.12</small></th><td role="cell">After SPECIAL, the next DASH within <strong>6 seconds</strong> rushes for <strong>30/40/50/60%</strong> of SPECIAL’s base bite damage and <strong>15 stagger</strong>. No copied bite effects or hit-stun.</td><td role="cell"><strong>Rush, ratios and indicator confirmed.</strong> The longer window and Crimson palette still need live checks.</td></tr>
       <tr role="row"><th scope="row" role="rowheader">Blood Rage<small>Carried from 0.4.11</small></th><td role="cell">On quest completion, POWER orb hits and explosions apply <strong>40/50/60/70%</strong> of each hit’s damage as <strong>BLEED over 5 seconds</strong>.</td><td role="cell"><strong>Player-confirmed.</strong> Quest progression, completion and reward are correct.</td></tr>
       <tr role="row"><th scope="row" role="rowheader">Impalement<small>Carried from 0.4.11</small></th><td role="cell">Consumes <strong>no BLOOD in Winged Form</strong>; retains BLOOD-based damage scaling. Normal form still spends BLOOD.</td><td role="cell"><strong>Implemented.</strong> Compare blood spending and damage in both forms live.</td></tr>
-      <tr role="row"><th scope="row" role="rowheader">Life Tap<small>Carried from 0.4.11</small></th><td role="cell"><strong>Activation animation removed.</strong> A separate input path during POWER attempts to preserve the ongoing channel.</td><td role="cell"><strong>Animation removal confirmed.</strong> <strong>POWER interruption confirmed; unfixed.</strong></td></tr>
+      <tr role="row"><th scope="row" role="rowheader">Life Tap<small>Repair in 0.4.12</small></th><td role="cell"><strong>Activation animation removed.</strong> A new POWER interruption guard allows the separate Life Tap payment path to run beside the channel. Ordinary TRAIT transformation stays unchanged.</td><td role="cell"><strong>New repair; live retest required.</strong> Previous builds interrupted POWER. Other active abilities are outside this repair.</td></tr>
       <tr role="row"><th scope="row" role="rowheader"><span class="rework-focus">Seductive Provocation</span><small>Carried from 0.4.11</small></th><td role="cell">The <strong>stationary DASH</strong> activation can affect bosses. Kept as shipped; no moving-DASH-end trigger.</td><td role="cell"><strong>Player-confirmed on bosses.</strong> Keep its useful midgame status and stagger role.</td></tr>
     </tbody>
   </table>
-  <p class="small exclusions"><strong>Outside this candidate:</strong> <span class="rework-focus">Boiling Blood</span> keeps its native behavior. The approved refresh and any-REGENERATION BLEED effect are unfinished; the older paid-Life-Tap trigger remains an excluded optional experiment. Razor Claws stays vanilla.</p>
+  <p class="small exclusions"><strong>Outside this candidate:</strong> <span class="rework-focus">Boiling Blood</span> does not yet apply 20% BLEED. The native damage hook still needs verified exclusions for self-damage, status ticks and props. Razor Claws stays vanilla.</p>
   <div class="release-footer">
-    <p><strong>39 package checks passed.</strong> Lint: 0 errors, 1 inherited Onslaught material warning. These checks do not establish in-game results.</p>
+    <p><strong>43 focused tests passed.</strong> Lint: 0 errors, 1 inherited Onslaught material warning. These checks do not establish in-game results.</p>
     <a href="releases/0.4.12-candidate.md">Package details &amp; exact checksum</a> ·
     <a href="releases/0.4.12-changes-from-base-game.md" download>Changes from base game · copyable notes</a> ·
     <a href="releases/0.4.12-in-game-descriptions.md">All current in-game descriptions</a>
@@ -73,7 +74,7 @@
 <!-- DESIGN RUBRIC START -->
 <section class="rubric" aria-labelledby="assessment-title">
 <h2 id="assessment-title">Overall B · promising, with one core gap</h2>
-<p class="rubric-intro">Midgame support and kit connections improve on paper. Low-investment late POWER is still the least-resolved goal. These are <strong>projections for the packaged 0.4.12 candidate</strong>, not validated outcomes; Puncture needs a retest and the unfinished Boiling effects earn no credit.</p>
+<p class="rubric-intro">Midgame support and kit connections improve on paper. Low-investment late POWER is still the least-resolved goal. These are <strong>projections for the packaged 0.4.12 candidate</strong>, not validated outcomes; the new repairs need live tests and unfinished Boiling BLEED earns no credit.</p>
 <table class="reading-table rubric-table" role="table"><caption>Rubric v1.1 · projected grades, separate from confidence</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Design goal</th><th scope="col" role="columnheader">Grade</th><th scope="col" role="columnheader">Assessment</th></tr></thead><tbody role="rowgroup"><tr class="rubric-group" role="row"><th colspan="3">Core outcomes</th></tr><tr role="row">
 <th scope="row" role="rowheader">POWER is useful throughout the run</th>
 <td class="grade" role="cell">C+</td>
@@ -124,7 +125,7 @@
 <section class="next-decisions" aria-labelledby="recommendation-title">
 <h2 id="recommendation-title">STRONGEST RECOMMENDATION</h2>
 <p><strong>Give low-investment POWER a dependable late-game role.</strong></p>
-<p>First validate Puncture’s repair and Reserve’s proportional fuel gains, and finish the known Life Tap and Boiling work. Reserve’s former readiness guard is retired. Establish actual outcomes before selecting another rework.</p>
+<p>First validate Puncture’s repair, Reserve’s proportional gains, the new Life Tap POWER guard and Boiling regeneration. Finish the 20% BLEED effect with verified hit exclusions. Reserve’s former readiness guard is retired. Establish actual outcomes before selecting another rework.</p>
 <p>Then test late-game POWER with Bat Master and little POWER investment, against packs and an isolated boss. If it still does not earn its cast time, make one small baseline POWER change aimed at the observed bottleneck. Another required talent would leave that original goal unmet.</p>
 <p>Keep the strong early game and health/BLOOD costs intact. Hold further red-talent reworks until this test identifies a gap; no specific mechanic or numerical buff is selected yet.</p>
 </section>

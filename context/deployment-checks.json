@@ -917,5 +917,30 @@
     "gameplayPackageChanged": true,
     "gameplayTested": false,
     "unfinished": "BR-READY-01: Reserve can spend its proc while TRAIT is already ready. Native readiness data is still required."
+  },
+  "nativeHooksRevision20261130": {
+    "implementationCommit": "41f07c7fbc44fea3970e6302b6a7228cffdebe34",
+    "candidateZipSha256": "093ef6a8d169853ae6447f05760a260c1a0050aabc99a382df7042e88eb5b389",
+    "localBrowser": {
+      "method": "native Chrome via CUA",
+      "routes": [
+        "review",
+        "design-rubric"
+      ],
+      "desktop": "inspected",
+      "mobile": [
+        390,
+        844
+      ],
+      "rubricDisclosure": "opened successfully",
+      "console": "Only local /favicon.ico 404 observed; no application error observed"
+    },
+    "validation": {
+      "focusedTests": 43,
+      "siteChecker": "passed",
+      "rubricExport": "passed",
+      "rubricGrades": "unchanged; overall B"
+    },
+    "modRelease": "Local candidate only; public prerelease unchanged"
   }
 }

@@ -2,16 +2,16 @@
   "rubricVersion": "1.1",
   "asOf": "30 November 2026",
   "scenario": {
-    "name": "0.4.12 local candidate · capacity and generation revision",
+    "name": "0.4.12 local candidate · native-hook repairs",
     "status": "Local 0.4.12 candidate; package-checked; new gameplay untested. Published prerelease is the earlier finisher build.",
     "assumptions": [
-      "Local candidate SHA-256 7757bb57d9d3de16616de0d2743134bf7668c8070eb85d07d4b49925fa78525f; published prerelease remains the earlier finisher build.",
+      "Local candidate SHA-256 093ef6a8d169853ae6447f05760a260c1a0050aabc99a382df7042e88eb5b389; published prerelease remains the earlier finisher build.",
       "Maximum BLOOD and BLOOD generation increased by 20/30/40/50%. Native capacity behavior is retained; the TRAIT-reset rework is removed.",
       "Previous build granted zero BLOOD at every rarity in the author’s test. Integer-selector/event-routing repair is included; live retest pending.",
-      "Approved, not implemented: refresh regeneration; while any source of REGENERATION is active and Boiling Blood is owned, direct ability hits apply 20% total hit damage as BLEED over five seconds.",
-      "Life Tap still interrupts POWER in the author’s test. Its repair is unfinished.",
+      "Regeneration replenishes after expiry during continued qualifying health sacrifice; paid Life Tap also triggers it. Implemented, untested. The 20% total direct-hit BLEED over five seconds during ANY active REGENERATION remains unfinished.",
+      "Added a Kintaro-style POWER interruption guard for Life Tap; live retest required. Normal transformation and other action inputs are preserved. Other active abilities remain outside this repair.",
       "The MP-only damage exception, six-second Onslaught window and +25% normal claw finisher remain. Cruel Strike and MP descriptions are vanilla.",
-      "Grades remain conditional design projections, not validated outcomes. Boiling’s requested behavior earns no credit. Original 10/8/4 build ratings and rubric standards are unchanged.",
+      "Grades remain conditional design projections, not validated outcomes. Unfinished Boiling BLEED earns no credit; untested regeneration and Life Tap repairs do not raise grades. Original 10/8/4 build ratings and rubric standards are unchanged.",
       "Blood Rage BLEED begins after quest completion; Life Tap and Blood Rage are alternative starters."
     ]
   },
@@ -20,7 +20,7 @@
     "headline": "A stronger midgame plan. Test the resource loop before adding more.",
     "summary": "Capacity plus proportional generation directly supports sustained BLOOD spending across builds. Puncture aims to reduce refill dependencies, Blood Rage supplies completed-quest BLEED, Onslaught rounds out SPECIAL and the MP exception targets the dominant finish.",
     "stop": "Stop adding mechanics long enough to validate the implemented fuel changes. Low-investment late POWER remains incomplete; neither an untested repair nor an unfinished Boiling effect counts as a solved goal.",
-    "basis": "Overall B and the existing row grades remain provisional projections. The new Reserve direction supplies fuel instead of bypassing TRAIT cooldown; it does not earn a grade increase. Puncture’s repaired behavior needs a retest and the requested Boiling effects are excluded."
+    "basis": "Overall B and the existing row grades remain provisional projections. Reserve supplies fuel instead of bypassing TRAIT cooldown. Puncture, Life Tap and Boiling regeneration repairs need live tests; unfinished Boiling BLEED is excluded. No new playtest warrants higher grades."
   },
   "scale": [
     {
@@ -105,7 +105,7 @@
       "confidence": "Projection · lower confidence",
       "aStandard": "Several starters and ultimate endings are credible, and more talents are useful in ordinary drafts without becoming universal mandatory picks.",
       "assessment": "Reserve becomes a shared fuel option, including SPECIAL and regular attacks, without a TRAIT-reset condition. Puncture can reduce required SPECIAL refill investment if the repair works. Blood Rage and Onslaught provide distinct setup and damage options.",
-      "gap": "Bat Master’s whole-run utility remains a high opportunity cost. Heartbreak, Mistress of Pain and Boiling Blood remain near vanilla. Watch whether Puncture becomes mandatory rather than an alternative.",
+      "gap": "Bat Master retains strong utility, several red talents remain near vanilla, and the best ending may still dominate. Boiling regeneration is partly implemented but untested; its alternative BLEED-enabler role is not shipped.",
       "test": "Record actual offered talent choices, what was taken and what was rejected. Compare whole-run value across starters and endings, including runs without MP; do not count theoretical links as evidence of desirable picks.",
       "progress": "To reach A, show credible alternatives at starter, ordinary-talent and ultimate decisions without replacing the old mandatory package with a new one."
     },
@@ -117,7 +117,7 @@
       "confidence": "Projection · moderate confidence",
       "aStandard": "Ordinary actions create useful opportunities for several other abilities, with clear conditions and no compulsory multi-talent chain.",
       "assessment": "Puncture feeds BLOOD; Reserve increases storage and generation for sustained ability spending. Completed Blood Rage lets POWER enable POWER or SPECIAL BLEED payoffs, and Onslaught lets SPECIAL feed DASH. The TRAIT-reset connection is retired.",
-      "gap": "Puncture’s repaired gain is untested. More fuel can strengthen the existing top route as much as POWER; Boiling adds no implemented connection yet.",
+      "gap": "Puncture’s repaired gain is untested. More fuel can strengthen the existing top route as much as POWER. Paid Life Tap now connects to Boiling regeneration, but that path needs testing and the BLEED connection is unfinished.",
       "test": "Measure scaled BLOOD from each source, refills and the additional useful ability time purchased. Compare packs and bosses and builds with only one fuel talent.",
       "progress": "To reach A, establish several useful sequences across real builds rather than relying on one prescribed rotation."
     },
@@ -152,7 +152,7 @@
       "grade": "A-",
       "confidence": "Design scope · moderate confidence",
       "aStandard": "Each change addresses an identified problem with understandable rules, minimal special cases and no unnecessary replacement of functioning mechanics.",
-      "assessment": "Reserve returns to its native capacity mechanism with proportional generation; the new reset rules are removed. MP loses only the offending bonus and Puncture uses a simple kill reward. Boiling is selected but must be implemented before being evaluated.",
+      "assessment": "Reserve returns to its native capacity mechanism with proportional generation; the reset rules are removed. MP loses only the offending bonus and Puncture uses a simple kill reward. Boiling reuses native regeneration with bounded expiry replenishment; its BLEED effect is still unfinished.",
       "gap": "Fraction handling and kill attribution still need engine tests. Avoid replacing an unverified behavior with more layered mechanics.",
       "test": "For every rule, name the problem it solves and the affected play sequence. Reconsider any rule whose added complexity does not produce observable value.",
       "progress": "Maintain this grade by evaluating the current batch before adding compensating mechanics to every remaining red talent."
@@ -189,7 +189,7 @@
   ],
   "nextEvidence": [
     "Retest Puncture’s integer-selector repair; validate Reserve’s capacity, proportional gains, fractional carry, cap and reset behavior at every rarity.",
-    "Finish Boiling with a verified any-source regeneration read, non-stacking refresh and complete direct-hit coverage. Resolve Life Tap’s separate POWER interruption from native Kintaro/Mad Hat data.",
+    "Live-test the new Life Tap POWER guard and Boiling expiry replenishment/paid trigger, including overlapping regen sources. The native all-source regeneration reader is mapped; finish BLEED only after verifying self/status/prop exclusions and complete direct-hit coverage.",
     "At levels 6–9, compare POWER with one generation solution: Puncture versus a SPECIAL charge/cooldown option, then add Reserve separately. Include incomplete drafts, packs and isolated bosses; count forced refill actions and health costs.",
     "With Bat Master and little POWER investment, repeat a late encounter and record whether POWER earns its cast time. Compare with completed Blood Rage setup; do not confuse dedicated-build improvement with the low-investment goal.",
     "Compare MP with and without Cruel at equal stats and verify the shortcut remains. Compare other endings for clear time, safety and satisfaction, not only isolated damage.",
@@ -225,7 +225,7 @@
     "title": "STRONGEST RECOMMENDATION",
     "lead": "Give low-investment POWER a dependable late-game role.",
     "paragraphs": [
-      "First validate Puncture’s repair and Reserve’s proportional fuel gains, and finish the known Life Tap and Boiling work. Reserve’s former readiness guard is retired. Establish actual outcomes before selecting another rework.",
+      "First validate Puncture’s repair, Reserve’s proportional gains, the new Life Tap POWER guard and Boiling regeneration. Finish the 20% BLEED effect with verified hit exclusions. Reserve’s former readiness guard is retired. Establish actual outcomes before selecting another rework.",
       "Then test late-game POWER with Bat Master and little POWER investment, against packs and an isolated boss. If it still does not earn its cast time, make one small baseline POWER change aimed at the observed bottleneck. Another required talent would leave that original goal unmet.",
       "Keep the strong early game and health/BLOOD costs intact. Hold further red-talent reworks until this test identifies a gap; no specific mechanic or numerical buff is selected yet."
     ]

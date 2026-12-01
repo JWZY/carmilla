@@ -117,3 +117,15 @@ the older finisher build; this site update does not replace that release asset.
 Static link/data checks and rubric export checks passed. Desktop/mobile visual
 checks were attempted but could not run: browser access is unavailable to this
 chat. No screenshot or visual-validation claim is made for this content update.
+
+## 30 November — native-hook repair update
+
+Published status now follows implementation commit `41f07c7f`: Life Tap
+POWER guard and Boiling regeneration replenishment/paid trigger implemented but
+untested; 20% BLEED still unfinished. The local candidate checksum is recorded
+in the current release document. The public mod prerelease is unchanged.
+
+Both site routes and an expanded rubric disclosure were inspected in native
+Chrome at desktop size and a 390×844 responsive viewport. The only console
+error observed was the local server’s missing root favicon. Site references and
+rubric exports pass; grades remain unchanged. Browser storage was not changed.

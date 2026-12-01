@@ -1,4 +1,4 @@
-> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling’s any-regeneration BLEED/refresh is approved but unfinished. Puncture repair needs retesting; Life Tap still interrupts POWER. Older dated entries below are history.
+> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling regeneration replenishment and a new Life Tap POWER guard are implemented but untested. Boiling’s 20% BLEED remains unfinished. Puncture and Reserve still need live tests. Older dated entries below are history.
 
 # Context index
 
@@ -13,9 +13,9 @@ for what is implemented and untested. 0.4.12 is published as a prerelease for te
 ## First task for the next agent
 
 Read [current-0.4.12.md](current-0.4.12.md). Retest Puncture and Reserve's new
-capacity/generation behavior; finish the Boiling Blood and Life Tap handoffs
-with native game data. **Do not implement BR-READY-01:** its TRAIT-reset design
-was explicitly replaced. The capacity candidate is local; the older finisher
+capacity/generation behavior, the new Life Tap POWER guard and Boiling expiry
+replenishment. Finish the BLEED exclusions/coverage investigation in the handoff. **Do not implement BR-READY-01:** its TRAIT-reset design
+was explicitly replaced. The native-hooks candidate is local; the older finisher
 build remains the public prerelease.
 
 ## Reusable design evaluation

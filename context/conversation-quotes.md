@@ -353,7 +353,17 @@ Clarification on eligible regeneration sources:
 
 > Any active REGENERATION
 
-Implementation annotation: Reserve and the description are in a new local candidate.
-Boiling remains unfinished. Its agreed interpretation is 20% total direct-hit
-damage over the existing five-second BLEED duration. Original quotes above do
-not imply live implementation or confirmation.
+Implementation annotation: Reserve and the description are in the local candidate.
+The supplied game folder then enabled Boiling regeneration replenishment and a
+POWER-specific Life Tap guard; both are untested. Boiling’s 20% total direct-hit
+BLEED over five seconds remains unfinished. Original quotes above do not imply
+live implementation or confirmation.
+
+## 30 November — supplied native game data
+
+> okay try this - because I think there's some stuff you stil lneed to hook up that's unfinished right?
+
+The author supplied Ravenswatch-mb for read-only investigation. It is a partial
+corpus; original game files and saves were not modified. Current findings and
+remaining work are recorded in current-0.4.12.md and the implementation
+NATIVE_HOOK_EVIDENCE.md handoff.

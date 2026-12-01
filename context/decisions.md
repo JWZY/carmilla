@@ -1,4 +1,4 @@
-> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling’s any-regeneration BLEED/refresh is approved but unfinished. Puncture repair needs retesting; Life Tap still interrupts POWER. Older dated entries below are history.
+> **Latest direction, 30 November:** See [current-0.4.12.md](current-0.4.12.md). Reserve now gives +20/30/40/50% capacity and generation; its TRAIT reset and BR-READY-01 are superseded. Boiling regeneration replenishment and a new Life Tap POWER guard are implemented but untested. Boiling’s 20% BLEED remains unfinished. Puncture and Reserve still need live tests. Older dated entries below are history.
 
 # Decisions and evolution
 
@@ -148,3 +148,12 @@ rubric keeps its standards, raises midgame to B and connections to A−, and hol
 overall B because low-investment late POWER remains C+ and gameplay is untested.
 Reserve can waste its proc on ready TRAIT; the earlier contrary assumption was
 not implemented. Do not present that as an explicit author preference.
+
+## 30 November — native-hook candidate
+
+The supplied game data supports an untested POWER interruption guard patterned
+on Kintaro and Boiling regeneration replenishment on expiry during continued
+health sacrifice. Paid Life Tap now triggers Boiling by default. The 20% BLEED
+effect remains unfinished pending hit exclusions and coverage; it is not in
+the tooltip. No playtest or rubric grade change is claimed. The candidate is
+local only; older candidates and the public prerelease are preserved.
