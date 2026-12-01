@@ -941,6 +941,48 @@
       "rubricExport": "passed",
       "rubricGrades": "unchanged; overall B"
     },
-    "modRelease": "Local candidate only; public prerelease unchanged"
+    "modRelease": "Local candidate only; public prerelease unchanged",
+    "publication": {
+      "commit": "6e41391bd183a81691d3cdd6dd7d580ca64fe013",
+      "pagesStatus": "built",
+      "url": "https://javanwang.com/carmilla/",
+      "assets": [
+        {
+          "path": "index.html",
+          "matchesLocal": true,
+          "sha256": "8a1b5e64531e9aabd0396e4d14eac2cad765d3c8ebdb40944e9e163e04899d4d"
+        },
+        {
+          "path": "design-rubric.json",
+          "matchesLocal": true,
+          "sha256": "6829f623ffd1b4f6b49ac3c420be4944585efd5bdefb89a11950d444f238f63a"
+        },
+        {
+          "path": "design-rubric.md",
+          "matchesLocal": true,
+          "sha256": "0e756f44681428a63673a31636c5e3a414c628e876806841c452cfa1632f85af"
+        },
+        {
+          "path": "rework-context.json",
+          "matchesLocal": true,
+          "sha256": "8c7fd00d97814bc1123a4c45c5426e28caec35405b161486f76d978f032753ee"
+        },
+        {
+          "path": "releases/0.4.12-candidate.md",
+          "matchesLocal": true,
+          "sha256": "fbffce2ab92d6afa189cf906c5d40589a97d5fd8bf83489161bc01a029b9abfc"
+        },
+        {
+          "path": "releases/0.4.12-candidate-checks.json",
+          "matchesLocal": true,
+          "sha256": "918ac9caff3d7e92d1b655eb165dedb2d35c2be92cd3feb370e0d31345163352"
+        },
+        {
+          "path": "releases/0.4.12-in-game-descriptions.md",
+          "matchesLocal": true,
+          "sha256": "6d3e299897c961de8385919ea7e644e04f60c7c4b054c461d6994504f69c7cf1"
+        }
+      ]
+    }
   }
 }

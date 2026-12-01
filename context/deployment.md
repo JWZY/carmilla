@@ -129,3 +129,7 @@ Both site routes and an expanded rubric disclosure were inspected in native
 Chrome at desktop size and a 390×844 responsive viewport. The only console
 error observed was the local server’s missing root favicon. Site references and
 rubric exports pass; grades remain unchanged. Browser storage was not changed.
+
+Pages built successfully from `6e41391`; all seven checked live documents,
+including the page, rubric, candidate notes, checks and tooltips, match local
+bytes exactly. Hashes are saved in deployment-checks.json.
